@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blok Family Medicine · Ranger HQ</title>
+<meta name="claude:search" content="Halaman indeks rangkuman kuliah Blok Family Medicine, Semester 7. Kuliah dikelompokkan menurut topik, prioritas soal ujian, pekan, dan dosen, dengan pencarian dan penanda sudah dibaca. Tampilan krem dan coklat yang hangat.">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF6EF;--card:#FFFDF9;--soft:#F1E9DC;--text:#3B2F27;--muted:#8A7A6C;--line:#E6DCCD;--accent:#A9744F;--accent-ink:#7E5233;
+--hi:#C4694F;--hi-bg:#F8E6DE;--mid:#7F8F5E;--mid-bg:#ECEFE0;--lo:#9A8D80;--lo-bg:#F0EBE4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Nunito','Segoe UI',sans-serif;font-size:15px;line-height:1.5}
+.wrap{max-width:860px;margin:0 auto;padding:48px 20px 80px}
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
+h1{font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:8px 0 10px}
+.sub{color:var(--muted);max-width:560px}
+.prog{margin-top:12px;font-weight:700;color:var(--accent-ink)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0 0;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0;margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--line)}
+.tabs{display:flex;background:var(--soft);border-radius:999px;padding:4px}
+.tab{border:0;background:none;font:inherit;font-weight:700;font-size:.82rem;color:var(--muted);padding:7px 15px;border-radius:999px;cursor:pointer}
+.tab.on{background:var(--card);color:var(--accent-ink);box-shadow:0 1px 4px rgba(90,60,30,.12)}
+#q{flex:1;min-width:150px;font:inherit;font-size:.85rem;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;outline:none}
+#q:focus{border-color:var(--accent)}
+details{margin-top:18px}
+summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:6px 2px}
+summary::-webkit-details-marker{display:none}
+summary h2{font-family:'Lora',Georgia,serif;font-weight:500;font-size:1.25rem}
+summary .n{font-size:.78rem;color:var(--muted)}
+summary::after{content:'';margin-left:auto;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(225deg)}
+.list{display:grid;gap:8px;margin-top:8px}
+.it{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+a.it:hover{border-color:var(--accent);transform:translateX(3px)}
+.no{flex:none;min-width:34px;padding:0 8px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.t{flex:1;min-width:0}
+.t b{display:block;font-weight:700;font-size:.92rem;line-height:1.3}
+.t span{font-size:.76rem;color:var(--muted)}
+.soon{font-size:.68rem;color:var(--muted);font-style:normal;display:block}
+.pill{flex:none;font-size:.7rem;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.chk{flex:none;width:24px;height:24px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:#fff;font-size:.8rem;line-height:1;cursor:pointer}
+.done .chk{background:var(--accent);border-color:var(--accent)}
+.done .t b{opacity:.55}
+.p8 .no,.p8 .pill{background:var(--hi-bg);color:var(--hi)}
+.p7 .no,.p7 .pill{background:var(--mid-bg);color:var(--mid)}
+.p4 .no,.p4 .pill{background:var(--lo-bg);color:var(--muted)}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px 0}
+footer{margin-top:56px;text-align:center;font-size:.78rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Ranger HQ · Semester 7</div>
+  <h1>Blok Family Medicine</h1>
+  <p class="sub">Indeks rangkuman kuliah, disusun berdasarkan topik, prioritas soal ujian blok, pekan, atau dosen pengampu.</p>
+  <p class="prog" id="prog"></p>
+  <div class="legend">
+    <span><i style="background:var(--hi)"></i>Prioritas tinggi · 8 soal</span>
+    <span><i style="background:var(--mid)"></i>Prioritas sedang · 7 soal</span>
+    <span><i style="background:var(--lo)"></i>Lebih ringan · 4 soal</span>
+  </div>
+  <div class="bar">
+    <div class="tabs" id="tabs">
+      <button class="tab on" data-v="topik">Topik</button>
+      <button class="tab" data-v="prio">Prioritas</button>
+      <button class="tab" data-v="pekan">Pekan</button>
+      <button class="tab" data-v="dosen">Dosen</button>
+    </div>
+    <input id="q" type="search" placeholder="Cari kuliah atau dosen">
+  </div>
+  <div id="out"></div>
+  <div class="empty" id="empty">Tidak ada kuliah yang cocok.</div>
+  <footer>Dibuat oleh Ranger HQ · Semester 7 · Blok Family Medicine</footer>
+</div>
+<script>
+/* ===== LINK RANGKUMAN =====
+   Format: nomor kuliah (sesuai blueprint) : "nama file persis",
+   Contoh: 1: "Lingkup Kedokteran Keluarga - dr Yusuf.html", */
+var LINKS = {
+  1: "K.1 Lingkup Definisi Kedokteran Keluarga - dr. Yusuf.html",
+  2: "K.2 Rekam Medis Holistik Komprehensif - dr. Harti.html",
+  3: "K.3 Identifikasi Risiko Kesehatan dalam Keluarga - dr. Agil.html",
+  4: "K.4 Genogram dalam Praktik Kedokteran - dr Anika.html",
+  5: "K.5 Prinsip Pendidikan Kesehatan - Dr. dr. Burhannudin Ichsan.html",
+  6: "K.6 Pemanfaatan Aplikasi Digital - dr. Yusuf.html",
+  7: "K.4 Praktik Kedokteran Berpusat pada Pasien dan Keluarga - dr. Anika.html",
+  8: "K.8 Pengelolaan Klinik  dan UGD - dr. Iskandar.html",
+  9: "K.9 Konseling dan Family Meeting - dr. Agil.html",
+  10: "K.10 Telaah Kritis dan EBM - Dr. dr. Burhannudin Ichsan.html",
+  11: "K.11 Transitional Care - dr. Harti.html",
+  12: "K.12 Paliatif Care - dr. Harti.html",
+  
+};
+
+/* ===== DATA KULIAH =====  [no, judul, topik, dosen, jumlah soal, pekan] */
+var D = [
+[1,"Lingkup dan Definisi Ilmu dan Praktik Kedokteran Keluarga",0,"Yusuf Alam Romadhon",7,"I"],
+[2,"Penulisan Status Pemeriksaan Klinis Kedokteran Keluarga",1,"Harti Rahmi Aunurul Lisa",7,"I"],
+[3,"Identifikasi Risiko Kesehatan dalam Keluarga",1,"Agil Priambodo",7,"I"],
+[4,"Genogram dalam Praktik Kedokteran Keluarga",1,"Anika Candrasari",8,"I"],
+[5,"Prinsip Pendidikan Kesehatan pada Individu dan Kelompok",2,"Burhannudin Ichsan",7,"I"],
+[6,"Pemanfaatan Aplikasi Digital dalam Pengelolaan Kesehatan Keluarga",3,"Yusuf Alam Romadhon",4,"I"],
+[7,"Praktik Kedokteran Berpusat pada Pasien dan Keluarga",0,"Anika Candrasari",8,"I"],
+[8,"Pengelolaan Rawat Jalan, Rawat Inap, dan Gawat Darurat",3,"Iskandar",8,"II"],
+[9,"Konseling dan Family Meeting",2,"Agil Priambodo",8,"II"],
+[10,"Telaah Kritis dan Evidence Based Medicine",2,"Burhannudin Ichsan",8,"II"],
+[11,"Transitional Care dalam Pelayanan Kedokteran",4,"Harti Rahmi Aunurul Lisa",8,"II"],
+[12,"Prinsip Dasar Pelayanan Paliatif di Layanan Primer",4,"Harti Rahmi Aunurul Lisa",8,"II"],
+[13,"Pelayanan Kedokteran Primer Berorientasi Budaya Lokal",0,"Agil Priambodo",4,"II"],
+[14,"Etika: Kontinuitas dan Batas Relasi dalam Kedokteran Keluarga",5,"Yusuf Alam Romadhon",4,"II"],
+[15,"Keislaman: Hidup Berkeluarga dalam Islam",5,"Yusuf Alam Romadhon",4,"II"]
+];
+var TOPIK = ["Konsep dan Praktik Kedokteran Keluarga","Penilaian Keluarga","Komunikasi, Edukasi, dan Bukti","Layanan dan Manajemen","Kesinambungan Layanan","Etika dan Keislaman"];
+var PRIO = [[8,"Prioritas tinggi","8 soal"],[7,"Prioritas sedang","7 soal"],[4,"Lebih ringan","4 soal"]];
+var PEKAN = [["I","Pekan I"],["II","Pekan II"]];
+var view = "topik";
+
+/* tanda sudah dibaca disimpan di browser masing-masing (localStorage) */
+var READ = {};
+try { READ = JSON.parse(localStorage.getItem("fm-read") || "{}"); } catch(e) {}
+
+function item(d){
+  var no=d[0], p="p"+d[4]+(READ[no]?" done":""), href=LINKS[no];
+  var inner = '<div class="no">'+no+'</div><div class="t"><b>'+d[1]+'</b><span>'+d[3]+' · Pekan '+d[5]+'</span>'+(href?'':'<em class="soon">rangkuman segera</em>')+'</div><div class="pill">'+d[4]+' soal</div><button class="chk" data-no="'+no+'" title="Tandai sudah dibaca" aria-label="Tandai sudah dibaca">'+(READ[no]?"\u2713":"")+'</button>';
+  return href ? '<a class="it '+p+'" href="'+encodeURI(href)+'">'+inner+'</a>' : '<div class="it '+p+'">'+inner+'</div>';
+}
+function section(title, note, rows){
+  if(!rows.length) return "";
+  return '<details open><summary><h2>'+title+'</h2><span class="n">'+note+'</span></summary><div class="list">'+rows.map(item).join("")+'</div></details>';
+}
+function render(){
+  var q=document.getElementById("q").value.trim().toLowerCase();
+  var rows=D.filter(function(d){return !q || (d[1]+" "+d[3]+" "+d[0]).toLowerCase().indexOf(q)>-1;});
+  var h="";
+  if(view==="topik"){
+    TOPIK.forEach(function(t,i){var r=rows.filter(function(d){return d[2]===i;}); h+=section(t, r.length+" kuliah", r);});
+  } else if(view==="prio"){
+    PRIO.forEach(function(p){var r=rows.filter(function(d){return d[4]===p[0];}); h+=section(p[1], r.length+" kuliah · "+p[2], r);});
+  } else if(view==="pekan"){
+    PEKAN.forEach(function(p){var r=rows.filter(function(d){return d[5]===p[0];}); h+=section(p[1], r.length+" kuliah", r);});
+  } else {
+    var names=[]; D.forEach(function(d){if(names.indexOf(d[3])<0)names.push(d[3]);});
+    names.forEach(function(n){var r=rows.filter(function(d){return d[3]===n;}); h+=section(n, r.length+" kuliah", r);});
+  }
+  document.getElementById("out").innerHTML=h;
+  document.getElementById("empty").style.display=rows.length?"none":"block";
+  document.getElementById("prog").textContent=Object.keys(READ).length+" dari "+D.length+" kuliah sudah dibaca";
+}
+document.getElementById("tabs").addEventListener("click",function(e){
+  var b=e.target.closest(".tab"); if(!b) return;
+  view=b.dataset.v;
+  document.querySelectorAll(".tab").forEach(function(t){t.classList.toggle("on",t===b);});
+  render();
+});
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("out").addEventListener("click",function(e){
+  var b=e.target.closest(".chk"); if(!b) return;
+  e.preventDefault();
+  var n=b.dataset.no;
+  if(READ[n]) delete READ[n]; else READ[n]=1;
+  try { localStorage.setItem("fm-read",JSON.stringify(READ)); } catch(x) {}
+  render();
+});
+render();
+</script>
+</body>
+</html>

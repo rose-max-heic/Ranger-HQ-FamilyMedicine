@@ -1,0 +1,1637 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🩺 Rekam Medis Holistik Komprehensif (RMHK) — dr. Harti Rahmi Aunurul Lisa, Sp.KKLP · Blok FM</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --p:#DB2777;--p-deep:#9D174D;--p-mid:#EC4899;--p-light:#F9A8D4;--p-pale:#FCE7F3;
+  --rose:#F472B6;--rose-deep:#9D174D;--rose-pale:#FDF2F8;
+  --mint:#5FB894;--mint-deep:#2F7F63;--mint-pale:#E3F5EC;
+  --peach:#E8A87C;--peach-deep:#B8693A;--peach-pale:#FDF0E6;
+  --sky:#60A5FA;--sky-deep:#2563EB;--sky-pale:#DBEAFE;
+  --bg:#FFF8FB;--card:#fff;--text:#2E1A27;--muted:#7A5A70;--border:#F5DCEA;--shadow:rgba(219,39,119,.10);--alt:#FFFAFD;
+  --th1:#9D174D;--th2:#2563EB;
+  --g1:#9D174D;--g2:#DB2777;--g3:#3B82F6;--g4:#93C5FD;--g-em:#DBEAFE;
+}
+[data-theme="dark"]{
+  --p:#F472B6;--p-deep:#FBCFE8;--p-mid:#EC4899;--p-light:#9D174D;--p-pale:#3A1A2C;
+  --rose:#F472B6;--rose-deep:#FBCFE8;--rose-pale:#3A1A2C;
+  --mint:#6BCBA2;--mint-deep:#8FE0BE;--mint-pale:#173226;
+  --peach:#EDB287;--peach-deep:#F2C29E;--peach-pale:#3A2A1A;
+  --sky:#60A5FA;--sky-deep:#93C5FD;--sky-pale:#162B3A;
+  --bg:#170D15;--card:#211321;--text:#FBEFF6;--muted:#D1A9C2;--border:#4A2A3E;--shadow:rgba(0,0,0,.45);--alt:#1C1019;
+  --th1:#500C2C;--th2:#1E3A8A;
+  --g1:#500C2C;--g2:#9D174D;--g3:#1E3A8A;--g4:#3B82F6;--g-em:#1E3A8A;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.75;transition:background .25s,color .25s}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--g1) 0%,var(--g2) 40%,var(--g3) 72%,var(--g4) 100%);padding:60px 52px 52px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-120px;right:-80px;width:480px;height:480px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero::after{content:'';position:absolute;bottom:-100px;left:6%;width:320px;height:320px;border-radius:50%;background:rgba(232,168,124,.12)}
+.hero-eyebrow{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.92);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:5px 16px;border-radius:20px;margin-bottom:20px;position:relative;z-index:1}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(30px,4.5vw,52px);font-weight:900;color:#fff;line-height:1.12;margin-bottom:14px;position:relative;z-index:1}
+.hero h1 em{font-style:italic;color:var(--g-em)}
+.hero-sub{color:rgba(255,255,255,.8);font-size:14.5px;font-weight:300;max-width:620px;line-height:1.7;position:relative;z-index:1}
+.hero-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;position:relative;z-index:1}
+.pill{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);color:#fff;padding:6px 16px;border-radius:30px;font-size:12px;font-weight:500}
+
+/* NAV */
+.sticky-nav{position:sticky;top:0;z-index:200;background:linear-gradient(90deg,var(--g1),var(--g2));display:flex;align-items:stretch;box-shadow:0 3px 20px rgba(11,59,59,.45)}
+.nav-scroll{display:flex;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav-scroll::-webkit-scrollbar{display:none}
+.nav-btn{background:none;border:none;color:rgba(214,245,238,.7);font-family:inherit;font-size:12px;font-weight:500;letter-spacing:.4px;padding:13px 17px;white-space:nowrap;cursor:pointer;border-bottom:2px solid transparent;transition:all .2s}
+.nav-btn:hover,.nav-btn.active{color:#fff;border-bottom-color:var(--peach)}
+.nav-tools{display:flex;align-items:center;gap:6px;padding:0 10px;border-left:1px solid rgba(255,255,255,.15)}
+.tool-btn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:20px;padding:5px 12px;font-family:inherit;font-size:12px;cursor:pointer;white-space:nowrap;transition:background .2s}
+.tool-btn:hover{background:rgba(255,255,255,.25)}
+
+/* LAYOUT */
+.container{max-width:960px;margin:0 auto;padding:40px 24px 90px}
+.section{display:none;animation:fadeUp .3s ease}
+.section.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.section-heading{font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:var(--p-deep);margin-bottom:6px;line-height:1.2}
+.section-desc{color:var(--muted);font-size:13.5px;padding-bottom:16px;border-bottom:2px solid var(--border);margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:24px}
+.chips a{font-size:11.5px;font-weight:600;color:var(--p-deep);background:var(--p-pale);border:1px solid var(--border);padding:4px 12px;border-radius:20px;cursor:pointer;transition:all .15s}
+.chips a:hover{background:var(--p);color:#fff;border-color:var(--p)}
+.chips-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);width:100%}
+
+/* CARDS */
+.card{background:var(--card);border-radius:18px;padding:24px 28px;margin-bottom:20px;border:1px solid var(--border);box-shadow:0 2px 14px var(--shadow);scroll-margin-top:70px}
+.card-title{font-family:'Lora',serif;font-size:17px;font-weight:600;color:var(--p-deep);margin-bottom:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.card p{font-size:14px;margin-bottom:8px}
+.card p:last-child{margin-bottom:0}
+.sub{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+
+/* TAGS */
+.tg{display:inline-block;font-family:'DM Sans',sans-serif;font-size:9.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:3px 9px;border-radius:12px;vertical-align:middle;white-space:nowrap}
+.tg.hy{background:#E8A87C;color:#4A2810}
+.tg.mm{background:#D4788A;color:#fff}
+.tg.ct{background:#C0392B;color:#fff}
+.tg.fa{background:#2F6F96;color:#fff}
+.tg.dr{background:linear-gradient(90deg,#8E44AD,#C070E8);color:#fff}
+.tg.add{background:transparent;border:1px dashed var(--muted);color:var(--muted)}
+
+/* ALERTS */
+.alert{padding:13px 17px;border-radius:11px;margin:13px 0;font-size:13.5px;display:flex;gap:10px;line-height:1.65}
+.alert>div{flex:1}
+.alert-teal{background:var(--p-pale);border-left:4px solid var(--p);color:var(--p-deep)}
+.alert-rose{background:var(--rose-pale);border-left:4px solid var(--rose);color:var(--rose-deep)}
+.alert-mint{background:var(--mint-pale);border-left:4px solid var(--mint);color:var(--mint-deep)}
+.alert-peach{background:var(--peach-pale);border-left:4px solid var(--peach);color:var(--peach-deep)}
+.alert-sky{background:var(--sky-pale);border-left:4px solid var(--sky);color:var(--sky-deep)}
+.alert-icon{flex-shrink:0;font-size:15px;margin-top:1px}
+
+/* DR NOTE */
+.dr-note{background:linear-gradient(135deg,var(--p-pale),var(--peach-pale));border:1.5px solid var(--p-light);border-radius:13px;padding:14px 18px;margin:14px 0;font-size:13.5px;line-height:1.7}
+.dr-note::before{content:'🎤 dr. Harti Rahmi Aunurul Lisa, Sp.KKLP menekankan: ';font-weight:700;color:var(--p-deep)}
+
+/* TABLES */
+.table-wrap{overflow-x:auto;border-radius:12px;border:1px solid var(--border);margin:10px 0 16px}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:520px}
+th{background:linear-gradient(90deg,var(--th1),var(--th2));color:#fff;padding:10px 13px;text-align:left;font-weight:600;font-size:12px;letter-spacing:.3px}
+td{padding:9px 13px;border-bottom:1px solid var(--border);vertical-align:top;font-size:13px}
+tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:var(--alt)}
+tr:hover td{background:var(--p-pale)}
+
+/* GRIDS */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:760px){.grid-3,.grid-4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}}
+.mini-card{background:var(--alt);border:1px solid var(--border);border-radius:13px;padding:14px 16px}
+.mini-card h4{font-family:'Lora',serif;font-size:14px;color:var(--p-deep);margin-bottom:6px}
+.mini-card p,.mini-card li{font-size:12.8px;color:var(--muted);line-height:1.6}
+.mini-card ul{padding-left:16px}
+.mini-card .arrow{display:block;margin-top:6px;font-weight:700;color:var(--rose-deep);font-size:12.5px}
+
+.styled-list{list-style:none;padding:0}
+.styled-list li{padding:7px 0 7px 24px;border-bottom:1px solid var(--border);font-size:13.5px;position:relative;line-height:1.65}
+.styled-list li::before{content:'◆';position:absolute;left:0;color:var(--p-light);font-size:9px;top:11px}
+.styled-list li:last-child{border-bottom:none}
+
+/* CLINICAL REASONING */
+.cr-box{background:linear-gradient(135deg,var(--p-pale),var(--sky-pale));border:1.5px solid var(--p-light);border-radius:14px;padding:18px 22px;margin:14px 0}
+.cr-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--p-deep);margin-bottom:10px}
+.cr-steps{counter-reset:cr;list-style:none;padding:0}
+.cr-steps li{counter-increment:cr;padding:7px 0 7px 36px;position:relative;font-size:13.5px;border-bottom:1px solid rgba(46,143,143,.2);line-height:1.65}
+.cr-steps li:last-child{border-bottom:none}
+.cr-steps li::before{content:counter(cr);position:absolute;left:0;top:8px;width:24px;height:24px;background:var(--p-mid);color:#fff;border-radius:50%;font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:700}
+
+/* FLOW */
+.flow{display:flex;flex-direction:column;align-items:stretch;gap:0;margin:12px 0}
+.flow .fb{background:var(--p-pale);border:1.5px solid var(--p-light);border-radius:11px;padding:10px 14px;font-size:13px;text-align:center}
+.flow .fb small{display:block;color:var(--muted);font-size:11.5px}
+.flow .fa{text-align:center;color:var(--p);font-size:16px;line-height:1.2;padding:2px 0}
+.flow .fb.warn{background:var(--rose-pale);border-color:var(--rose)}
+.flow .fb.ok{background:var(--mint-pale);border-color:var(--mint)}
+
+/* MNEMONIC */
+.mnemonic{background:linear-gradient(135deg,var(--p-pale),var(--peach-pale));border:2px solid var(--p-light);border-radius:15px;padding:18px 22px;margin:14px 0}
+.mnemonic-label{font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--p-deep);margin-bottom:6px}
+.mnemonic-text{font-family:'Playfair Display',serif;font-size:19px;color:var(--text);font-weight:700}
+.mnemonic-sub{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6}
+
+/* HIGHLIGHTS */
+.hl-t,.hl-r,.hl-m,.hl-p{padding:1px 7px;border-radius:5px;font-weight:600;font-size:13px}
+.hl-t{background:var(--p-pale);color:var(--p-deep)}
+.hl-r{background:var(--rose-pale);color:var(--rose-deep)}
+.hl-m{background:var(--mint-pale);color:var(--mint-deep)}
+.hl-p{background:var(--peach-pale);color:var(--peach-deep)}
+mark{background:#FFE08A;color:#3a2a00;padding:0 2px;border-radius:3px}
+
+/* COLLAPSE */
+.collapse-btn{background:none;border:none;width:100%;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:0;font-family:inherit;color:var(--p-deep);font-weight:600;font-size:14px}
+.collapse-btn .chev{transition:transform .25s;font-size:11px;color:var(--muted)}
+.collapse-btn.open .chev{transform:rotate(180deg)}
+.collapse-body{display:none;margin-top:14px;padding-top:14px;border-top:1px solid var(--border)}
+.collapse-body.open{display:block;animation:fadeUp .25s ease}
+
+/* COMPARE */
+.compare-wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.compare-col{border-radius:13px;padding:16px 18px;border:2px solid}
+.compare-col.left{background:var(--p-pale);border-color:var(--p-light)}
+.compare-col.right{background:var(--rose-pale);border-color:var(--rose)}
+.compare-col h4{font-family:'Lora',serif;font-size:15px;margin-bottom:8px}
+.compare-col.left h4{color:var(--p-deep)}
+.compare-col.right h4{color:var(--rose-deep)}
+.compare-col li{font-size:13px;margin-left:16px;margin-bottom:3px}
+@media(max-width:600px){.compare-wrap{grid-template-columns:1fr}}
+
+/* SOROTAN / BANK TAG */
+.cohort-tag{display:inline-block;font-size:10px;font-weight:700;padding:2px 9px;border-radius:6px;margin:1px;color:#fff}
+.cohort-arthron{background:#B8566A}
+.cohort-aorta{background:#3E9C7C}
+.cohort-axon{background:#7A68B8}
+.cohort-ub{background:#C07A3A}
+
+/* GLOSSARY */
+.gl-filter{width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:11px;background:var(--card);color:var(--text);font-family:inherit;font-size:14px;margin-bottom:14px}
+.gl{padding:11px 0;border-bottom:1px solid var(--border)}
+.gl:last-child{border-bottom:none}
+.gl b{color:var(--p-deep)}
+.gl span{font-size:13.5px;color:var(--text)}
+
+/* QUIZ */
+.quiz-progress{display:flex;gap:6px;margin-bottom:26px;flex-wrap:wrap}
+.pdot{width:11px;height:11px;border-radius:50%;background:var(--border);transition:background .3s}
+.pdot.ok{background:var(--mint)}
+.pdot.no{background:var(--rose)}
+.quiz-q{background:var(--card);border:1.5px solid var(--border);border-radius:18px;padding:30px 26px 24px;margin-bottom:26px;position:relative}
+.q-num{position:absolute;top:-12px;left:22px;background:linear-gradient(90deg,var(--th1),var(--rose-deep));color:#fff;font-size:11px;font-weight:700;letter-spacing:1px;padding:4px 16px;border-radius:10px}
+.q-lvl{position:absolute;top:-12px;right:22px;background:var(--peach);color:#4A2810;font-size:11px;font-weight:800;padding:4px 12px;border-radius:10px}
+.q-vignette{background:linear-gradient(135deg,var(--p-pale),var(--peach-pale));border-left:4px solid var(--p-light);border-radius:0 11px 11px 0;padding:14px 17px;font-size:13.5px;line-height:1.7;margin-bottom:16px}
+.q-question{font-weight:600;font-size:14px;margin-bottom:14px}
+.q-opts{display:flex;flex-direction:column;gap:8px}
+.q-opt{background:var(--alt);border:1.5px solid var(--border);border-radius:11px;padding:11px 15px;font-size:13.5px;cursor:pointer;text-align:left;font-family:inherit;display:flex;gap:10px;align-items:flex-start;transition:all .18s;color:var(--text)}
+.q-opt:hover:not(:disabled){border-color:var(--p);background:var(--p-pale)}
+.q-opt .ol{font-weight:700;font-size:12px;min-width:22px;height:22px;border-radius:50%;background:var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.q-opt.correct{background:var(--mint-pale)!important;border-color:var(--mint)!important;color:var(--mint-deep)}
+.q-opt.correct .ol{background:var(--mint);color:#fff}
+.q-opt.wrong{background:var(--rose-pale)!important;border-color:var(--rose)!important;color:var(--rose-deep)}
+.q-opt.wrong .ol{background:var(--rose);color:#fff}
+.q-opt:disabled{cursor:default}
+.q-exp{display:none;margin-top:16px}
+.q-exp.show{display:block;animation:fadeUp .3s ease}
+.rz{border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:13px;line-height:1.65;border-left:3px solid}
+.rz.ok{background:var(--mint-pale);border-color:var(--mint);color:var(--mint-deep)}
+.rz.no{background:var(--alt);border-color:var(--border);color:var(--text)}
+.rz b{display:block;margin-bottom:2px}
+.rz-concept{background:var(--p-pale);border:1.5px solid var(--p-light);border-radius:11px;padding:12px 16px;font-size:13px;margin-top:10px;color:var(--p-deep)}
+.score-card{background:linear-gradient(135deg,var(--g1),var(--g3),var(--g4));color:#fff;border-radius:22px;padding:44px;text-align:center;display:none;margin-top:28px}
+.score-card.show{display:block;animation:fadeUp .4s ease}
+.score-big{font-family:'Playfair Display',serif;font-size:76px;font-weight:900;color:#E1F3F1;line-height:1;margin:10px 0}
+.btn{background:var(--p);color:#fff;border:none;border-radius:30px;padding:10px 24px;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer;transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:var(--p-pale);color:var(--p-deep);border:1px solid var(--border)}
+.btn.rose{background:var(--rose-deep);color:#fff}
+[data-theme="dark"] .btn.rose{color:#3A1F27}
+.btn-restart{margin-top:22px;background:#fff;color:var(--g1)}
+
+/* FLASHCARD */
+.fc-wrap{max-width:560px;margin:0 auto}
+.fc-meta{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.fc-scene{perspective:1100px;height:290px;margin-bottom:16px}
+.fc{position:relative;width:100%;height:100%;transition:transform .55s;transform-style:preserve-3d;cursor:pointer}
+.fc.flip{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:20px;padding:28px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:2px solid var(--p-light);overflow:auto}
+.fc-front{background:var(--card);font-family:'Lora',serif;font-size:18px;font-weight:600;color:var(--p-deep)}
+.fc-back{background:linear-gradient(135deg,var(--p-pale),var(--mint-pale));transform:rotateY(180deg);font-size:14.5px;line-height:1.7}
+.fc-hint{font-size:11px;color:var(--muted);margin-top:14px;font-family:'DM Sans',sans-serif;font-weight:400}
+.fc-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+
+/* FLOATS */
+.fab-stack{position:fixed;bottom:22px;right:22px;z-index:9000;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab{border:none;border-radius:50px;padding:11px 18px;font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer;color:#fff;display:flex;align-items:center;gap:8px;box-shadow:0 6px 22px rgba(0,0,0,.28);transition:transform .2s}
+.fab:hover{transform:translateY(-3px)}
+.fab.dr{background:linear-gradient(135deg,#4A1060,#C070E8)}
+.fab.jump{background:linear-gradient(135deg,var(--g1),var(--g3))}
+.pulse{width:9px;height:9px;border-radius:50%;background:#FFB0C0;animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.7}}
+.jump-panel{display:none;position:fixed;bottom:130px;right:22px;z-index:9001;background:var(--card);border:1.5px solid var(--border);border-radius:16px;padding:12px;width:250px;max-height:60vh;overflow-y:auto;box-shadow:0 10px 36px rgba(0,0,0,.3)}
+.jump-panel.open{display:block;animation:fadeUp .2s ease}
+.jump-panel button{display:block;width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:13px;padding:8px 10px;border-radius:8px;cursor:pointer;color:var(--text)}
+.jump-panel button:hover{background:var(--p-pale)}
+.jump-panel button.cur{background:var(--p-pale);color:var(--p-deep);font-weight:700}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(10,20,20,.82);z-index:99999;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px)}
+.modal-overlay.open{display:flex;animation:fadeUp .3s ease}
+.modal-box{background:linear-gradient(160deg,#1A0A2E,#2E1050);border:2px solid #C070E8;border-radius:24px;max-width:700px;width:100%;max-height:86vh;overflow-y:auto;padding:30px;position:relative;box-shadow:0 20px 60px rgba(180,60,220,.4)}
+.modal-close{position:absolute;top:14px;right:16px;background:rgba(255,255,255,.1);border:none;color:#fff;font-size:18px;width:34px;height:34px;border-radius:50%;cursor:pointer}
+.modal-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#E8D0FF;margin-bottom:6px}
+.modal-sub{color:rgba(255,255,255,.55);font-size:12.5px;margin-bottom:22px}
+.modal-item{background:rgba(255,255,255,.05);border:1px solid rgba(192,112,232,.25);border-radius:12px;padding:16px 16px 12px;margin-bottom:14px;position:relative}
+.modal-item-num{position:absolute;top:-9px;left:14px;background:linear-gradient(90deg,#C070E8,#9B40C8);color:#fff;font-size:10px;font-weight:800;padding:2px 10px;border-radius:10px;letter-spacing:.1em}
+.modal-item-q{color:#E8C8FF;font-weight:600;font-size:13.5px;margin-bottom:5px}
+.modal-item-a{color:rgba(255,255,255,.82);font-size:13px;line-height:1.65}
+.modal-item-a b{color:#A0FFD8}
+
+/* SEARCH */
+.search-overlay{display:none;position:fixed;inset:0;background:rgba(10,20,20,.7);z-index:99998;padding:70px 16px 16px;backdrop-filter:blur(3px)}
+.search-overlay.open{display:block}
+.search-box{max-width:680px;margin:0 auto;background:var(--card);border-radius:18px;border:1.5px solid var(--border);box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:hidden}
+.search-box input{width:100%;border:none;border-bottom:1.5px solid var(--border);padding:16px 20px;font-family:inherit;font-size:15px;background:var(--card);color:var(--text);outline:none}
+.search-res{max-height:60vh;overflow-y:auto}
+.sr{padding:12px 20px;border-bottom:1px solid var(--border);cursor:pointer}
+.sr:hover{background:var(--p-pale)}
+.sr .sr-t{font-weight:700;font-size:13.5px;color:var(--p-deep)}
+.sr .sr-s{font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.sr .sr-x{font-size:12.5px;color:var(--text);margin-top:2px}
+.sr-empty{padding:22px;text-align:center;color:var(--muted);font-size:13.5px}
+
+@media(max-width:600px){
+  .hero{padding:36px 20px 32px}.container{padding:26px 14px 90px}.card{padding:18px 18px}
+  .nav-tools .tool-btn span{display:none}
+  .fc-scene{height:320px}
+}
+
+[data-theme="dark"] .hero,[data-theme="dark"] .card,[data-theme="dark"] .fab{border:1px solid rgba(255,255,255,.15)}
+.hero a{color:#fff}
+.co-astro{background:#6B5CA5}.co-avic{background:#2F7F9C}.co-arth{background:#B8566A}.co-aorta{background:#3E9C7C}.co-amyg{background:#9A6B2F}.co-ubfm{background:#C07A3A}.co-q2{background:#B03A48}.co-list{background:#6E7781}
+.q-src{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:8px;margin:2px 0 8px}
+.q-src.rep{background:var(--rose-pale);color:var(--rose-deep);border:1px solid var(--rose)}
+.q-src.sim{background:var(--sky-pale);color:var(--sky-deep);border:1px solid var(--sky)}
+.q-src.new{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
+.quiz-legend{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 14px;font-size:12px}
+.fig{margin:16px 0;background:var(--alt);border:1px solid var(--border);border-radius:14px;padding:14px;text-align:center}
+.fig svg{width:100%;height:auto;max-height:520px;cursor:zoom-in;display:block;margin:0 auto}
+.fig img{max-width:100%;height:auto;border-radius:9px;cursor:zoom-in;display:block;margin:0 auto}
+.fig-cap{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.55;text-align:left}
+.fig-cap::before{content:'🔍 klik gambar untuk memperbesar · ';font-weight:700;color:var(--p)}
+.lb-overlay{display:none;position:fixed;inset:0;background:rgba(5,15,15,.9);z-index:100000;align-items:center;justify-content:center;flex-direction:column;padding:24px;cursor:zoom-out}
+.lb-overlay.open{display:flex}.lb-box{background:var(--card);border-radius:14px;padding:14px;max-width:96vw;max-height:84vh;overflow:auto}
+.lb-box svg{width:min(1100px,92vw);height:auto}.lb-box img{max-width:92vw;max-height:80vh}.lb-cap{color:#dff;font-size:13px;margin-top:12px;max-width:900px;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-eyebrow">🩺 Blok Family Medicine · dr. Harti Rahmi Aunurul Lisa, Sp.KKLP · Semester 7</div>
+  <h1>Rekam Medis Holistik Komprehensif <em>(RMHK)</em><br>Penulisan Status Pemeriksaan Klinis Kedokteran Keluarga</h1>
+  <p class="hero-sub">Dari 11 slide dan bank soal. Intinya: RMHK menyatukan data klinis dengan aspek personal, keluarga, psikososial, dan lingkungan, lalu dipakai untuk merumuskan diagnosis holistik dan pengelolaan komprehensif.</p>
+  <div class="hero-pills">
+    <span class="pill">🧭 Asesmen A–P</span>
+    <span class="pill">🧬 Genogram &amp; APGAR</span>
+    <span class="pill">🏥 PCC · FOMC · COPC</span>
+    <span class="pill">📊 Analisis bank soal</span>
+    <span class="pill">🖼️ 2 ilustrasi</span>
+    <span class="pill">🧠 <span class="qn"></span> Soal + 28 Flashcard</span>
+  </div>
+</div>
+
+<div class="sticky-nav" id="mainNav">
+  <div class="nav-scroll">
+    <button class="nav-btn active" data-sec="overview" onclick="show('overview')">🏠 Overview</button>
+    <button class="nav-btn" data-sec="konsep" onclick="show('konsep')">📘 Konsep Holistik</button>
+    <button class="nav-btn" data-sec="komprehensif" onclick="show('komprehensif')">🧩 Komprehensif</button>
+    <button class="nav-btn" data-sec="alur" onclick="show('alur')">🔀 Alur &amp; Sistematika</button>
+    <button class="nav-btn" data-sec="bank" onclick="show('bank')">📊 Analisis Soal</button>
+    <button class="nav-btn" data-sec="glosarium" onclick="show('glosarium')">📖 Glosarium</button>
+    <button class="nav-btn" data-sec="ringkas" onclick="show('ringkas')">⚡ Ringkasan</button>
+    <button class="nav-btn" data-sec="quiz" onclick="show('quiz')">🧠 Quiz</button>
+    <button class="nav-btn" data-sec="flash" onclick="show('flash')">🃏 Flashcard</button>
+  </div>
+  <div class="nav-tools">
+    <button class="tool-btn" onclick="openSearch()">🔍 <span>Cari</span></button>
+    <button class="tool-btn" id="themeBtn" onclick="toggleTheme()">🌙 <span>Gelap</span></button>
+  </div>
+</div>
+<div class="container">
+
+<div id="sec-overview" class="section active">
+  <h2 class="section-heading">RMHK: dari data ke diagnosis holistik</h2>
+  <p class="section-desc">Guide ini mengikuti slide: paradigma kedokteran keluarga, konsep holistik dan komprehensif, lalu cara mengisi RMHK bagian demi bagian.</p>
+
+  <div class="card" id="c-tujuan" data-t="Tujuan belajar">
+    <div class="card-title">🎯 Tujuan Belajar</div>
+    <ul class="styled-list">
+      <li>Menjelaskan konsep pelayanan holistik dan komprehensif dalam kedokteran keluarga.</li>
+      <li>Memahami tujuan dan sistematika pengisian RMHK.</li>
+      <li>Melakukan asesmen individu, keluarga, dan lingkungan, lalu merumuskan diagnosis holistik.</li>
+      <li>Menggunakan family assessment tools (APGAR, genogram, SCREEM).</li>
+      <li>Menyusun pengelolaan komprehensif berdasarkan PCC, FOMC, dan COPC, serta rencana kesinambungan pelayanan.</li>
+    </ul>
+    <div class="alert alert-sky"><span class="alert-icon">⚠️</span><div><b>Catatan sumber:</b> slide ini tidak punya transkrip kuliah dan tidak ada tautan rekaman yang dilampirkan. Isi guide berasal dari 11 slide PDF dan bank soal. Penekanan lisan dosen belum masuk.</div></div>
+  </div>
+
+  <div class="card" id="c-peta" data-t="Alur materi">
+    <div class="card-title">🗺️ Alur Materi</div>
+    <div class="flow">
+      <div class="fb"><b>1. Paradigma</b><small>disease-oriented vs person-centered, lalu integrasi</small></div><div class="fa">▼</div>
+      <div class="fb"><b>2. Holistik &amp; komprehensif</b><small>6 dimensi, PCC/FOMC/COPC, continuity of care</small></div><div class="fa">▼</div>
+      <div class="fb"><b>3. Mengisi RMHK</b><small>asesmen A–H, family tools, diagnosis holistik, pengelolaan</small></div><div class="fa">▼</div>
+      <div class="fb ok"><b>4. Evaluasi</b><small>outcome individu, keluarga, komunitas</small></div>
+    </div>
+  </div>
+
+  <div class="card" id="c-legenda" data-t="Legenda penanda">
+    <div class="card-title">ℹ️ Legenda Penanda</div>
+    <p><span class="tg hy">High yield</span> <span class="tg mm">Must memorize</span> <span class="tg ct">Common trap</span> <span class="tg fa">Sering keluar</span> <span class="tg add">Tambahan / verifikasi</span></p>
+    <p style="font-size:13px;color:var(--muted)">⚠️ di quiz dan analisis berarti kunci tidak tertulis di bank, atau kunci bank meragukan. Cek sebelum dipakai sebagai pegangan.</p>
+  </div>
+</div>
+
+<div id="sec-konsep" class="section">
+  <h2 class="section-heading">📘 Paradigma &amp; Konsep Holistik</h2>
+  <p class="section-desc">Dari "penyakit apa yang diderita pasien" menjadi "siapa pasien yang mengalami penyakit ini, dan dalam konteks apa".</p>
+
+  <div class="card" id="c-same" data-t="Same disease different patients">
+    <div class="card-title">⚖️ Same Disease, Different Patients <span class="tg hy">High yield</span></div>
+    <p>Slide membandingkan dua pasien dengan diagnosis sama, yaitu perempuan 65 tahun dengan hipertensi dan TD 170/95 mmHg. Pasien A memahami penyakitnya, rutin minum obat, dan keluarganya suportif. Pasien B belum memahami penyakitnya, tidak rutin minum obat, dukungan keluarga terbatas, dan sulit mengakses layanan.</p>
+    <div class="alert alert-mint"><span class="alert-icon">🔑</span><div><b>Pesan kunci slide:</b> <i>Same Disease ≠ Same Patient ≠ Same Management.</i> Diagnosis klinis yang sama tidak otomatis berarti pengelolaan yang sama.</div></div>
+  </div>
+
+  <div class="card" id="c-paradigma" data-t="Disease-oriented vs person-centered">
+    <div class="card-title">🔄 Disease-Oriented vs Person-Centered <span class="tg hy">High yield</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Aspek</th><th>Disease-oriented</th><th>Person-centered</th></tr>
+      <tr><td>Pertanyaan utama</td><td>"What disease does the patient have?"</td><td>"Who is the patient who has the disease?"</td></tr>
+      <tr><td>Fokus</td><td>Gejala, patofisiologi, diagnosis, pengobatan, komplikasi</td><td>Penyakit pasien, pengalaman sakit, nilai dan preferensi, kondisi psikososial, keluarga dan lingkungan, kualitas hidup</td></tr>
+    </table></div>
+    <div class="alert alert-peach"><span class="alert-icon">🎯</span><div>Integrasi keduanya menghasilkan rumus slide: <b>penyakit + individu + konteks kehidupan</b>.</div></div>
+  </div>
+
+  <div class="card" id="c-holistik" data-t="Konsep pelayanan holistik">
+    <div class="card-title">🌿 Konsep Pelayanan Holistik <span class="tg hy">High yield</span></div>
+    <p>Pelayanan holistik memandang pasien sebagai <b>manusia yang utuh</b> dengan berbagai dimensi kehidupan yang saling memengaruhi kesehatan. Enam dimensi dari slide:</p>
+    <figure class="fig"><svg viewBox="0 0 720 350" xmlns="http://www.w3.org/2000/svg" role="img"><line x1="360" y1="150" x2="220" y2="60" style="stroke:var(--muted);stroke-width:1.4"/><line x1="360" y1="150" x2="220" y2="160" style="stroke:var(--muted);stroke-width:1.4"/><line x1="360" y1="150" x2="220" y2="260" style="stroke:var(--muted);stroke-width:1.4"/><line x1="360" y1="150" x2="500" y2="60" style="stroke:var(--muted);stroke-width:1.4"/><line x1="360" y1="150" x2="500" y2="160" style="stroke:var(--muted);stroke-width:1.4"/><line x1="360" y1="150" x2="500" y2="260" style="stroke:var(--muted);stroke-width:1.4"/><circle cx="360" cy="150" r="58" style="fill:var(--alt);stroke:var(--p);stroke-width:2"/><text x="360" y="146" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--p-deep);font-weight:700">PASIEN</text><text x="360" y="163" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:var(--muted);font-weight:400;font-style:italic">The whole person</text><rect x="20" y="30" width="200" height="60" rx="12" style="fill:var(--card);stroke:var(--p);stroke-width:1.5"/><text x="120" y="56" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--p);font-weight:700">1. Biologis</text><text x="120" y="75" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:var(--muted);font-weight:400">Penyakit, fisik, faktor risiko</text><rect x="20" y="130" width="200" height="60" rx="12" style="fill:var(--card);stroke:var(--p);stroke-width:1.5"/><text x="120" y="156" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--p);font-weight:700">5. Spiritual</text><text x="120" y="175" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:var(--muted);font-weight:400">Keyakinan, makna hidup</text><rect x="20" y="230" width="200" height="60" rx="12" style="fill:var(--card);stroke:var(--p);stroke-width:1.5"/><text x="120" y="256" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--p);font-weight:700">6. Lingkungan</text><text x="120" y="275" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:var(--muted);font-weight:400">Rumah, akses layanan</text><rect x="500" y="30" width="200" height="60" rx="12" style="fill:var(--card);stroke:var(--sky-deep);stroke-width:1.5"/><text x="600" y="56" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--sky-deep);font-weight:700">2. Psikologis</text><text x="600" y="75" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:var(--muted);font-weight:400">Pikiran, emosi, stres</text><rect x="500" y="130" width="200" height="60" rx="12" style="fill:var(--card);stroke:var(--sky-deep);stroke-width:1.5"/><text x="600" y="156" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--sky-deep);font-weight:700">3. Sosial</text><text x="600" y="175" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:var(--muted);font-weight:400">Peran, pekerjaan, ekonomi</text><rect x="500" y="230" width="200" height="60" rx="12" style="fill:var(--card);stroke:var(--sky-deep);stroke-width:1.5"/><text x="600" y="256" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--sky-deep);font-weight:700">4. Kultural</text><text x="600" y="275" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:var(--muted);font-weight:400">Nilai, budaya, kebiasaan</text><text x="360" y="330" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--muted);font-weight:400;font-style:italic">Faktor apa saja yang menyebabkan, memperberat, atau mempertahankan masalah kesehatan pasien?</text></svg><figcaption class="fig-cap">Enam dimensi pasien dalam pelayanan holistik (biologis, psikologis, sosial, kultural, spiritual, lingkungan), dibuat ulang untuk guide.</figcaption></figure>
+    <div class="alert alert-rose"><span class="alert-icon">🪤</span><div><b>Common trap:</b> holistik itu melihat pasien sebagai manusia utuh, bukan sekadar menambah daftar masalah. Bank soal menjawab "pendekatan holistik" untuk pertanyaan "mempertimbangkan pasien, keluarga, dan komunitas, bio-psiko-sosial". Jadi kata kunci soalnya adalah <i>seluruh aspek pasien</i>.</div></div>
+  </div>
+</div>
+
+<div id="sec-komprehensif" class="section">
+  <h2 class="section-heading">🧩 Pelayanan Komprehensif: PCC, FOMC, COPC</h2>
+  <p class="section-desc">Komprehensif berarti mengelola berbagai kebutuhan kesehatan pasien secara menyeluruh, sesuai indikasi, dengan mempertimbangkan individu, keluarga, dan komunitas.</p>
+
+  <div class="card" id="c-pcc" data-t="PCC FOMC COPC">
+    <div class="card-title">🏥 Tiga Pendekatan Komprehensif <span class="tg hy">High yield</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Pendekatan</th><th>Berorientasi pada</th><th>Fokus</th></tr>
+      <tr><td><b>PCC</b> (Patient-Centered Care)</td><td>Pasien</td><td>Kebutuhan kesehatan individu, dengan lima tingkat pencegahan Leavell &amp; Clark</td></tr>
+      <tr><td><b>FOMC</b> (Family-Oriented Medical Care)</td><td>Keluarga</td><td>Kebutuhan dan fungsi keluarga, dinilai lewat family assessment</td></tr>
+      <tr><td><b>COPC</b> (Community-Oriented Primary Care)</td><td>Komunitas</td><td>Kebutuhan kesehatan komunitas: define → assessment → priority setting → intervention → monitoring &amp; evaluation</td></tr>
+    </table></div>
+    <div class="alert alert-sky"><span class="alert-icon">ℹ️</span><div><span class="tg add">Tambahan</span> Slide 7 mencatat bahwa pelayanan paliatif diberikan sesuai kebutuhan dan indikasi pasien, di luar klasifikasi Five Levels of Prevention klasik.</div></div>
+  </div>
+
+  <div class="card" id="c-l5" data-t="Lima tingkat pencegahan">
+    <div class="card-title">🛡️ Lima Tingkat Pencegahan (PCC, Leavell &amp; Clark) <span class="tg mm">Must memorize</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Level</th><th>Isi</th></tr>
+      <tr><td>Primer</td><td>(1) Health promotion, (2) specific protection</td></tr>
+      <tr><td>Sekunder</td><td>(3) Early diagnosis &amp; prompt treatment</td></tr>
+      <tr><td>Tersier</td><td>(4) Disability limitation, (5) rehabilitation</td></tr>
+    </table></div>
+    <div class="alert alert-rose"><span class="alert-icon">🪤</span><div><b>Trap:</b> vaksin masuk perlindungan spesifik (primer), skrining masuk sekunder, rehabilitasi masuk tersier. Jangan tertukar.</div></div>
+  </div>
+
+  <div class="card" id="c-fomc" data-t="Tiga peran keluarga">
+    <div class="card-title">👨‍👩‍👧 FOMC: Tiga Peran Keluarga <span class="tg hy">High yield</span></div>
+    <ul class="styled-list">
+      <li><b>Family as a resource</b>: keluarga sebagai sumber daya dalam perawatan.</li>
+      <li><b>Family as a risk factor</b>: keluarga sebagai faktor risiko, misalnya pola makan dan perilaku bersama.</li>
+      <li><b>Family as a unit of care</b>: keluarga sebagai unit yang dirawat bersama.</li>
+    </ul>
+    <p>Langkah FOMC di slide: identifikasi masalah dan sumber daya keluarga, family counseling, family empowerment, family-based health intervention, lalu evaluasi intervensi keluarga.</p>
+  </div>
+
+  <div class="card" id="c-cont" data-t="Continuity of care">
+    <div class="card-title">🔗 Continuity of Care <span class="tg mm">Must memorize</span></div>
+    <p>Kesinambungan dan koordinasi pelayanan, mencakup <b>follow-up, monitoring, coordination of care,</b> dan <b>evaluation</b>. Slide membaginya jadi tiga pertanyaan: <b>holistik</b> (bagaimana dokter memahami pasien), <b>komprehensif</b> (bagaimana dokter mengelola kebutuhan kesehatan pasien), dan <b>kontinu</b> (bagaimana dokter menjaga kesinambungan pelayanan).</p>
+  </div>
+</div>
+
+<div id="sec-alur" class="section">
+  <h2 class="section-heading">🔀 Alur Clinical Reasoning &amp; Sistematika RMHK</h2>
+  <p class="section-desc">RMHK disusun dari asesmen, lalu diagnosis holistik, pengelolaan, dan evaluasi. Setiap langkah saling terkait.</p>
+
+  <div class="card" id="c-stage" data-t="Clinical reasoning stages">
+    <div class="card-title">🧠 Clinical Reasoning dalam RMHK <span class="tg hy">High yield</span></div>
+    <ol class="styled-list">
+      <li><b>Stage 1 · Holistic assessment:</b> asesmen individu, keluarga, lalu lingkungan dan komunitas.</li>
+      <li><b>Stage 2 · Problem identification:</b> masalah klinis, personal, keluarga, dan lingkungan.</li>
+      <li><b>Stage 3 · Holistic diagnosis:</b> integrasi masalah klinis, personal, psikososial, keluarga, dan lingkungan.</li>
+      <li><b>Stage 4 · Comprehensive management:</b> PCC, FOMC, COPC.</li>
+      <li><b>Stage 5 · Continuity of care:</b> follow-up, monitoring, coordination, evaluation.</li>
+      <li><b>Stage 6 · Health outcomes:</b> hasil untuk individu, keluarga, dan komunitas.</li>
+    </ol>
+    <p>Umpan balik dari re-assessment dan follow-up kembali ke asesmen. Urutan kerja slide: <b>collect → interpret → integrate → plan → evaluate</b>.</p>
+    <div class="alert alert-mint"><span class="alert-icon">💡</span><div>Pertanyaan pengarah untuk tiap bagian: <b>What</b> data yang dikumpulkan, <b>Why</b> penting, <b>How</b> digali, <b>So what</b> makna klinisnya, dan <b>What's next</b> tindak lanjutnya.</div></div>
+  </div>
+
+  <div class="card" id="c-sis" data-t="Sistematika A–P">
+    <div class="card-title">🗂️ Sistematika Pengisian RMHK (A–P) <span class="tg mm">Must memorize</span></div>
+    <figure class="fig"><svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg" role="img"><rect x="20" y="12" width="680" height="46" rx="10" style="fill:var(--alt);stroke:var(--p);stroke-width:1.4"/><rect x="20" y="12" width="70" height="46" rx="10" style="fill:var(--p);stroke:none;stroke-width:0"/><text x="55" y="41" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:14px;fill:#fff;font-weight:700">A–G</text><text x="110" y="32" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:var(--text);font-weight:700">Asesmen individu</text><text x="110" y="49" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400">identitas, anamnesis, pemeriksaan, diagnosis klinis</text><line x1="55" y1="58" x2="55" y2="66" style="stroke:var(--muted);stroke-width:1.4"/><rect x="20" y="66" width="680" height="46" rx="10" style="fill:var(--alt);stroke:var(--sky-deep);stroke-width:1.4"/><rect x="20" y="66" width="70" height="46" rx="10" style="fill:var(--sky-deep);stroke:none;stroke-width:0"/><text x="55" y="95" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:14px;fill:#fff;font-weight:700">H–J</text><text x="110" y="86" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:var(--text);font-weight:700">Asesmen keluarga</text><text x="110" y="103" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400">keluarga asal, serumah, family tools</text><line x1="55" y1="112" x2="55" y2="120" style="stroke:var(--muted);stroke-width:1.4"/><rect x="20" y="120" width="680" height="46" rx="10" style="fill:var(--alt);stroke:var(--th2);stroke-width:1.4"/><rect x="20" y="120" width="70" height="46" rx="10" style="fill:var(--th2);stroke:none;stroke-width:0"/><text x="55" y="149" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:14px;fill:#fff;font-weight:700">K–M</text><text x="110" y="140" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:var(--text);font-weight:700">Asesmen lingkungan</text><text x="110" y="157" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400">rumah, PHBS, kunjungan rumah</text><line x1="55" y1="166" x2="55" y2="174" style="stroke:var(--muted);stroke-width:1.4"/><rect x="20" y="174" width="680" height="46" rx="10" style="fill:var(--alt);stroke:var(--p-deep);stroke-width:1.4"/><rect x="20" y="174" width="70" height="46" rx="10" style="fill:var(--p-deep);stroke:none;stroke-width:0"/><text x="55" y="203" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:14px;fill:#fff;font-weight:700">N</text><text x="110" y="194" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:var(--text);font-weight:700">Diagnosis holistik</text><text x="110" y="211" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400">integrasi klinis, personal, psikososial, keluarga, lingkungan</text><line x1="55" y1="220" x2="55" y2="228" style="stroke:var(--muted);stroke-width:1.4"/><rect x="20" y="228" width="680" height="46" rx="10" style="fill:var(--alt);stroke:var(--p);stroke-width:1.4"/><rect x="20" y="228" width="70" height="46" rx="10" style="fill:var(--p);stroke:none;stroke-width:0"/><text x="55" y="257" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:14px;fill:#fff;font-weight:700">O</text><text x="110" y="248" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:var(--text);font-weight:700">Pengelolaan komprehensif</text><text x="110" y="265" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400">PCC · FOMC · COPC · continuity of care</text><line x1="55" y1="274" x2="55" y2="282" style="stroke:var(--muted);stroke-width:1.4"/><rect x="20" y="282" width="680" height="46" rx="10" style="fill:var(--alt);stroke:var(--muted);stroke-width:1.4"/><rect x="20" y="282" width="70" height="46" rx="10" style="fill:var(--muted);stroke:none;stroke-width:0"/><text x="55" y="311" text-anchor="middle" style="font-family:'DM Sans',sans-serif;font-size:14px;fill:#fff;font-weight:700">P</text><text x="110" y="302" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:var(--text);font-weight:700">Evaluasi kompetensi</text><text x="110" y="319" text-anchor="start" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400">dinilai dosen pembimbing</text></svg><figcaption class="fig-cap">Diagram urutan pengisian RMHK dari A sampai P: asesmen individu A–G, keluarga H–J, lingkungan K–M, diagnosis holistik N, pengelolaan komprehensif O, dan evaluasi kompetensi P.</figcaption></figure>
+    <div class="table-wrap"><table>
+      <tr><th>Bagian</th><th>Isi</th></tr>
+      <tr><td><b>A–G</b> Individual assessment</td><td>A identitas pasien, B anamnesis disease, C anamnesis illness, D pemeriksaan fisik, E pemeriksaan penunjang, F patogenesis &amp; patofisiologi, G diagnosis klinis</td></tr>
+      <tr><td><b>H–J</b> Family assessment</td><td>H keluarga asal, I keluarga serumah, J family assessment tools</td></tr>
+      <tr><td><b>K–M</b> Environmental assessment</td><td>K rumah dan lingkungan, L perilaku hidup bersih dan sehat (PHBS), M hasil kunjungan rumah</td></tr>
+      <tr><td><b>N</b> Holistic diagnosis</td><td>Integrasi masalah klinis, personal, psikososial, keluarga, dan lingkungan</td></tr>
+      <tr><td><b>O</b> Comprehensive management</td><td>PCC, FOMC, COPC, continuity of care</td></tr>
+      <tr><td><b>P</b> Clinical competency evaluation</td><td>Evaluasi kompetensi mahasiswa oleh dosen pembimbing</td></tr>
+    </table></div>
+    <div class="alert alert-rose"><span class="alert-icon">🪤</span><div><b>Common trap:</b> <i>Stressor</i> dan <i>riwayat sosial</i> masuk ke asesmen keluarga atau personal, bukan ke riwayat penyakit sekarang. Pertanyaan bank soal tentang "riwayat penyakit sekarang" hanya memasukkan keluhan dan perjalanan penyakit.</div></div>
+  </div>
+
+  <div class="card" id="c-apgar" data-t="Family tools APGAR SCREEM genogram">
+    <div class="card-title">🧬 Family Assessment Tools <span class="tg fa">Sering keluar</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Tool</th><th>Dipakai untuk</th></tr>
+      <tr><td><b>APGAR keluarga</b></td><td>Menilai fungsi keluarga: Adaptation, Partnership, Growth, Affection, Resolve (lihat analisis)</td></tr>
+      <tr><td><b>SCREEM</b></td><td>Menilai sumber daya keluarga: Social, Cultural, Religious, Educational, Economic, Medical</td></tr>
+      <tr><td><b>Genogram</b></td><td>Memetakan keluarga minimal tiga generasi, pola penyakit, dan hubungan emosional</td></tr>
+    </table></div>
+    <div class="alert alert-sky"><span class="alert-icon">ℹ️</span><div><span class="tg add">Tambahan</span> Skor APGAR keluarga yang rendah berarti fungsi keluarga kurang sehat. Ini tidak otomatis berarti keluarga tidak berperan.</div></div>
+  </div>
+</div>
+
+<div id="sec-bank" class="section">
+  <h2 class="section-heading">📊 Analisis Soal Blok Tahun Lalu</h2>
+  <p class="section-desc">Dipetakan dari dokumen project <b>QUIZ 2 FM_merged_compressed.pdf</b> (berbagai blok). Nomor soal antarblok tidak sama, jadi yang dibandingkan adalah isi topiknya.</p>
+
+  <div class="card" id="c-b-sumber" data-t="Sumber bank soal">
+    <div class="card-title">🗃️ Sumber Bank Soal</div>
+    <div class="table-wrap"><table>
+      <tr><th>Label</th><th>Isi</th><th>Status kunci</th></tr>
+      <tr><td><span class="cohort-tag co-q2">QUIZ 2 FM</span></td><td>101 soal, tanpa kunci</td><td>❌ Kunci dari analisis kami (⚠️)</td></tr>
+      <tr><td><span class="cohort-tag co-aorta">AORTA'19</span> <span class="cohort-tag co-ubfm">UB FM</span></td><td>Soal berkunci dengan sumber slide dr. Yusuf (penulisan status)</td><td>✅ Sebagian berkunci</td></tr>
+      <tr><td><span class="cohort-tag co-amyg">UB AMYGDALOY</span></td><td>Soal format tabel</td><td>⚠️ Sebagian berkunci</td></tr>
+      <tr><td><span class="cohort-tag co-astro">ASTROCYTE'16</span> <span class="cohort-tag co-avic">AVICENNA'17</span> <span class="cohort-tag co-arth">ARTHRON'18</span></td><td>Soal berkunci dengan sumber slide, dan kunci APGAR, genogram, serta tipe keluarga</td><td>✅ Berkunci</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card" id="c-b-frek" data-t="Peta frekuensi topik">
+    <div class="card-title">🗂️ Peta Frekuensi Topik <span class="tg fa">Sering keluar</span></div>
+    <p>Pola besarnya: RMHK di bank muncul sebagai <b>tipe keluarga</b>, <b>komponen APGAR</b>, <b>genogram</b>, <b>tempat catatan</b> (lembar biomedik vs holistik), dan <b>pendekatan komprehensif/holistik</b>.</p>
+    <div class="table-wrap"><table>
+      <tr><th>Topik</th><th>Frek.</th><th>Sumber</th><th>Kunci / pola jawaban</th></tr>
+      <tr><td><b>Reconstituted family</b></td><td>⭐⭐⭐</td><td><span class="cohort-tag co-aorta">AORTA'19 #5</span><span class="cohort-tag co-avic">AVICENNA #7</span><span class="cohort-tag co-arth">ARTHRON #3</span></td><td>Reconstituted (membawa anak dari pernikahan sebelumnya)</td></tr>
+      <tr><td><b>APGAR: Adaptation</b></td><td>⭐⭐⭐</td><td><span class="cohort-tag co-astro">ASTROCYTE #10</span><span class="cohort-tag co-avic">AVICENNA #17</span></td><td>Adaptation = kepuasan menerima bantuan dari anggota keluarga (C)</td></tr>
+      <tr><td><b>APGAR: Growth, Partnership, Affection, Resolve</b></td><td>⭐⭐</td><td><span class="cohort-tag co-astro">ASTROCYTE #3</span><span class="cohort-tag co-q2">QUIZ 2 FM #53</span></td><td>Growth = kebebasan tumbuh; Partnership = urun rembuk; Affection = kasih sayang; Resolve = kebersamaan waktu, harta, ruang</td></tr>
+      <tr><td><b>SCREEM</b></td><td>⭐⭐</td><td><span class="cohort-tag co-astro">ASTROCYTE #6</span><span class="cohort-tag co-ubfm">UB FM #56</span></td><td>D. SCREEM (kapasitas keluarga berpartisipasi / sumber daya)</td></tr>
+      <tr><td><b>Genogram: tanda garis</b></td><td>⭐⭐</td><td><span class="cohort-tag co-q2">QUIZ 2 FM #64</span><span class="cohort-tag co-aorta">AORTA'19 #78</span></td><td>Garis bawah = menandai pasien utama; garis tiga = sangat dekat / terikat</td></tr>
+      <tr><td><b>Diagnosis kategori patologis (education)</b></td><td>⭐</td><td><span class="cohort-tag co-aorta">AORTA'19 #13</span><span class="cohort-tag co-aorta">AORTA'19 #14</span></td><td>Education / edukasi untuk masalah pendidikan keluarga</td></tr>
+      <tr><td><b>Pendekatan holistik (bio-psiko-sosial)</b></td><td>⭐⭐</td><td><span class="cohort-tag co-avic">AVICENNA #8</span><span class="cohort-tag co-amyg">UB AMYG #3</span></td><td>Pendekatan holistik (E)</td></tr>
+      <tr><td><b>Tujuan pribadi jangka dekat (goal oriented outcome)</b></td><td>⭐⭐</td><td><span class="cohort-tag co-aorta">AORTA'19 #38 · #15</span></td><td>Pencapaian tonggak pribadi (E), bukan tanda gejala atau biomarker</td></tr>
+      <tr><td><b>Five right (right person)</b></td><td>⭐</td><td><span class="cohort-tag co-ubfm">UB FM #55</span><span class="cohort-tag co-aorta">AORTA'19 #8</span></td><td>Right person; unsur lain: task, circumstance, communication, supervision</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card" id="c-b-asli" data-t="Soal asli terpilih dan kunci">
+    <button class="collapse-btn" onclick="toggle(this)">📝 Soal Asli Terpilih &amp; Kunci (klik untuk buka) <span class="chev">▼</span></button>
+    <div class="collapse-body">
+      <ul class="styled-list">
+        <li><span class="cohort-tag co-aorta">AORTA'19 #5</span> Ny. A (35 tahun) bercerai, menikah lagi dengan duda yang membawa 2 anak; keduanya tinggal dengan anak bawaan. Jenis keluarga: <b>Reconstituted family</b> (kunci tertulis).</li>
+        <li><span class="cohort-tag co-aorta">AORTA'19 #1</span> Pasien datang dengan BAK nyeri pinggang 4 hari, dicatat di lembar: <b>A. Biomedik</b> (kunci tertulis, keluhan klinis).</li>
+        <li><span class="cohort-tag co-aorta">AORTA'19 #18</span> Dokter muda mencatat tujuan pribadi pasien yang ingin segera sembuh dan kembali bekerja. Kunci tertulis <b>E. Biomedik</b> ⚠️. Vignette lebih mengarah ke <b>A. Berpusat pada pasien</b>. Kunci ini perlu dicek ulang.</li>
+        <li><span class="cohort-tag co-avic">AVICENNA #8</span> Dokter mempertimbangkan pasien, keluarga, dan komunitas dengan aspek bio-psiko-sosial. Kunci: <b>E. Pendekatan holistik</b> (kunci tertulis).</li>
+        <li><span class="cohort-tag co-astro">ASTROCYTE #10</span> Penilaian kepuasan anggota keluarga menerima bantuan dari anggota lain (APGAR). Kunci: <b>C. Adaptation</b>.</li>
+        <li><span class="cohort-tag co-q2">QUIZ 2 FM #70</span> Instrumen untuk menilai fungsi keluarga pada lansia yang tidak bisa diantar kontrol: <b>B. Family APGAR</b> ⚠️ (tanpa kunci, analisis kami).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" id="c-b-trap" data-t="Jebakan dan kunci diragukan">
+    <div class="card-title">🪤 Jebakan &amp; Kunci Diragukan <span class="tg ct">Common trap</span></div>
+    <div class="alert alert-rose"><span class="alert-icon">🪤</span><div><b>Biomedik vs berpusat pada pasien:</b> AORTA'19 #18 memberi kunci Biomedik untuk catatan tujuan pribadi. Secara logika, tujuan pribadi dan pilihan pasien masuk ke sisi berpusat pada pasien. Cek ulang sebelum menghafal.</div></div>
+    <div class="alert alert-rose"><span class="alert-icon">🪤</span><div><b>Adaptation vs Partnership:</b> Adaptation dinilai dari <i>menerima bantuan</i>. Partnership dinilai dari <i>urun rembuk dan keputusan bersama</i>. Keduanya sering tertukar di soal.</div></div>
+    <div class="alert alert-rose"><span class="alert-icon">🪤</span><div><b>Keluarga "tidak berfungsi" vs "kurang sehat":</b> skor APGAR rendah berarti fungsi keluarga kurang sehat, bukan tidak berfungsi sama sekali. Ini istilah yang paling sering menjebak.</div></div>
+    <div class="alert alert-peach"><span class="alert-icon">⚠️</span><div><b>Kunci QUIZ 2 FM tidak tersedia</b> untuk banyak soal RMHK. Jawaban yang kutulis adalah analisis kami, dan bisa berbeda dengan kunci dosen.</div></div>
+  </div>
+
+  <div class="card" id="c-b-prediksi" data-t="Prediksi soal baru">
+    <div class="card-title">🔮 Prediksi Soal Baru dari Slide <span class="tg add">Prediksi</span></div>
+    <ul class="styled-list">
+      <li><b>Same disease ≠ same management</b>: soal kasus dua pasien dengan diagnosis sama dan pertanyaan "pengelolaan harus sama?".</li>
+      <li><b>Five levels of prevention</b>: menempatkan vaksin, skrining, rehabilitasi ke tingkat yang tepat.</li>
+      <li><b>Tiga peran keluarga</b>: resource, risk factor, unit of care.</li>
+      <li><b>Urutan A–P</b>: bagian mana yang mencatat stressor, PHBS, atau kunjungan rumah.</li>
+      <li><b>Clinical reasoning</b>: urutan collect → interpret → integrate → plan → evaluate.</li>
+    </ul>
+  </div>
+</div>
+
+<div id="sec-glosarium" class="section">
+  <h2 class="section-heading">📖 Glosarium</h2>
+  <p class="section-desc">Istilah dari slide dan bank soal. Ketik untuk menyaring.</p>
+  <div class="card" id="c-gloss" data-t="Glosarium istilah">
+    <input class="gl-filter" id="glFilter" placeholder="🔎 Saring istilah… (mis. APGAR, genogram, PCC)" oninput="filterGl()">
+    <div id="glList"></div>
+  </div>
+</div>
+
+<div id="sec-ringkas" class="section">
+  <h2 class="section-heading">⚡ Ringkasan &amp; Quick Review</h2>
+  <p class="section-desc">Baca ini 10 menit sebelum ujian.</p>
+  <div class="card" id="c-ringkas1" data-t="Ringkasan satu halaman">
+    <div class="card-title">📌 Satu Halaman</div>
+    <ul class="styled-list">
+      <li><b>Same disease ≠ same patient ≠ same management.</b></li>
+      <li><b>Disease-oriented</b> bertanya "penyakit apa", <b>person-centered</b> bertanya "siapa pasien dan konteksnya". Integrasikan keduanya.</li>
+      <li><b>Holistik</b>: pasien sebagai manusia utuh (biologis, psikologis, sosial, kultural, spiritual, lingkungan).</li>
+      <li><b>Komprehensif</b>: PCC (pasien), FOMC (keluarga), COPC (komunitas), dengan continuity of care.</li>
+      <li><b>Lima tingkat pencegahan</b>: primer (promosi, perlindungan spesifik), sekunder (deteksi dini, pengobatan), tersier (pembatasan disabilitas, rehabilitasi).</li>
+      <li><b>APGAR</b>: Adaptation (menerima bantuan), Partnership (urun rembuk), Growth (kebebasan tumbuh), Affection (kasih sayang), Resolve (kebersamaan waktu, harta, ruang).</li>
+      <li><b>SCREEM</b>: Social, Cultural, Religious, Educational, Economic, Medical.</li>
+      <li><b>Sistematika A–P</b>: A–G individu, H–J keluarga, K–M lingkungan, N diagnosis holistik, O pengelolaan komprehensif, P evaluasi kompetensi.</li>
+    </ul>
+  </div>
+  <div class="card" id="c-ringkas2" data-t="Catatan kejujuran">
+    <div class="card-title">📚 Sumber &amp; Catatan Kejujuran</div>
+    <ul class="styled-list">
+      <li><b>Slide:</b> "Rekam Medis Holistik Komprehensif (RMHK)", dr. Harti Rahmi Aunurul Lisa, Sp.KKLP (11 halaman). Tidak ada transkrip atau tautan rekaman, jadi penekanan lisan dosen belum masuk.</li>
+      <li><b>Bank soal:</b> dokumen project QUIZ 2 FM. Kunci QUIZ 2 FM tidak tersedia, jadi jawabannya analisis kami (⚠️).</li>
+      <li><b>Quiz:</b> soal ditulis ulang dengan label sumber (📌 pernah keluar, 🔁 konsep mirip, 🆕 soal baru).</li>
+      <li><b>Gambar:</b> 2 diagram dibuat ulang untuk guide. Tidak ada gambar slide yang ditempel.</li>
+    </ul>
+  </div>
+</div>
+<div id="sec-quiz" class="section">
+  <h2 class="section-heading">🧠 Quiz: Vignette Klinis (C1–C4)</h2>
+  <p class="section-desc"><span class="qn"></span> soal. Urutan pilihan diacak setiap kali dimuat. Setelah menjawab, kamu mendapat pembahasan <b>tiap pilihan</b> beserta konsep intinya.</p>
+  <div class="quiz-legend"><span class="q-src rep">📌 Pernah keluar</span><span class="q-src sim">🔁 Konsep mirip soal lama</span><span class="q-src new">🆕 Soal baru / prediksi</span></div>
+  <div class="quiz-progress" id="quizProg"></div>
+  <div id="quizBox"></div>
+  <div class="score-card" id="scoreCard">
+    <div style="font-size:40px;margin-bottom:8px">🩺</div>
+    <div class="score-big" id="scoreNum">0</div>
+    <div style="font-size:18px;opacity:.8">/ <span class="qn"></span></div>
+    <p id="scoreMsg" style="margin-top:8px;opacity:.9"></p>
+    <button class="btn btn-restart" onclick="resetQuiz()">🔁 Ulangi &amp; Acak Ulang</button>
+  </div>
+</div>
+
+<div id="sec-flash" class="section">
+  <h2 class="section-heading">🃏 Flashcard: Active Recall</h2>
+  <p class="section-desc">Klik kartu untuk membalik. Tandai "Hafal" atau "Ulang" supaya kartu yang sulit muncul lagi.</p>
+  <div class="fc-wrap">
+    <div class="fc-meta"><span id="fcPos">1 / 1</span><span id="fcStat">Hafal: 0</span></div>
+    <div class="fc-scene"><div class="fc" id="fc" onclick="flipCard()">
+      <div class="fc-face fc-front"><div id="fcQ"></div><div class="fc-hint">klik untuk melihat jawaban</div></div>
+      <div class="fc-face fc-back"><div id="fcA"></div></div>
+    </div></div>
+    <div class="fc-actions">
+      <button class="btn ghost" onclick="fcMove(-1)">◀ Sebelumnya</button>
+      <button class="btn rose" onclick="fcMark(false)">↻ Ulang lagi</button>
+      <button class="btn" onclick="fcMark(true)">✓ Hafal</button>
+      <button class="btn ghost" onclick="fcMove(1)">Berikutnya ▶</button>
+    </div>
+    <div class="fc-actions" style="margin-top:10px">
+      <button class="btn ghost" onclick="fcShuffle()">🔀 Acak</button>
+      <button class="btn ghost" id="fcOnly" onclick="fcToggleOnly()">Tampilkan hanya yang belum hafal: OFF</button>
+      <button class="btn ghost" onclick="fcReset()">♻ Reset</button>
+    </div>
+  </div>
+</div>
+"""
+
+</div><!-- /container -->
+
+<div class="search-overlay" id="searchOv" onclick="if(event.target===this)closeSearch()">
+  <div class="search-box">
+    <input id="searchIn" placeholder="🔍 Cari di seluruh materi… (mis. APGAR, genogram, PCC)" oninput="doSearch()">
+    <div class="search-res" id="searchRes"><div class="sr-empty">Ketik minimal 2 huruf.</div></div>
+  </div>
+</div>
+<div class="lb-overlay" id="lbOv" onclick="closeLb()"><div class="lb-box" id="lbBox"></div><div class="lb-cap" id="lbCap"></div></div>
+<div class="jump-panel" id="jumpPanel"></div>
+<div class="fab-stack">
+  <button class="fab jump" onclick="toggleJump()">⚡ Quick Jump</button>
+  <button class="fab dr" onclick="openModal()"><span class="pulse"></span>🎤 Sorotan Materi</button>
+</div>
+<div class="modal-overlay" id="drModal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-title">🎤 Sorotan Materi</div>
+    <div class="modal-sub">Poin kunci dari slide dan bank soal. Sorotan lisan dosen belum tersedia karena transkrip tidak ada.</div>
+<div class="modal-item"><span class="modal-item-num">01</span><div class="modal-item-q">Apa beda disease-oriented dan person-centered?</div><div class="modal-item-a">Disease-oriented: <i>what disease does the patient have?</i>. Person-centered: <i>who is the patient who has the disease?</i>. Integrasikan keduanya.</div></div>
+<div class="modal-item"><span class="modal-item-num">02</span><div class="modal-item-q">Apa 5 tingkat pencegahan Leavell &amp; Clark?</div><div class="modal-item-a">Primer: promosi, perlindungan spesifik. Sekunder: deteksi dini, pengobatan segera. Tersier: pembatasan disabilitas, rehabilitasi.</div></div>
+<div class="modal-item"><span class="modal-item-num">03</span><div class="modal-item-q">Apa itu continuity of care?</div><div class="modal-item-a">Kesinambungan dan koordinasi pelayanan: follow-up, monitoring, coordination, evaluation.</div></div>
+<div class="modal-item"><span class="modal-item-num">04</span><div class="modal-item-q">Apa beda Adaptation dan Partnership di APGAR?</div><div class="modal-item-a">Adaptation = menerima bantuan dari anggota keluarga. Partnership = urun rembuk dan keputusan bersama.</div></div>
+<div class="modal-item"><span class="modal-item-num">05</span><div class="modal-item-q">Apa isi SCREEM?</div><div class="modal-item-a">Social, Cultural, Religious, Educational, Economic, Medical (sumber daya keluarga).</div></div>
+<div class="modal-item"><span class="modal-item-num">06</span><div class="modal-item-q">Apa isi bagian K–M di RMHK?</div><div class="modal-item-a">K rumah dan lingkungan, L perilaku hidup bersih dan sehat (PHBS), M hasil kunjungan rumah.</div></div>
+<div class="modal-item"><span class="modal-item-num">07</span><div class="modal-item-q">Apa tiga peran keluarga di FOMC?</div><div class="modal-item-a">Family as a resource, family as a risk factor, family as a unit of care.</div></div>
+<div class="modal-item"><span class="modal-item-num">08</span><div class="modal-item-q">Mengapa ada perbedaan kunci untuk tujuan pribadi pasien?</div><div class="modal-item-a">Tujuan pribadi pasien termasuk sisi berpusat pada pasien. Kunci AORTA'19 #18 (biomedik) perlu dicek ulang.</div></div>
+    <button class="btn" style="width:100%;margin-top:6px" onclick="closeModal();show('quiz')">🧠 Langsung ke Quiz →</button>
+  </div>
+</div>
+<script>
+/* ============ DATA ============ */
+const QUIZ = [
+{
+"lvl": "C2",
+"topic": "SAME DISEASE",
+"st": "new",
+"src": "🆕 Soal baru · sorotan slide 3",
+"v": "Dua pasien perempuan 65 tahun sama-sama didiagnosis hipertensi dengan TD 170/95 mmHg. Pasien pertama rutin minum obat dan didukung keluarga, sedangkan pasien kedua belum memahami penyakitnya dan tidak rutin minum obat.",
+"q": "Pernyataan yang paling tepat tentang pengelolaan kedua pasien ini adalah…",
+"o": [
+[
+"Pengelolaannya harus berbeda, karena kondisi personal dan keluarga pasien berbeda",
+true,
+"Benar. Same disease ≠ same patient ≠ same management. Konteks pasien ikut menentukan rencana."
+],
+[
+"Pengelolaannya harus sama, karena diagnosis dan TD-nya sama",
+false,
+"Diagnosis yang sama belum berarti rencana yang sama."
+],
+[
+"Pasien kedua cukup diberi obat dosis lebih tinggi",
+false,
+"Dosis saja tidak mengatasi kepatuhan dan pemahaman."
+],
+[
+"Pasien pertama tidak perlu asesmen keluarga",
+false,
+"Asesmen keluarga tetap diperlukan pada keduanya."
+],
+[
+"Keduanya cukup dirujuk ke spesialis jantung",
+false,
+"Rujukan tidak otomatis menyelesaikan masalah personal dan keluarga."
+]
+],
+"k": "Diagnosis sama, konteks berbeda, pengelolaan ikut berbeda."
+},
+{
+"lvl": "C2",
+"topic": "PARADIGMA",
+"st": "new",
+"src": "🆕 Soal baru · sorotan slide 4",
+"v": "Seorang dokter keluarga bertanya kepada pasien tentang pengalaman sakitnya, nilai yang ia pegang, dan kondisi keluarganya, bukan hanya gejala dan hasil laboratorium.",
+"q": "Pendekatan yang digunakan dokter tersebut adalah…",
+"o": [
+[
+"Person-centered approach",
+true,
+"Benar. Fokus pada siapa pasien, pengalaman sakit, nilai, dan konteks kehidupannya."
+],
+[
+"Disease-oriented approach",
+false,
+"Disease-oriented berfokus pada gejala, patofisiologi, dan pengobatan penyakit."
+],
+[
+"Reductionist biomedical model",
+false,
+"Model ini mengurangi pasien menjadi kumpulan proses biologis."
+],
+[
+"Continuity of care",
+false,
+"Continuity of care adalah kesinambungan pelayanan, bukan cara menggali pasien."
+],
+[
+"Ilmu epidemiologi klinik",
+false,
+"Epidemiologi klinik menilai populasi, bukan pengalaman satu pasien."
+]
+],
+"k": "Person-centered: pengalaman sakit, nilai, dan konteks pasien."
+},
+{
+"lvl": "C3",
+"topic": "HOLISTIK",
+"st": "rep",
+"src": "📌 Pernah keluar: AVICENNA'17 #8 · UB AMYGDALOY #3",
+"v": "Seorang dokter keluarga mempertimbangkan seluruh aspek pasien, keluarga, dan komunitasnya, bukan hanya penyakit yang diderita. Ia memperhatikan aspek biologis, psikologis, dan sosial.",
+"q": "Central value yang diterapkan dokter ini adalah…",
+"o": [
+[
+"Pendekatan holistik",
+true,
+"Benar. Pendekatan bio-psiko-sosial yang menilai pasien sebagai manusia utuh."
+],
+[
+"Manajer pasien",
+false,
+"Manajer pasien mengatur layanan, bukan menilai aspek bio-psiko-sosial."
+],
+[
+"Konsultan bagi pasien",
+false,
+"Konsultan memberi nasihat spesialis, tidak mencakup keluarga dan komunitas."
+],
+[
+"Efisiensi biaya",
+false,
+"Efisiensi biaya bukan inti pendekatan ini."
+],
+[
+"Pelayanan preventif",
+false,
+"Preventif hanya satu bagian, sedangkan vignette menekankan seluruh aspek."
+]
+],
+"k": "Bio-psiko-sosial, pasien-keluarga-komunitas → holistik."
+},
+{
+"lvl": "C3",
+"topic": "LIMA TINGKAT PENCEGAHAN",
+"st": "new",
+"src": "🆕 Soal baru · sorotan slide 7",
+"v": "Seorang pasien lansia diberi vaksinasi, lalu dilakukan skrining kanker, kemudian pasien yang lumpuh pasca stroke mendapat latihan fisioterapi agar bisa kembali mandiri.",
+"q": "Urutan tingkat pencegahan dari langkah tersebut yang paling tepat adalah…",
+"o": [
+[
+"Primer, sekunder, tersier",
+true,
+"Benar. Vaksinasi (primer), skrining (sekunder), dan rehabilitasi (tersier)."
+],
+[
+"Tersier, sekunder, primer",
+false,
+"Urutannya terbalik. Vaksinasi bukan pencegahan tersier."
+],
+[
+"Sekunder, primer, tersier",
+false,
+"Vaksinasi termasuk perlindungan spesifik, yaitu primer."
+],
+[
+"Primer, primer, tersier",
+false,
+"Skrining termasuk deteksi dini, yaitu sekunder."
+],
+[
+"Kuratif, rehabilitatif, promotif",
+false,
+"Istilah itu berbeda dari lima tingkat Leavell &amp; Clark."
+]
+],
+"k": "Primer = promosi + perlindungan; sekunder = deteksi dini; tersier = rehabilitasi."
+},
+{
+"lvl": "C3",
+"topic": "APGAR ADAPTATION",
+"st": "rep",
+"src": "📌 Pernah keluar: AVICENNA'17 #17 · ASTROCYTE'16 #10",
+"v": "Seorang lansia merasa puas karena anggota keluarganya membantu saat ia membutuhkan bantuan, misalnya saat berobat atau mengambil obat.",
+"q": "Komponen APGAR keluarga yang tepat menggambarkan kondisi ini adalah…",
+"o": [
+[
+"Adaptation",
+true,
+"Benar. Adaptation menilai kepuasan menerima bantuan dari anggota keluarga lain."
+],
+[
+"Partnership",
+false,
+"Partnership menilai urun rembuk dalam mengambil keputusan."
+],
+[
+"Growth",
+false,
+"Growth menilai kebebasan untuk tumbuh dan dewasa."
+],
+[
+"Affection",
+false,
+"Affection menilai kasih sayang dan interaksi emosional."
+],
+[
+"Resolve",
+false,
+"Resolve menilai kebersamaan membagi waktu, harta, dan ruang."
+]
+],
+"k": "Menerima bantuan dari keluarga = adaptation."
+},
+{
+"lvl": "C2",
+"topic": "APGAR PARTNERSHIP",
+"st": "sim",
+"src": "🔁 Konsep mirip ASTROCYTE'16 #3 · ARTHRON'18 #7",
+"v": "Dalam keluarga pasien, semua anggota saling mendiskusikan masalah dan bersama-sama mengambil keputusan, termasuk saat ada konflik dalam perawatan ibu mereka.",
+"q": "Komponen APGAR yang paling sesuai dengan kondisi ini adalah…",
+"o": [
+[
+"Partnership",
+true,
+"Benar. Partnership menilai komunikasi dan urun rembuk dalam mengambil keputusan."
+],
+[
+"Adaptation",
+false,
+"Adaptation menilai menerima bantuan, bukan ikut mengambil keputusan."
+],
+[
+"Affection",
+false,
+"Affection menilai kasih sayang dan interaksi emosional."
+],
+[
+"Growth",
+false,
+"Growth menilai kebebasan untuk tumbuh dan dewasa."
+],
+[
+"Resolve",
+false,
+"Resolve menilai kebersamaan membagi waktu dan ruang."
+]
+],
+"k": "Diskusi dan keputusan bersama = partnership."
+},
+{
+"lvl": "C2",
+"topic": "SCREEM",
+"st": "rep",
+"src": "📌 Pernah keluar: UB FM #56 · ASTROCYTE'16 #6",
+"v": "Seorang dokter keluarga ingin menilai sumber daya keluarga, termasuk pendapatan, kondisi sosial, budaya, dan tingkat pendidikan anggotanya.",
+"q": "Alat penilaian yang tepat adalah…",
+"o": [
+[
+"SCREEM",
+true,
+"Benar. Social, Cultural, Religious, Educational, Economic, Medical menilai sumber daya keluarga."
+],
+[
+"Genogram",
+false,
+"Genogram memetakan silsilah dan pola penyakit, bukan sumber daya."
+],
+[
+"APGAR keluarga",
+false,
+"APGAR menilai fungsi keluarga, bukan sumber daya."
+],
+[
+"Family tree",
+false,
+"Family tree hanya silsilah, bukan alat penilaian sumber daya."
+],
+[
+"Kuesioner umum",
+false,
+"Kuesioner umum tidak menilai secara terstruktur seperti SCREEM."
+]
+],
+"k": "Sumber daya keluarga = SCREEM."
+},
+{
+"lvl": "C3",
+"topic": "TIPE KELUARGA",
+"st": "rep",
+"src": "📌 Pernah keluar: AORTA'19 #5 · AVICENNA'17 #7 · ARTHRON'18 #3",
+"v": "Seorang perempuan bercerai lalu menikah lagi dengan seorang duda yang membawa dua anak. Mereka tinggal bersama dengan anak-anak dari pernikahan sebelumnya.",
+"q": "Jenis keluarga yang tepat untuk kondisi ini adalah…",
+"o": [
+[
+"Reconstituted family",
+true,
+"Benar. Keluarga bentukan ulang yang membawa anak dari pernikahan sebelumnya."
+],
+[
+"Nuclear family",
+false,
+"Nuclear family hanya terdiri dari ayah, ibu, dan anak kandung."
+],
+[
+"Extended family",
+false,
+"Extended family mencakup kerabat lain yang tinggal serumah."
+],
+[
+"Dyadic family",
+false,
+"Dyadic family hanya terdiri dari pasangan tanpa anak."
+],
+[
+"Institutional family",
+false,
+"Institutional family menunjuk lembaga atau panti, bukan keluarga biologis."
+]
+],
+"k": "Pernikahan baru yang membawa anak sebelumnya = reconstituted."
+},
+{
+"lvl": "C2",
+"topic": "GENOGRAM",
+"st": "rep",
+"src": "📌 Pernah keluar: QUIZ 2 FM #64 (kunci analisis ⚠️)",
+"v": "Pada genogram, dokter menandai pasien utama dengan garis bawah agar mudah dibedakan dari anggota keluarga lain.",
+"q": "Tujuan utama penandaan ini adalah…",
+"o": [
+[
+"Memudahkan analisis fokus klinis pada pasien utama",
+true,
+"Benar. Garis bawah menandai pasien utama dalam genogram."
+],
+[
+"Menunjukkan pasien dengan penyakit paling berat",
+false,
+"Penandaan tidak menunjukkan tingkat keparahan."
+],
+[
+"Menunjukkan kepala keluarga",
+false,
+"Kepala keluarga tidak ditandai dengan garis bawah."
+],
+[
+"Menandai anggota keluarga tertua",
+false,
+"Usia tidak ditandai dengan garis bawah."
+],
+[
+"Menentukan urutan generasi",
+false,
+"Generasi ditunjukkan dengan susunan baris, bukan garis bawah."
+]
+],
+"k": "Garis bawah = pasien utama."
+},
+{
+"lvl": "C3",
+"topic": "GENOGRAM RISIKO",
+"st": "new",
+"src": "🆕 Soal baru · sorotan slide 9 dan genogram",
+"v": "Seorang laki-laki 45 tahun datang untuk kontrol hipertensi. Dari anamnesis diketahui ayahnya meninggal karena stroke usia 55 tahun, ibunya menderita DM tipe 2, dan dua saudara kandungnya obesitas.",
+"q": "Pendekatan yang paling tepat untuk menilai risiko kesehatan keluarga pasien adalah…",
+"o": [
+[
+"Membuat genogram minimal tiga generasi",
+true,
+"Benar. Genogram tiga generasi memetakan pola penyakit dan risiko herediter."
+],
+[
+"Memberi edukasi individu tanpa melibatkan keluarga",
+false,
+"Keluarga juga menjadi faktor risiko dalam kasus ini."
+],
+[
+"Merujuk langsung ke spesialis penyakit dalam",
+false,
+"Rujukan belum diperlukan hanya dari genogram ini."
+],
+[
+"Fokus pada tekanan darah pasien saja",
+false,
+"Asesmen holistik tidak berhenti pada satu angka."
+],
+[
+"Menyarankan laboratorium lanjutan saja",
+false,
+"Pemeriksaan lab tidak menggantikan asesmen keluarga."
+]
+],
+"k": "Riwayat tiga generasi perlu dipetakan dengan genogram."
+},
+{
+"lvl": "C2",
+"topic": "PENULISAN STATUS",
+"st": "rep",
+"src": "📌 Pernah keluar: AORTA'19 #1 (kunci A) · ⚠️ sumber dr. Yusuf",
+"v": "Seorang pasien datang dengan keluhan BAK nyeri pinggang sejak 4 hari. Informasi tersebut dicatat dalam bagian keluhan klinis.",
+"q": "Lembar catatan yang paling tepat untuk informasi ini adalah…",
+"o": [
+[
+"Biomedik",
+true,
+"Benar. Keluhan klinis dicatat di bagian biomedik (kunci tertulis AORTA'19)."
+],
+[
+"Holistik",
+false,
+"Holistik mencakup aspek personal, keluarga, dan lingkungan."
+],
+[
+"Berpusat pada pasien",
+false,
+"Berpusat pada pasien mencatat nilai dan tujuan pasien."
+],
+[
+"Keluarga",
+false,
+"Keluarga mencatat dinamika dan asesmen keluarga."
+],
+[
+"Komunitas",
+false,
+"Komunitas mencatat asesmen lingkungan dan wilayah."
+]
+],
+"k": "Keluhan klinis → biomedik."
+},
+{
+"lvl": "C3",
+"topic": "GOAL ORIENTED OUTCOME",
+"st": "rep",
+"src": "📌 Pernah keluar: AORTA'19 #38 · AORTA'19 #15 (⚠️ kunci)",
+"v": "Dalam perawatan medik, dokter mencatat keberhasilan berdasarkan pencapaian tujuan pribadi pasien, misalnya kembali bekerja atau mencapai target hidup yang diinginkan pasien.",
+"q": "Contoh goal oriented outcome yang tepat adalah…",
+"o": [
+[
+"Pencapaian tonggak pribadi (personal milestone)",
+true,
+"Benar. Goal oriented outcome berfokus pada tujuan yang bermakna bagi pasien."
+],
+[
+"Gejala dan tanda penyakit",
+false,
+"Gejala adalah measurement domain, bukan tujuan pribadi."
+],
+[
+"Biomarker",
+false,
+"Biomarker adalah ukuran laboratorium."
+],
+[
+"Ukuran survival",
+false,
+"Survival adalah ukuran klinis, bukan tujuan pribadi."
+],
+[
+"Status fungsional",
+false,
+"Status fungsional adalah domain pengukuran, bukan contoh tujuan pribadi."
+]
+],
+"k": "Tujuan pribadi pasien = personal milestone (kunci analisis, pembahasan bank sebagian)."
+},
+{
+"lvl": "C2",
+"topic": "FIVE RIGHT",
+"st": "rep",
+"src": "📌 Pernah keluar: UB FM #55 · AORTA'19 #8",
+"v": "Dokter meminta bidan memeriksa bayi karena dokter sedang tidak berada di tempat. Tindakan ini dilakukan dengan orang yang memiliki kompetensi untuk melakukannya.",
+"q": "Dalam five right, unsur yang paling sesuai dengan situasi ini adalah…",
+"o": [
+[
+"Right person",
+true,
+"Benar. Tindakan diserahkan kepada orang yang tepat dan kompeten."
+],
+[
+"Right task",
+false,
+"Right task menyangkut tindakan yang tepat, tapi soal menekankan orang yang melakukan."
+],
+[
+"Right circumstance",
+false,
+"Right circumstance menyangkut situasi dan waktu yang tepat."
+],
+[
+"Right communication",
+false,
+"Right communication menyangkut komunikasi, bukan siapa yang bertindak."
+],
+[
+"Right supervision",
+false,
+"Supervisi tidak menjelaskan siapa yang dipilih untuk tindakan ini."
+]
+],
+"k": "Five right: orang yang tepat untuk tindakan yang tepat."
+},
+{
+"lvl": "C3",
+"topic": "BIO-PSIKO-SOSIAL",
+"st": "new",
+"src": "🆕 Soal baru · prediksi (slide 4–5)",
+"v": "Seorang perempuan dengan keluhan nyeri kepala kronis tidak memiliki temuan fisik abnormal. Saat digali, ia tampak cemas karena konflik rumah tangga yang sedang berlangsung.",
+"q": "Langkah yang paling tepat untuk pengelolaan pasien ini secara person-centered adalah…",
+"o": [
+[
+"Menggali ideas, concerns, dan expectations pasien",
+true,
+"Benar. Langkah ICE membuka konteks psikososial dan kebutuhan pasien."
+],
+[
+"Memberi analgesik dosis tinggi",
+false,
+"Dosis tinggi tidak menjawab penyebab psikososial."
+],
+[
+"Mengakhiri konsultasi karena tidak ada temuan fisik",
+false,
+"Konsultasi justru perlu dilanjutkan untuk menggali konteks."
+],
+[
+"Merujuk langsung ke neurologi",
+false,
+"Rujukan langsung belum diperlukan dari temuan ini."
+],
+[
+"Menyatakan keluhan tidak organik",
+false,
+"Pernyataan itu menutup kemungkinan penggalian psikososial."
+]
+],
+"k": "Person-centered: gali ICE dan konteks psikososial."
+},
+{
+"lvl": "C2",
+"topic": "FAMILY DYNAMICS",
+"st": "sim",
+"src": "🔁 Konsep mirip QUIZ 2 FM #89 (kunci analisis ⚠️)",
+"v": "Konflik suami-istri memengaruhi emosi pasien. Informasi tersebut perlu dicatat di bagian rekam medis yang tepat.",
+"q": "Bagian RMHK yang paling tepat untuk mencatat dinamika ini adalah…",
+"o": [
+[
+"Dinamika keluarga",
+true,
+"Benar. Dinamika keluarga mencatat hubungan dan konflik dalam keluarga."
+],
+[
+"Riwayat penyakit keluarga",
+false,
+"Riwayat penyakit keluarga mencatat penyakit, bukan konflik."
+],
+[
+"Genogram",
+false,
+"Genogram memetakan struktur dan pola, bukan uraian konflik."
+],
+[
+"Anamnesis lingkungan",
+false,
+"Anamnesis lingkungan menilai rumah dan perilaku hidup."
+],
+[
+"Risiko internal",
+false,
+"Risiko internal mencatat faktor dari pasien sendiri."
+]
+],
+"k": "Konflik dan hubungan dalam keluarga → dinamika keluarga."
+},
+{
+"lvl": "C3",
+"topic": "STRESSOR",
+"st": "new",
+"src": "🆕 Soal baru · prediksi (slide 10, K–N)",
+"v": "Seorang pasien berusia 42 tahun datang dengan nyeri perut kanan atas dan mual. Pasien juga memiliki stressor dari pekerjaan dan keluarga.",
+"q": "Stressor pasien paling tepat dicatat di bagian…",
+"o": [
+[
+"Asesmen personal atau keluarga",
+true,
+"Benar. Stressor adalah faktor psikososial, dicatat di asesmen personal atau keluarga, bukan riwayat penyakit sekarang."
+],
+[
+"Riwayat penyakit sekarang",
+false,
+"Riwayat penyakit sekarang hanya berisi keluhan dan perjalanan penyakit."
+],
+[
+"Diagnosis biomedik",
+false,
+"Diagnosis biomedik hanya berisi diagnosis klinis."
+],
+[
+"Pemeriksaan fisik",
+false,
+"Pemeriksaan fisik hanya berisi temuan fisik."
+],
+[
+"Pemeriksaan penunjang",
+false,
+"Pemeriksaan penunjang hanya berisi hasil pemeriksaan."
+]
+],
+"k": "Stressor = faktor psikososial, dicatat di asesmen personal atau keluarga."
+},
+{
+"lvl": "C2",
+"topic": "CONTINUITY OF CARE",
+"st": "new",
+"src": "🆕 Soal baru · sorotan slide 6 dan 7",
+"v": "Pasien diabetes melitus dan hipertensi dikontrol rutin, dengan follow-up dan koordinasi antara dokter keluarga dan spesialis. Dokter juga memantau perkembangan dan mengevaluasi hasilnya.",
+"q": "Komponen continuity of care yang tercermin dalam kasus ini adalah…",
+"o": [
+[
+"Follow-up, monitoring, coordination, dan evaluation",
+true,
+"Benar. Empat komponen continuity of care sesuai slide."
+],
+[
+"Hanya follow-up tanpa evaluasi",
+false,
+"Evaluasi juga bagian dari continuity of care."
+],
+[
+"Hanya rujukan ke spesialis",
+false,
+"Rujukan hanya satu bagian dari koordinasi."
+],
+[
+"Hanya promosi kesehatan",
+false,
+"Promosi tidak menjadi inti continuity of care."
+],
+[
+"Hanya pemeriksaan penunjang",
+false,
+"Penunjang tidak mencakup seluruh komponen."
+]
+],
+"k": "Continuity of care: follow-up, monitoring, coordination, evaluation."
+}
+];
+const FLASH = [
+[
+"Disease-oriented approach bertanya apa?",
+"What disease does the patient have?"
+],
+[
+"Person-centered approach bertanya apa?",
+"Who is the patient who has the disease?"
+],
+[
+"Rumus integrasi slide 4?",
+"Penyakit + Individu + Konteks kehidupan."
+],
+[
+"Same disease ≠ ?",
+"Same patient ≠ same management."
+],
+[
+"Enam dimensi holistik?",
+"Biologis, psikologis, sosial, kultural, spiritual, dan lingkungan."
+],
+[
+"PCC kepanjangan?",
+"Patient-Centered Care: pengelolaan berorientasi pada pasien."
+],
+[
+"FOMC kepanjangan?",
+"Family-Oriented Medical Care: pengelolaan berorientasi pada keluarga."
+],
+[
+"COPC kepanjangan?",
+"Community-Oriented Primary Care: pengelolaan berorientasi pada komunitas."
+],
+[
+"Pencegahan primer (Leavell & Clark)?",
+"Health promotion dan specific protection (perlindungan spesifik)."
+],
+[
+"Pencegahan sekunder?",
+"Early diagnosis dan prompt treatment."
+],
+[
+"Pencegahan tersier?",
+"Disability limitation dan rehabilitation."
+],
+[
+"Tiga peran keluarga di FOMC?",
+"Family as a resource, risk factor, dan unit of care."
+],
+[
+"Komponen continuity of care?",
+"Follow-up, monitoring, coordination of care, evaluation."
+],
+[
+"Tiga pertanyaan slide continuity of care?",
+"Holistik (memahami pasien), komprehensif (mengelola kebutuhan), kontinu (menjaga kesinambungan)."
+],
+[
+"APGAR: A?",
+"Adaptation: kepuasan menerima bantuan dari anggota keluarga."
+],
+[
+"APGAR: P?",
+"Partnership: komunikasi dan urun rembuk dalam keputusan."
+],
+[
+"APGAR: G?",
+"Growth: kebebasan untuk tumbuh dan mematangkan diri."
+],
+[
+"APGAR: A (kedua)?",
+"Affection: kasih sayang dan interaksi emosional."
+],
+[
+"APGAR: R?",
+"Resolve: kebersamaan dalam membagi waktu, harta, dan ruang."
+],
+[
+"SCREEM kepanjangan?",
+"Social, Cultural, Religious, Educational, Economic, Medical."
+],
+[
+"Sistematika RMHK A–G?",
+"Asesmen individu (identitas, anamnesis, pemeriksaan, patogenesis, diagnosis klinis)."
+],
+[
+"Sistematika RMHK H–J?",
+"Asesmen keluarga (keluarga asal, keluarga serumah, family assessment tools)."
+],
+[
+"Sistematika RMHK K–M?",
+"Asesmen lingkungan (rumah, PHBS, hasil kunjungan rumah)."
+],
+[
+"Bagian N RMHK?",
+"Diagnosis holistik: integrasi masalah klinis, personal, psikososial, keluarga, dan lingkungan."
+],
+[
+"Bagian O dan P RMHK?",
+"O: pengelolaan komprehensif (PCC, FOMC, COPC, continuity). P: evaluasi kompetensi mahasiswa."
+],
+[
+"Tipe keluarga yang membawa anak dari pernikahan sebelumnya?",
+"Reconstituted family."
+],
+[
+"Garis bawah pada genogram menandai?",
+"Pasien utama."
+],
+[
+"Five right yang tepat untuk orang yang melakukan tindakan?",
+"Right person."
+]
+];
+const GLOSS = [
+[
+"RMHK",
+"Rekam Medis Holistik Komprehensif: dokumentasi sistematis yang mengintegrasikan informasi klinis dengan aspek personal, keluarga, psikososial, dan lingkungan."
+],
+[
+"Diagnosis holistik",
+"Integrasi masalah klinis, personal, psikososial, keluarga, dan lingkungan pasien."
+],
+[
+"Disease-oriented approach",
+"Pendekatan yang berfokus pada gejala, patofisiologi, diagnosis, dan pengobatan penyakit."
+],
+[
+"Person-centered approach",
+"Pendekatan yang berfokus pada penyakit pasien, pengalaman sakit, nilai, preferensi, dan kualitas hidup."
+],
+[
+"Pelayanan holistik",
+"Pendekatan yang memandang pasien sebagai manusia utuh dengan dimensi kehidupan yang saling memengaruhi kesehatan."
+],
+[
+"Pelayanan komprehensif",
+"Pengelolaan berbagai kebutuhan kesehatan pasien secara menyeluruh, sesuai indikasi, dengan mempertimbangkan individu, keluarga, dan komunitas."
+],
+[
+"PCC",
+"Patient-Centered Care: pengelolaan berorientasi pada pasien."
+],
+[
+"FOMC",
+"Family-Oriented Medical Care: pengelolaan berorientasi pada keluarga."
+],
+[
+"COPC",
+"Community-Oriented Primary Care: pengelolaan berorientasi pada komunitas."
+],
+[
+"Continuity of care",
+"Kesinambungan dan koordinasi pelayanan kesehatan: follow-up, monitoring, coordination, evaluation."
+],
+[
+"Leavell & Clark",
+"Model lima tingkat pencegahan: primer, sekunder, dan tersier."
+],
+[
+"Health promotion",
+"Promosi kesehatan, bagian dari pencegahan primer."
+],
+[
+"Specific protection",
+"Perlindungan spesifik, misalnya imunisasi, bagian dari pencegahan primer."
+],
+[
+"Early diagnosis & prompt treatment",
+"Deteksi dini dan pengobatan segera, pencegahan sekunder."
+],
+[
+"Disability limitation & rehabilitation",
+"Pembatasan disabilitas dan rehabilitasi, pencegahan tersier."
+],
+[
+"APGAR keluarga",
+"Instrumen penilaian fungsi keluarga: Adaptation, Partnership, Growth, Affection, Resolve."
+],
+[
+"Adaptation",
+"Komponen APGAR: kepuasan anggota keluarga menerima bantuan dari anggota lain."
+],
+[
+"Partnership",
+"Komponen APGAR: komunikasi dan urun rembuk dalam keputusan dan penyelesaian masalah."
+],
+[
+"Growth",
+"Komponen APGAR: kebebasan yang diberikan keluarga untuk mematangkan pertumbuhan."
+],
+[
+"Affection",
+"Komponen APGAR: kasih sayang dan interaksi emosional dalam keluarga."
+],
+[
+"Resolve",
+"Komponen APGAR: kebersamaan dalam membagi waktu, kekayaan, dan ruang."
+],
+[
+"SCREEM",
+"Alat penilaian sumber daya keluarga: Social, Cultural, Religious, Educational, Economic, Medical."
+],
+[
+"Genogram",
+"Peta silsilah keluarga minimal tiga generasi yang memuat pola penyakit dan hubungan emosional."
+],
+[
+"Reconstituted family",
+"Keluarga bentukan ulang: pasangan menikah lagi dan membawa anak dari pernikahan sebelumnya."
+],
+[
+"Family as a resource",
+"Peran keluarga sebagai sumber daya dalam perawatan pasien."
+],
+[
+"Family as a risk factor",
+"Peran keluarga sebagai faktor risiko, misalnya pola makan dan perilaku bersama."
+],
+[
+"PHBS",
+"Perilaku Hidup Bersih dan Sehat, bagian L dalam asesmen lingkungan RMHK."
+],
+[
+"Five right",
+"Lima unsur keselamatan: right person, task, circumstance, communication, dan supervision."
+],
+[
+"ICE",
+"Ideas, Concerns, Expectations: komponen komunikasi berpusat pada pasien."
+],
+[
+"Stressor",
+"Faktor psikososial yang dapat memengaruhi kondisi kesehatan pasien atau keluarga."
+],
+[
+"Shared decision making",
+"Pengambilan keputusan bersama antara dokter dan pasien berdasarkan informasi dan nilai pasien."
+]
+];
+/* ============ UTIL ============ */
+function $(id){return document.getElementById(id);}
+function secName(id){const b=document.querySelector('.nav-btn[data-sec="'+id+'"]');return b?b.textContent.trim():id;}
+function show(id,keep){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.sec===id));
+  $('sec-'+id).classList.add('active');
+  const act=document.querySelector('.nav-btn.active'); if(act) act.scrollIntoView({inline:'center',block:'nearest'});
+  if(!keep) window.scrollTo({top:0,behavior:'smooth'});
+  $('jumpPanel').classList.remove('open'); buildJump();
+}
+function toggle(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('open');}
+function go(sec,el){show(sec,true);const t=$(el);if(t){setTimeout(()=>t.scrollIntoView({behavior:'smooth',block:'start'}),60);t.style.outline='3px solid var(--p-light)';setTimeout(()=>t.style.outline='',1800);}}
+function curSec(){const a=document.querySelector('.section.active');return a?a.id.replace('sec-',''):'';}
+
+/* theme */
+function toggleTheme(){
+  const d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+  document.documentElement.setAttribute('data-theme',d);
+  $('themeBtn').innerHTML=d==='dark'?'☀️ <span>Terang</span>':'🌙 <span>Gelap</span>';
+  try{localStorage.setItem('rmhk-harti-theme',d);}catch(e){}
+}
+(function(){try{const t=localStorage.getItem('rmhk-harti-theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');$('themeBtn').innerHTML='☀️ <span>Terang</span>';}}catch(e){}})();
+
+/* chips (quick jump per section) */
+function buildChips(){
+  document.querySelectorAll('.section').forEach(sec=>{
+    const cards=[...sec.querySelectorAll('.card[id]')]; if(cards.length<2) return;
+    const d=document.createElement('div');d.className='chips';
+    d.innerHTML='<span class="chips-label">⚡ Lompat ke</span>';
+    cards.forEach(c=>{const a=document.createElement('a');a.textContent=c.dataset.t||c.id;a.onclick=()=>go(sec.id.replace('sec-',''),c.id);d.appendChild(a);});
+    const desc=sec.querySelector('.section-desc'); desc.insertAdjacentElement('afterend',d);
+  });
+}
+/* jump panel */
+function buildJump(){
+  const p=$('jumpPanel');p.innerHTML='';const cur=curSec();
+  document.querySelectorAll('.nav-btn').forEach(b=>{const x=document.createElement('button');x.textContent=b.textContent.trim();if(b.dataset.sec===cur)x.className='cur';x.onclick=()=>show(b.dataset.sec);p.appendChild(x);});
+}
+function toggleJump(){buildJump();$('jumpPanel').classList.toggle('open');}
+
+/* modal */
+function openModal(){const m=$('drModal');if(!m)return;m.classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(){const m=$('drModal');if(m)m.classList.remove('open');document.body.style.overflow='';}
+
+/* glossary */
+function renderGl(list){if(!$('glList'))return;$('glList').innerHTML=list.map(g=>'<div class="gl" data-s="1"><b>'+g[0]+'</b><br><span>'+g[1]+'</span></div>').join('')||'<p style="color:var(--muted)">Tidak ada istilah cocok.</p>';}
+function filterGl(){const q=$('glFilter').value.toLowerCase();renderGl(GLOSS.filter(g=>(g[0]+' '+g[1]).toLowerCase().includes(q)));}
+
+/* search */
+function openSearch(){$('searchOv').classList.add('open');$('searchIn').value='';$('searchRes').innerHTML='<div class="sr-empty">Ketik minimal 2 huruf.</div>';setTimeout(()=>$('searchIn').focus(),50);}
+function closeSearch(){$('searchOv').classList.remove('open');}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function doSearch(){
+  const q=$('searchIn').value.trim().toLowerCase();const box=$('searchRes');
+  if(q.length<2){box.innerHTML='<div class="sr-empty">Ketik minimal 2 huruf.</div>';return;}
+  const out=[];
+  document.querySelectorAll('.card').forEach(c=>{
+    const txt=c.textContent.replace(/\s+/g,' ');const i=txt.toLowerCase().indexOf(q);if(i<0)return;
+    const sec=c.closest('.section').id.replace('sec-','');
+    const t=c.dataset.t||(c.querySelector('.card-title')?c.querySelector('.card-title').textContent:'')||'Kartu';
+    const s=Math.max(0,i-50),e=Math.min(txt.length,i+q.length+90);
+    const sn=esc(txt.slice(s,i))+'<mark>'+esc(txt.slice(i,i+q.length))+'</mark>'+esc(txt.slice(i+q.length,e));
+    out.push({sec,id:c.id,t,sn:(s>0?'…':'')+sn+(e<txt.length?'…':'')});
+  });
+  document.querySelectorAll('.gl').forEach(g=>{const txt=g.textContent;if(txt.toLowerCase().includes(q)){out.push({sec:'glosarium',id:'c-gloss',t:g.querySelector('b').textContent,sn:esc(txt.slice(0,140))});}});
+  box.innerHTML=out.length?'':'<div class="sr-empty">Tidak ditemukan.</div>';
+  out.slice(0,25).forEach(r=>{const d=document.createElement('div');d.className='sr';d.innerHTML='<div class="sr-s">'+secName(r.sec)+'</div><div class="sr-t">'+esc(r.t.replace(/\s+/g,' ').slice(0,80))+'</div><div class="sr-x">'+r.sn+'</div>';d.onclick=()=>{closeSearch();go(r.sec,r.id);};box.appendChild(d);});
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();closeSearch();closeModal();const jp=$('jumpPanel');if(jp)jp.classList.remove('open');}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch();}});
+
+/* ============ QUIZ ============ */
+let answered={},score=0;
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function renderQuiz(){
+  document.querySelectorAll('.qn').forEach(x=>x.textContent=QUIZ.length);
+  answered={};score=0;$('scoreCard').classList.remove('show');
+  $('quizProg').innerHTML=QUIZ.map((_,i)=>'<div class="pdot" id="dot'+i+'"></div>').join('');
+  const L='ABCDE';
+  $('quizBox').innerHTML=QUIZ.map((q,qi)=>{
+    const opts=shuffle(q.o.map((o,i)=>({o,i})));
+    return '<div class="quiz-q" id="q'+qi+'"><div class="q-num">SOAL '+String(qi+1).padStart(2,'0')+' / '+q.topic+'</div><div class="q-lvl">'+q.lvl+'</div>'
+     +'<div class="q-src '+(q.st||'new')+'">'+(q.src||'🆕 Soal baru')+'</div>'+'<div class="q-vignette">'+q.v+'</div><p class="q-question">'+q.q+'</p><div class="q-opts">'
+     +opts.map((x,k)=>'<button class="q-opt" data-ok="'+(x.o[1]?1:0)+'" onclick="ans('+qi+',this)"><span class="ol">'+L[k]+'</span><span>'+x.o[0]+'</span></button>').join('')
+     +'</div><div class="q-exp" id="exp'+qi+'">'
+     +opts.map((x,k)=>'<div class="rz '+(x.o[1]?'ok':'no')+'"><b>'+(x.o[1]?'✅ ':'✖ ')+L[k]+(x.o[1]?' — Jawaban benar':' — Kurang tepat')+'</b>'+x.o[2]+'</div>').join('')
+     +'<div class="rz-concept">🧠 <b>Konsep inti:</b> '+q.k+'</div></div></div>';
+  }).join('');
+}
+function ans(qi,btn){
+  if(answered[qi])return;answered[qi]=true;
+  const card=$('q'+qi);const ok=btn.dataset.ok==='1';
+  card.querySelectorAll('.q-opt').forEach(b=>{b.disabled=true;if(b.dataset.ok==='1')b.classList.add('correct');});
+  if(ok){score++;$('dot'+qi).classList.add('ok');}else{btn.classList.add('wrong');$('dot'+qi).classList.add('no');}
+  $('exp'+qi).classList.add('show');
+  if(Object.keys(answered).length===QUIZ.length)setTimeout(showScore,700);
+}
+function showScore(){
+  const sc=$('scoreCard');sc.classList.add('show');$('scoreNum').textContent=score;
+  const m=['Yuk baca ulang tab materinya, kamu pasti bisa! 💪','Lumayan, fokus lagi ke pembahasan tiap pilihan. 📖','Bagus! Tinggal rapikan bagian yang masih salah. 🌟','Hampir sempurna! 🔥','PERFECT! 🩺✨'];
+  const r=score/QUIZ.length;$('scoreMsg').textContent=m[r<=.3?0:r<=.5?1:r<=.75?2:r<1?3:4];
+  sc.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function resetQuiz(){renderQuiz();window.scrollTo({top:0,behavior:'smooth'});}
+
+/* ============ FLASHCARD ============ */
+let fcOrder=[],fcI=0,fcKnown=new Set(),fcOnlyUnknown=false;
+function fcBuild(){fcOrder=FLASH.map((_,i)=>i);if(fcOnlyUnknown)fcOrder=fcOrder.filter(i=>!fcKnown.has(i));fcI=Math.min(fcI,Math.max(0,fcOrder.length-1));}
+function fcRender(){
+  $('fc').classList.remove('flip');
+  if(!fcOrder.length){$('fcQ').innerHTML='🎉 Semua kartu sudah hafal!';$('fcA').innerHTML='';$('fcPos').textContent='0 / 0';}
+  else{const c=FLASH[fcOrder[fcI]];$('fcQ').innerHTML=c[0];$('fcA').innerHTML=c[1];$('fcPos').textContent=(fcI+1)+' / '+fcOrder.length;}
+  $('fcStat').textContent='Hafal: '+fcKnown.size+' / '+FLASH.length;
+}
+function flipCard(){if(fcOrder.length)$('fc').classList.toggle('flip');}
+function fcMove(d){if(!fcOrder.length)return;fcI=(fcI+d+fcOrder.length)%fcOrder.length;fcRender();}
+function fcMark(k){if(!fcOrder.length)return;const id=fcOrder[fcI];if(k)fcKnown.add(id);else fcKnown.delete(id);if(fcOnlyUnknown&&k){fcBuild();fcRender();}else fcMove(1);}
+function fcShuffle(){shuffle(fcOrder);fcI=0;fcRender();}
+function fcToggleOnly(){fcOnlyUnknown=!fcOnlyUnknown;$('fcOnly').textContent='Tampilkan hanya yang belum hafal: '+(fcOnlyUnknown?'ON':'OFF');fcI=0;fcBuild();fcRender();}
+function fcReset(){fcKnown.clear();fcOnlyUnknown=false;$('fcOnly').textContent='Tampilkan hanya yang belum hafal: OFF';fcI=0;fcBuild();fcRender();}
+
+
+function openLb(el){const b=$('lbBox');b.innerHTML='';b.appendChild(el.cloneNode(true));const c=el.closest('.fig')?.querySelector('.fig-cap');$('lbCap').innerHTML=c?c.innerHTML:'';$('lbOv').classList.add('open');}
+function closeLb(){const o=$('lbOv');if(o)o.classList.remove('open');}
+document.addEventListener('click',e=>{const t=e.target.closest('.fig svg,.fig img');if(t&&!t.closest('#lbOv'))openLb(t);});
+/* ============ INIT ============ */
+if($('glList'))renderGl(GLOSS);
+if($('quizBox'))renderQuiz();
+if($('fc')){fcBuild();fcRender();}
+buildChips();buildJump();
+</script>
+</body>
+</html>

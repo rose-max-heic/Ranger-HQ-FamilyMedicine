@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🏠 Identifikasi Risiko Kesehatan dalam Keluarga — dr. Agil · Blok Family Medicine 2</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --p:#0E7490;--p-deep:#0F172A;--p-mid:#0891B2;--p-light:#67C3D3;--p-pale:#E6F4F7;
+  --rose:#D4788A;--rose-deep:#A84D60;--rose-pale:#FDE8EC;
+  --mint:#5FB894;--mint-deep:#2F7F63;--mint-pale:#E3F5EC;
+  --peach:#E8A87C;--peach-deep:#B8693A;--peach-pale:#FDF0E6;
+  --sky:#6FA8CF;--sky-deep:#2F6F96;--sky-pale:#E4F1FA;
+  --bg:#F3F7F8;--card:#fff;--text:#0F1E26;--muted:#4F6670;--border:#D3E2E6;--shadow:rgba(14,116,144,.12);--alt:#F8FBFC;
+  --th1:#0F172A;--th2:#0E7490;
+  --g1:#0F172A;--g2:#0E5C70;--g3:#0E7490;--g4:#4D7C0F;--g-em:#D9F99D;
+}
+[data-theme="dark"]{
+  --p:#22D3EE;--p-deep:#A5F3FC;--p-mid:#0891B2;--p-light:#155E75;--p-pale:#0F2A32;
+  --rose:#E58C9E;--rose-deep:#F2A9B7;--rose-pale:#3A1F27;
+  --mint:#6BCBA2;--mint-deep:#8FE0BE;--mint-pale:#173226;
+  --peach:#EDB287;--peach-deep:#F2C29E;--peach-pale:#3A2A1A;
+  --sky:#7CB6DC;--sky-deep:#9CCDEB;--sky-pale:#162B3A;
+  --bg:#081217;--card:#0F1D24;--text:#E2EEF2;--muted:#94B0BA;--border:#21363F;--shadow:rgba(0,0,0,.45);--alt:#0B171D;
+  --th1:#0F172A;--th2:#0E5C70;
+}
+[data-theme="dark"] .hero,[data-theme="dark"] .card,[data-theme="dark"] .fab{border:1px solid rgba(255,255,255,.15)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.75;transition:background .25s,color .25s}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--g1) 0%,var(--g2) 40%,var(--g3) 72%,var(--g4) 100%);padding:60px 52px 52px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-120px;right:-80px;width:480px;height:480px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero::after{content:'';position:absolute;bottom:-100px;left:6%;width:320px;height:320px;border-radius:50%;background:rgba(232,168,124,.12)}
+.hero-eyebrow{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.92);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:5px 16px;border-radius:20px;margin-bottom:20px;position:relative;z-index:1}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(30px,4.5vw,52px);font-weight:900;color:#fff;line-height:1.12;margin-bottom:14px;position:relative;z-index:1}
+.hero h1 em{font-style:italic;color:var(--g-em)}
+.hero-sub{color:rgba(255,255,255,.8);font-size:14.5px;font-weight:300;max-width:620px;line-height:1.7;position:relative;z-index:1}
+.hero-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;position:relative;z-index:1}
+.pill{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);color:#fff;padding:6px 16px;border-radius:30px;font-size:12px;font-weight:500}
+
+/* NAV */
+.sticky-nav{position:sticky;top:0;z-index:200;background:linear-gradient(90deg,var(--g1),var(--g2));display:flex;align-items:stretch;box-shadow:0 3px 20px rgba(11,59,59,.45)}
+.nav-scroll{display:flex;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav-scroll::-webkit-scrollbar{display:none}
+.nav-btn{background:none;border:none;color:rgba(214,245,238,.7);font-family:inherit;font-size:12px;font-weight:500;letter-spacing:.4px;padding:13px 17px;white-space:nowrap;cursor:pointer;border-bottom:2px solid transparent;transition:all .2s}
+.nav-btn:hover,.nav-btn.active{color:#fff;border-bottom-color:var(--peach)}
+.nav-tools{display:flex;align-items:center;gap:6px;padding:0 10px;border-left:1px solid rgba(255,255,255,.15)}
+.tool-btn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:20px;padding:5px 12px;font-family:inherit;font-size:12px;cursor:pointer;white-space:nowrap;transition:background .2s}
+.tool-btn:hover{background:rgba(255,255,255,.25)}
+
+/* LAYOUT */
+.container{max-width:960px;margin:0 auto;padding:40px 24px 90px}
+.section{display:none;animation:fadeUp .3s ease}
+.section.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.section-heading{font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:var(--p-deep);margin-bottom:6px;line-height:1.2}
+.section-desc{color:var(--muted);font-size:13.5px;padding-bottom:16px;border-bottom:2px solid var(--border);margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:24px}
+.chips a{font-size:11.5px;font-weight:600;color:var(--p-deep);background:var(--p-pale);border:1px solid var(--border);padding:4px 12px;border-radius:20px;cursor:pointer;transition:all .15s}
+.chips a:hover{background:var(--p);color:#fff;border-color:var(--p)}
+.chips-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);width:100%}
+
+/* CARDS */
+.card{background:var(--card);border-radius:18px;padding:24px 28px;margin-bottom:20px;border:1px solid var(--border);box-shadow:0 2px 14px var(--shadow);scroll-margin-top:70px}
+.card-title{font-family:'Lora',serif;font-size:17px;font-weight:600;color:var(--p-deep);margin-bottom:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.card p{font-size:14px;margin-bottom:8px}
+.card p:last-child{margin-bottom:0}
+.sub{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+
+/* TAGS */
+.tg{display:inline-block;font-family:'DM Sans',sans-serif;font-size:9.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:3px 9px;border-radius:12px;vertical-align:middle;white-space:nowrap}
+.tg.hy{background:#E8A87C;color:#4A2810}
+.tg.mm{background:#D4788A;color:#fff}
+.tg.ct{background:#C0392B;color:#fff}
+.tg.fa{background:#2F6F96;color:#fff}
+.tg.dr{background:linear-gradient(90deg,#8E44AD,#C070E8);color:#fff}
+.tg.add{background:transparent;border:1px dashed var(--muted);color:var(--muted)}
+
+/* ALERTS */
+.alert{padding:13px 17px;border-radius:11px;margin:13px 0;font-size:13.5px;display:flex;gap:10px;line-height:1.65}
+.alert>div{flex:1}
+.alert-teal{background:var(--p-pale);border-left:4px solid var(--p);color:var(--p-deep)}
+.alert-rose{background:var(--rose-pale);border-left:4px solid var(--rose);color:var(--rose-deep)}
+.alert-mint{background:var(--mint-pale);border-left:4px solid var(--mint);color:var(--mint-deep)}
+.alert-peach{background:var(--peach-pale);border-left:4px solid var(--peach);color:var(--peach-deep)}
+.alert-sky{background:var(--sky-pale);border-left:4px solid var(--sky);color:var(--sky-deep)}
+.alert-icon{flex-shrink:0;font-size:15px;margin-top:1px}
+
+/* DR NOTE */
+.dr-note{background:linear-gradient(135deg,var(--p-pale),var(--peach-pale));border:1.5px solid var(--p-light);border-radius:13px;padding:14px 18px;margin:14px 0;font-size:13.5px;line-height:1.7}
+.dr-note::before{content:'🎤 dr. Agil menekankan: ';font-weight:700;color:var(--p-deep)}
+
+/* TABLES */
+.table-wrap{overflow-x:auto;border-radius:12px;border:1px solid var(--border);margin:10px 0 16px}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:520px}
+th{background:linear-gradient(90deg,var(--th1),var(--th2));color:#fff;padding:10px 13px;text-align:left;font-weight:600;font-size:12px;letter-spacing:.3px}
+td{padding:9px 13px;border-bottom:1px solid var(--border);vertical-align:top;font-size:13px}
+tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:var(--alt)}
+tr:hover td{background:var(--p-pale)}
+
+/* GRIDS */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:760px){.grid-3,.grid-4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}}
+.mini-card{background:var(--alt);border:1px solid var(--border);border-radius:13px;padding:14px 16px}
+.mini-card h4{font-family:'Lora',serif;font-size:14px;color:var(--p-deep);margin-bottom:6px}
+.mini-card p,.mini-card li{font-size:12.8px;color:var(--muted);line-height:1.6}
+.mini-card ul{padding-left:16px}
+.mini-card .arrow{display:block;margin-top:6px;font-weight:700;color:var(--rose-deep);font-size:12.5px}
+
+.styled-list{list-style:none;padding:0}
+.styled-list li{padding:7px 0 7px 24px;border-bottom:1px solid var(--border);font-size:13.5px;position:relative;line-height:1.65}
+.styled-list li::before{content:'◆';position:absolute;left:0;color:var(--p-light);font-size:9px;top:11px}
+.styled-list li:last-child{border-bottom:none}
+
+/* CLINICAL REASONING */
+.cr-box{background:linear-gradient(135deg,var(--p-pale),var(--sky-pale));border:1.5px solid var(--p-light);border-radius:14px;padding:18px 22px;margin:14px 0}
+.cr-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--p-deep);margin-bottom:10px}
+.cr-steps{counter-reset:cr;list-style:none;padding:0}
+.cr-steps li{counter-increment:cr;padding:7px 0 7px 36px;position:relative;font-size:13.5px;border-bottom:1px solid rgba(46,143,143,.2);line-height:1.65}
+.cr-steps li:last-child{border-bottom:none}
+.cr-steps li::before{content:counter(cr);position:absolute;left:0;top:8px;width:24px;height:24px;background:var(--p-mid);color:#fff;border-radius:50%;font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:700}
+
+/* FLOW */
+.flow{display:flex;flex-direction:column;align-items:stretch;gap:0;margin:12px 0}
+.flow .fb{background:var(--p-pale);border:1.5px solid var(--p-light);border-radius:11px;padding:10px 14px;font-size:13px;text-align:center}
+.flow .fb small{display:block;color:var(--muted);font-size:11.5px}
+.flow .fa{text-align:center;color:var(--p);font-size:16px;line-height:1.2;padding:2px 0}
+.flow .fb.warn{background:var(--rose-pale);border-color:var(--rose)}
+.flow .fb.ok{background:var(--mint-pale);border-color:var(--mint)}
+
+/* MNEMONIC */
+.mnemonic{background:linear-gradient(135deg,var(--p-pale),var(--peach-pale));border:2px solid var(--p-light);border-radius:15px;padding:18px 22px;margin:14px 0}
+.mnemonic-label{font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--p-deep);margin-bottom:6px}
+.mnemonic-text{font-family:'Playfair Display',serif;font-size:19px;color:var(--text);font-weight:700}
+.mnemonic-sub{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6}
+
+/* HIGHLIGHTS */
+.hl-t,.hl-r,.hl-m,.hl-p{padding:1px 7px;border-radius:5px;font-weight:600;font-size:13px}
+.hl-t{background:var(--p-pale);color:var(--p-deep)}
+.hl-r{background:var(--rose-pale);color:var(--rose-deep)}
+.hl-m{background:var(--mint-pale);color:var(--mint-deep)}
+.hl-p{background:var(--peach-pale);color:var(--peach-deep)}
+mark{background:#FFE08A;color:#3a2a00;padding:0 2px;border-radius:3px}
+
+/* COLLAPSE */
+.collapse-btn{background:none;border:none;width:100%;text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:0;font-family:inherit;color:var(--p-deep);font-weight:600;font-size:14px}
+.collapse-btn .chev{transition:transform .25s;font-size:11px;color:var(--muted)}
+.collapse-btn.open .chev{transform:rotate(180deg)}
+.collapse-body{display:none;margin-top:14px;padding-top:14px;border-top:1px solid var(--border)}
+.collapse-body.open{display:block;animation:fadeUp .25s ease}
+
+/* COMPARE */
+.compare-wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.compare-col{border-radius:13px;padding:16px 18px;border:2px solid}
+.compare-col.left{background:var(--p-pale);border-color:var(--p-light)}
+.compare-col.right{background:var(--rose-pale);border-color:var(--rose)}
+.compare-col h4{font-family:'Lora',serif;font-size:15px;margin-bottom:8px}
+.compare-col.left h4{color:var(--p-deep)}
+.compare-col.right h4{color:var(--rose-deep)}
+.compare-col li{font-size:13px;margin-left:16px;margin-bottom:3px}
+@media(max-width:600px){.compare-wrap{grid-template-columns:1fr}}
+
+/* SOROTAN / BANK TAG */
+.cohort-tag{display:inline-block;font-size:10px;font-weight:700;padding:2px 9px;border-radius:6px;margin:1px;color:#fff}
+.cohort-arthron{background:#B8566A}
+.cohort-aorta{background:#3E9C7C}
+.cohort-axon{background:#7A68B8}
+.cohort-ub{background:#C07A3A}
+
+/* GLOSSARY */
+.gl-filter{width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:11px;background:var(--card);color:var(--text);font-family:inherit;font-size:14px;margin-bottom:14px}
+.gl{padding:11px 0;border-bottom:1px solid var(--border)}
+.gl:last-child{border-bottom:none}
+.gl b{color:var(--p-deep)}
+.gl span{font-size:13.5px;color:var(--text)}
+
+/* QUIZ */
+.quiz-progress{display:flex;gap:6px;margin-bottom:26px;flex-wrap:wrap}
+.pdot{width:11px;height:11px;border-radius:50%;background:var(--border);transition:background .3s}
+.pdot.ok{background:var(--mint)}
+.pdot.no{background:var(--rose)}
+.quiz-q{background:var(--card);border:1.5px solid var(--border);border-radius:18px;padding:30px 26px 24px;margin-bottom:26px;position:relative}
+.q-num{position:absolute;top:-12px;left:22px;background:linear-gradient(90deg,var(--th1),var(--rose-deep));color:#fff;font-size:11px;font-weight:700;letter-spacing:1px;padding:4px 16px;border-radius:10px}
+.q-lvl{position:absolute;top:-12px;right:22px;background:var(--peach);color:#4A2810;font-size:11px;font-weight:800;padding:4px 12px;border-radius:10px}
+.q-vignette{background:linear-gradient(135deg,var(--p-pale),var(--peach-pale));border-left:4px solid var(--p-light);border-radius:0 11px 11px 0;padding:14px 17px;font-size:13.5px;line-height:1.7;margin-bottom:16px}
+.q-question{font-weight:600;font-size:14px;margin-bottom:14px}
+.q-opts{display:flex;flex-direction:column;gap:8px}
+.q-opt{background:var(--alt);border:1.5px solid var(--border);border-radius:11px;padding:11px 15px;font-size:13.5px;cursor:pointer;text-align:left;font-family:inherit;display:flex;gap:10px;align-items:flex-start;transition:all .18s;color:var(--text)}
+.q-opt:hover:not(:disabled){border-color:var(--p);background:var(--p-pale)}
+.q-opt .ol{font-weight:700;font-size:12px;min-width:22px;height:22px;border-radius:50%;background:var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.q-opt.correct{background:var(--mint-pale)!important;border-color:var(--mint)!important;color:var(--mint-deep)}
+.q-opt.correct .ol{background:var(--mint);color:#fff}
+.q-opt.wrong{background:var(--rose-pale)!important;border-color:var(--rose)!important;color:var(--rose-deep)}
+.q-opt.wrong .ol{background:var(--rose);color:#fff}
+.q-opt:disabled{cursor:default}
+.q-exp{display:none;margin-top:16px}
+.q-exp.show{display:block;animation:fadeUp .3s ease}
+.rz{border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:13px;line-height:1.65;border-left:3px solid}
+.rz.ok{background:var(--mint-pale);border-color:var(--mint);color:var(--mint-deep)}
+.rz.no{background:var(--alt);border-color:var(--border);color:var(--text)}
+.rz b{display:block;margin-bottom:2px}
+.rz-concept{background:var(--p-pale);border:1.5px solid var(--p-light);border-radius:11px;padding:12px 16px;font-size:13px;margin-top:10px;color:var(--p-deep)}
+.score-card{background:linear-gradient(135deg,var(--g1),var(--g3),var(--g4));color:#fff;border-radius:22px;padding:44px;text-align:center;display:none;margin-top:28px}
+.score-card.show{display:block;animation:fadeUp .4s ease}
+.score-big{font-family:'Playfair Display',serif;font-size:76px;font-weight:900;color:#E1F3F1;line-height:1;margin:10px 0}
+.btn{background:var(--p);color:#fff;border:none;border-radius:30px;padding:10px 24px;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer;transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:var(--p-pale);color:var(--p-deep);border:1px solid var(--border)}
+.btn.rose{background:var(--rose-deep);color:#fff}
+[data-theme="dark"] .btn.rose{color:#3A1F27}
+.btn-restart{margin-top:22px;background:#fff;color:var(--g1)}
+
+/* FLASHCARD */
+.fc-wrap{max-width:560px;margin:0 auto}
+.fc-meta{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.fc-scene{perspective:1100px;height:290px;margin-bottom:16px}
+.fc{position:relative;width:100%;height:100%;transition:transform .55s;transform-style:preserve-3d;cursor:pointer}
+.fc.flip{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:20px;padding:28px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:2px solid var(--p-light);overflow:auto}
+.fc-front{background:var(--card);font-family:'Lora',serif;font-size:18px;font-weight:600;color:var(--p-deep)}
+.fc-back{background:linear-gradient(135deg,var(--p-pale),var(--mint-pale));transform:rotateY(180deg);font-size:14.5px;line-height:1.7}
+.fc-hint{font-size:11px;color:var(--muted);margin-top:14px;font-family:'DM Sans',sans-serif;font-weight:400}
+.fc-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+
+/* FLOATS */
+.fab-stack{position:fixed;bottom:22px;right:22px;z-index:9000;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab{border:none;border-radius:50px;padding:11px 18px;font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer;color:#fff;display:flex;align-items:center;gap:8px;box-shadow:0 6px 22px rgba(0,0,0,.28);transition:transform .2s}
+.fab:hover{transform:translateY(-3px)}
+.fab.dr{background:linear-gradient(135deg,#4A1060,#C070E8)}
+.fab.jump{background:linear-gradient(135deg,var(--g1),var(--g3))}
+.pulse{width:9px;height:9px;border-radius:50%;background:#FFB0C0;animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.7}}
+.jump-panel{display:none;position:fixed;bottom:130px;right:22px;z-index:9001;background:var(--card);border:1.5px solid var(--border);border-radius:16px;padding:12px;width:250px;max-height:60vh;overflow-y:auto;box-shadow:0 10px 36px rgba(0,0,0,.3)}
+.jump-panel.open{display:block;animation:fadeUp .2s ease}
+.jump-panel button{display:block;width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:13px;padding:8px 10px;border-radius:8px;cursor:pointer;color:var(--text)}
+.jump-panel button:hover{background:var(--p-pale)}
+.jump-panel button.cur{background:var(--p-pale);color:var(--p-deep);font-weight:700}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(10,20,20,.82);z-index:99999;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px)}
+.modal-overlay.open{display:flex;animation:fadeUp .3s ease}
+.modal-box{background:linear-gradient(160deg,#1A0A2E,#2E1050);border:2px solid #C070E8;border-radius:24px;max-width:700px;width:100%;max-height:86vh;overflow-y:auto;padding:30px;position:relative;box-shadow:0 20px 60px rgba(180,60,220,.4)}
+.modal-close{position:absolute;top:14px;right:16px;background:rgba(255,255,255,.1);border:none;color:#fff;font-size:18px;width:34px;height:34px;border-radius:50%;cursor:pointer}
+.modal-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#E8D0FF;margin-bottom:6px}
+.modal-sub{color:rgba(255,255,255,.55);font-size:12.5px;margin-bottom:22px}
+.modal-item{background:rgba(255,255,255,.05);border:1px solid rgba(192,112,232,.25);border-radius:12px;padding:16px 16px 12px;margin-bottom:14px;position:relative}
+.modal-item-num{position:absolute;top:-9px;left:14px;background:linear-gradient(90deg,#C070E8,#9B40C8);color:#fff;font-size:10px;font-weight:800;padding:2px 10px;border-radius:10px;letter-spacing:.1em}
+.modal-item-q{color:#E8C8FF;font-weight:600;font-size:13.5px;margin-bottom:5px}
+.modal-item-a{color:rgba(255,255,255,.82);font-size:13px;line-height:1.65}
+.modal-item-a b{color:#A0FFD8}
+
+/* SEARCH */
+.search-overlay{display:none;position:fixed;inset:0;background:rgba(10,20,20,.7);z-index:99998;padding:70px 16px 16px;backdrop-filter:blur(3px)}
+.search-overlay.open{display:block}
+.search-box{max-width:680px;margin:0 auto;background:var(--card);border-radius:18px;border:1.5px solid var(--border);box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:hidden}
+.search-box input{width:100%;border:none;border-bottom:1.5px solid var(--border);padding:16px 20px;font-family:inherit;font-size:15px;background:var(--card);color:var(--text);outline:none}
+.search-res{max-height:60vh;overflow-y:auto}
+.sr{padding:12px 20px;border-bottom:1px solid var(--border);cursor:pointer}
+.sr:hover{background:var(--p-pale)}
+.sr .sr-t{font-weight:700;font-size:13.5px;color:var(--p-deep)}
+.sr .sr-s{font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.sr .sr-x{font-size:12.5px;color:var(--text);margin-top:2px}
+.sr-empty{padding:22px;text-align:center;color:var(--muted);font-size:13.5px}
+
+@media(max-width:600px){
+  .hero{padding:36px 20px 32px}.container{padding:26px 14px 90px}.card{padding:18px 18px}
+  .nav-tools .tool-btn span{display:none}
+  .fc-scene{height:320px}
+}
+
+.fig{margin:16px 0;background:var(--alt);border:1px solid var(--border);border-radius:14px;padding:14px;text-align:center}
+.fig svg{width:100%;height:auto;max-height:520px;cursor:zoom-in;display:block;margin:0 auto}
+.fig img{max-width:100%;max-height:340px;height:auto;border-radius:9px;cursor:zoom-in;display:block;margin:0 auto}
+.fig-cap{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.55;text-align:left}
+.fig-cap::before{content:'🔍 klik gambar untuk memperbesar · ';font-weight:700;color:var(--p)}
+.lb-overlay{display:none;position:fixed;inset:0;background:rgba(5,10,20,.9);z-index:100000;align-items:center;justify-content:center;flex-direction:column;padding:24px;cursor:zoom-out}
+.lb-overlay.open{display:flex}.lb-box{background:var(--card);border-radius:14px;padding:14px;max-width:96vw;max-height:84vh;overflow:auto}
+.lb-box svg{width:min(1100px,92vw);height:auto}.lb-box img{max-width:92vw;max-height:80vh}.lb-cap{color:#e6ecf5;font-size:13px;margin-top:12px;max-width:900px;text-align:center}
+.all-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}.all-hint{font-size:12.5px;color:var(--muted)}
+.all-sec-h{font-family:'Playfair Display',serif;font-size:24px;color:var(--p-deep);margin:28px 0 10px;padding-top:12px;border-top:2px dashed var(--border)}
+.q-src{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:8px;margin:2px 0 8px}
+.q-src.rep{background:var(--rose-pale);color:var(--rose-deep);border:1px solid var(--rose)}
+.q-src.sim{background:var(--sky-pale);color:var(--sky-deep);border:1px solid var(--sky)}
+.q-src.new{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
+.co-astro{background:#6B5CA5}.co-avic{background:#2F7F9C}.co-arth{background:#B8566A}.co-aorta{background:#3E9C7C}.co-amyg{background:#9A6B2F}.co-ubfm{background:#C07A3A}.co-q2{background:#B03A48}.co-list{background:#6E7781}
+.quiz-legend{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 14px;font-size:12px}
+.pd-qh .src.rep{background:#B03A48}.pd-qh .src.sim{background:#2F6F96}.pd-qh .src.new{background:#888}
+</style>
+</head>
+<body>
+
+<body>
+<div class="hero">
+  <div class="hero-eyebrow">🏠 Blok Family Medicine 2 · dr. Agil Priambodo, M.Biomed, Sp.KKLP · Identifikasi Risiko</div>
+  <h1>Identifikasi Risiko Kesehatan <em>dalam Keluarga</em></h1>
+  <p class="hero-sub">Dari PDF 46 slide + transkrip kuliah. Pasien indeks hanyalah puncak gunung es: risiko genetik, perilaku, literasi, dan lingkungan dipetakan pada seluruh anggota, lalu ditimbang dengan faktor protektif keluarga.</p>
+  <div class="hero-pills">
+    <span class="pill">🧱 4 pilar risiko</span><span class="pill">⚖️ Risiko vs protektif</span><span class="pill">🧰 6 instrumen</span><span class="pill">👨‍👩‍👧 Kasus Tn. W &amp; Ny. N</span>
+    <span class="pill">🖼️ 11 ilustrasi</span><span class="pill">🧠 <span class="qn"></span> Soal + 34 Flashcard</span>
+    <a class="pill" href="https://youtu.be/1q-2YyBFPhY?si=ZkxSLn96WiG_viwT" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">▶️ Rekaman YouTube</a>
+  </div>
+</div>
+<div class="sticky-nav" id="mainNav">
+  <div class="nav-scroll">
+    <button class="nav-btn active" data-sec="overview" onclick="show('overview')">🏠 Overview</button>
+    <button class="nav-btn" data-sec="pilar" onclick="show('pilar')">🧱 Empat Pilar</button>
+    <button class="nav-btn" data-sec="protektif" onclick="show('protektif')">⚖️ Risiko vs Protektif</button>
+    <button class="nav-btn" data-sec="instrumen" onclick="show('instrumen')">🧰 Instrumen</button>
+    <button class="nav-btn" data-sec="kasus" onclick="show('kasus')">👨‍👩‍👧 Kasus Tn. W</button>
+    <button class="nav-btn" data-sec="bank" onclick="show('bank')">📊 Analisis Soal</button>
+    <button class="nav-btn" data-sec="glosarium" onclick="show('glosarium')">📖 Glosarium</button>
+    <button class="nav-btn" data-sec="ringkas" onclick="show('ringkas')">⚡ Ringkasan</button>
+    <button class="nav-btn" data-sec="quiz" onclick="show('quiz')">🧠 Quiz</button>
+    <button class="nav-btn" data-sec="flash" onclick="show('flash')">🃏 Flashcard</button>
+  </div>
+  <div class="nav-tools">
+    <button class="tool-btn" onclick="openSearch()">🔍 <span>Cari</span></button>
+    <button class="tool-btn" id="themeBtn" onclick="toggleTheme()">🌙 <span>Gelap</span></button>
+  </div>
+</div>
+<div class="container">
+<div id="sec-overview" class="section active">
+  <h2 class="section-heading">Mengapa hipertensi, diabetes, dan TB sering mengelompok dalam satu atap?</h2>
+  <p class="section-desc">Slide 1–9: dari lensa individu ke lensa keluarga, peta konsep pencegahan, dan empat pilar risiko.</p>
+  <div class="card" id="c-ov-tujuan" data-t="Tujuan belajar">
+    <div class="card-title">🎯 Tujuan Belajar</div>
+    <ul class="styled-list">
+      <li>Menjelaskan keluarga sebagai unit analisis risiko (pasien indeks = puncak gunung es).</li>
+      <li>Mengidentifikasi risiko pada <b>4 pilar</b>: genetik-epigenetik, perilaku, literasi, lingkungan.</li>
+      <li>Menyeimbangkan <b>faktor risiko</b> dengan <b>faktor protektif</b> (pendekatan berbasis aset).</li>
+      <li>Memakai 6 instrumen: genogram, Family APGAR, SCREEM, kuesioner-antropometri, sanitasi rumah, SRQ-20.</li>
+      <li>Menyusun pelaporan level keluarga dan individu serta 5 level pencegahan.</li>
+    </ul>
+  </div>
+  <div class="card" id="c-ov-lensa" data-t="Lensa individu vs lensa keluarga">
+    <div class="card-title">🔍 Lensa Individu vs Lensa Keluarga <span class="tg hy">High yield</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Aspek</th><th>Individual-centered</th><th>Family-oriented</th></tr>
+      <tr><td>Unit analisis</td><td>pasien yang datang</td><td>seluruh anggota keluarga</td></tr>
+      <tr><td>Sumber risiko</td><td>keluhan &amp; hasil pemeriksaan</td><td>genetik, perilaku, literasi, lingkungan</td></tr>
+      <tr><td>Tujuan</td><td>mengobati penyakit</td><td>deteksi dini &amp; pencegahan lintas anggota</td></tr>
+    </table></div>
+    <figure class="fig"><svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="95" width="720" height="185" style="fill:var(--sky-pale)"/><line x1="0" y1="95" x2="720" y2="95" style="stroke:var(--sky-deep);stroke-width:2;stroke-dasharray:6 4"/><polygon points="360,18 300,95 420,95" style="fill:var(--p)"/><text x="360" y="80" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Pasien indeks</text><polygon points="300,95 420,95 560,265 160,265" style="fill:var(--p-light);opacity:.85"/><text x="360" y="135" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--text);font-weight:700" text-anchor="middle">Genetik</text><text x="360" y="165" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--text);font-weight:700" text-anchor="middle">Perilaku bersama</text><text x="360" y="195" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--text);font-weight:700" text-anchor="middle">Literasi</text><text x="360" y="225" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--text);font-weight:700" text-anchor="middle">Lingkungan</text><text x="440" y="50" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:400" text-anchor="start">tampak di klinik: DMT2, HT, TB</text><text x="18" y="190" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--sky-deep);font-weight:700" text-anchor="start">risiko tersembunyi</text><text x="18" y="208" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--sky-deep);font-weight:400" text-anchor="start">pada seluruh anggota</text><text x="600" y="190" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--rose-deep);font-weight:700" text-anchor="start">SKI: kasus "melonjak"</text><text x="600" y="208" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--rose-deep);font-weight:400" text-anchor="start">karena makin banyak</text><text x="600" y="224" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--rose-deep);font-weight:400" text-anchor="start">yang terdeteksi</text></svg><figcaption class="fig-cap">Pasien indeks sebagai puncak gunung es, dibuat untuk guide dari slide 4 + cerita dosen tentang Survei Kesehatan Indonesia.</figcaption></figure>
+    <div class="dr-note">Pria 35 tahun dengan DM: pola makan dan olahraganya baik, ternyata ayah dan kakek dari pihak ibu juga DM. Jangan berhenti menulis "saudara berisiko" di rekam medis: <b>sarankan pasien mengajak saudara-saudaranya skrining gula darah puasa</b>, karena prediabetes sering tanpa gejala dan masih bisa dicegah.</div>
+    <div class="dr-note">Angka DM dan hipertensi di Survei Kesehatan Indonesia "melonjak" karena makin banyak yang terdeteksi. Karena itu pemerintah membuat <b>Cek Kesehatan Gratis (CKG)</b> untuk skrining penyakit katastropik.</div>
+    <div class="alert alert-sky"><span class="alert-icon">▶️</span><div><b>Rekaman kuliah:</b> <a href="https://youtu.be/1q-2YyBFPhY?si=ZkxSLn96WiG_viwT" target="_blank" rel="noopener">https://youtu.be/1q-2YyBFPhY?si=ZkxSLn96WiG_viwT</a></div></div>
+  </div>
+  <div class="card" id="c-ov-konsep" data-t="Peta konsep dan nilai Islam">
+    <div class="card-title">🗺️ Upaya Kesehatan Dimulai Sebelum Penyakit</div>
+    <div class="flow">
+      <div class="fb"><b>Risk of disease</b><small>faktor risiko ada, penyakit belum muncul</small></div><div class="fa">▼</div>
+      <div class="fb"><b>Promosi kesehatan</b><small>tingkatkan literasi &amp; perilaku sehat</small></div><div class="fa">▼</div>
+      <div class="fb"><b>Proteksi spesifik</b><small>deteksi &amp; eliminasi faktor risiko</small></div><div class="fa">▼</div>
+      <div class="fb ok"><b>Onset of disease</b><small>gejala klinis mulai timbul</small></div>
+    </div>
+    <p>Kompetensi tuntas SKDI 2026: dokter <b>proaktif</b> mendeteksi risiko pada seluruh anggota keluarga.</p>
+    <div class="cr-box"><div class="cr-label">Pijakan nilai Islam (slide 6)</div><p><b>QS At-Tahrim: 6</b>, peliharalah dirimu dan keluargamu: tanggung jawab menjaga keluarga. <b>Hifdz an-nafs</b>: menjaga jiwa, raga, keselamatan, dan kesehatan adalah tanggung jawab kolektif keluarga.</p></div>
+  </div>
+  <div class="card" id="c-ov-pilar" data-t="Empat pilar sekilas">
+    <div class="card-title">🧱 Empat Pilar Determinan Risiko <span class="tg mm">Must memorize</span> <span class="tg fa">Sering keluar</span></div>
+    <figure class="fig"><svg viewBox="0 0 720 252" xmlns="http://www.w3.org/2000/svg"><rect x="150" y="10" width="420" height="46" rx="12" style="fill:var(--p-deep);"/><text x="360" y="40" style="font-family:'DM Sans',sans-serif;font-size:16px;fill:#fff;font-weight:700" text-anchor="middle">KELUARGA</text><rect x="20" y="74" width="160" height="150" rx="10" style="fill:var(--p-deep);"/><text x="100" y="110" style="font-family:'DM Sans',sans-serif;font-size:22px;fill:#fff;font-weight:700" text-anchor="middle">1</text><text x="100" y="145" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Genetik &amp; epigenetik</text><text x="100" y="180" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">kerentanan biologis</text><rect x="192" y="74" width="160" height="150" rx="10" style="fill:var(--p);"/><text x="272" y="110" style="font-family:'DM Sans',sans-serif;font-size:22px;fill:#fff;font-weight:700" text-anchor="middle">2</text><text x="272" y="145" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Perilaku bersama</text><text x="272" y="180" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">meja makan, aktivitas</text><rect x="364" y="74" width="160" height="150" rx="10" style="fill:var(--mint-deep);"/><text x="444" y="110" style="font-family:'DM Sans',sans-serif;font-size:22px;fill:#fff;font-weight:700" text-anchor="middle">3</text><text x="444" y="145" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Literasi kesehatan</text><text x="444" y="180" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">akses-paham-nilai-terap</text><rect x="536" y="74" width="160" height="150" rx="10" style="fill:var(--peach-deep);"/><text x="616" y="110" style="font-family:'DM Sans',sans-serif;font-size:22px;fill:#fff;font-weight:700" text-anchor="middle">4</text><text x="616" y="145" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Lingkungan</text><text x="616" y="180" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">fisik · biologis · psikososial</text><rect x="10" y="234" width="700" height="10" rx="4" style="fill:var(--border);"/></svg><figcaption class="fig-cap">Empat pilar, dibuat untuk guide dari slide 9.</figcaption></figure>
+    <p><span class="tg hy">High yield</span> <span class="tg mm">Must memorize</span> <span class="tg ct">Common trap</span> <span class="tg dr">Sorotan dosen</span> <span class="tg add">Tambahan</span></p>
+  </div>
+</div>
+<div id="sec-pilar" class="section">
+  <h2 class="section-heading">🧱 Empat Pilar Risiko dalam Keluarga</h2>
+  <p class="section-desc">Slide 10–20: genetik-epigenetik, perilaku bersama, literasi kesehatan, lingkungan, dan jalur stres kronis.</p>
+  <div class="card" id="c-pil-genetik" data-t="Pilar 1 genetik: tiga spektrum">
+    <div class="card-title">🧬 Pilar 1: Tiga Spektrum Risiko Genetik <span class="tg mm">Must memorize</span> <span class="tg ct">Common trap</span></div>
+    <figure class="fig"><svg viewBox="0 0 720 186" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="10" width="222" height="44" rx="10" style="fill:var(--rose-deep);"/><text x="123" y="38" style="font-family:'DM Sans',sans-serif;font-size:15px;fill:#fff;font-weight:700" text-anchor="middle">Monogenik</text><rect x="12" y="58" width="222" height="118" rx="10" style="fill:var(--alt);stroke:var(--border);stroke-width:1.5"/><text x="123" y="86" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">1 gen, penetrasi tinggi</text><text x="123" y="112" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--muted);font-weight:400" text-anchor="middle">thalassemia, hemofilia, FH</text><text x="123" y="148" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:700" text-anchor="middle">"ada gen → muncul"</text><rect x="248" y="10" width="222" height="44" rx="10" style="fill:var(--p);"/><text x="359" y="38" style="font-family:'DM Sans',sans-serif;font-size:15px;fill:#fff;font-weight:700" text-anchor="middle">Poligenik</text><rect x="248" y="58" width="222" height="118" rx="10" style="fill:var(--alt);stroke:var(--border);stroke-width:1.5"/><text x="359" y="86" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">banyak varian (SNP) + pemicu</text><text x="359" y="112" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--muted);font-weight:400" text-anchor="middle">HT, DMT2, PJK, asma, kanker</text><text x="359" y="148" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:700" text-anchor="middle">gembok (gen) + kunci (pemicu)</text><rect x="484" y="10" width="222" height="44" rx="10" style="fill:var(--mint-deep);"/><text x="595" y="38" style="font-family:'DM Sans',sans-serif;font-size:15px;fill:#fff;font-weight:700" text-anchor="middle">Epigenetik</text><rect x="484" y="58" width="222" height="118" rx="10" style="fill:var(--alt);stroke:var(--border);stroke-width:1.5"/><text x="595" y="86" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">ekspresi diubah lingkungan</text><text x="595" y="112" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--muted);font-weight:400" text-anchor="middle">1000 HPK, rokok, intrauterin</text><text x="595" y="148" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:700" text-anchor="middle">DNA tetap, ekspresi berubah</text></svg><figcaption class="fig-cap">Tiga spektrum genetik, dibuat untuk guide dari slide 10 + analogi dosen.</figcaption></figure>
+    <div class="dr-note">Poligenik itu seperti <b>gembok dan kunci</b>: gen keturunan DM/HT adalah gemboknya, pemicu (pola makan, gaya hidup) adalah kuncinya. Tanpa pemicu, gen tidak terekspresi.</div>
+    <div class="alert alert-rose"><span class="alert-icon">🪤</span><div><b>Jebakan:</b> <i>familial hypercholesterolemia</i> masuk <b>monogenik</b>, sedangkan PJK, HT, DMT2, asma masuk poligenik. Epigenetik: <span class="hl-r">urutan basa DNA tidak berubah</span>, yang berubah ekspresinya.</div></div>
+    <figure class="fig"><svg viewBox="0 0 720 268" xmlns="http://www.w3.org/2000/svg"><text x="360" y="18" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--p-deep);font-weight:700" text-anchor="middle">Risiko relatif DMT2 pada anak (kali lipat)</text><rect x="120" y="168" width="110" height="42" rx="6" style="fill:var(--muted);"/><text x="175" y="160" style="font-family:'DM Sans',sans-serif;font-size:14px;fill:var(--text);font-weight:700" text-anchor="middle">1×</text><text x="175" y="230" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">Tanpa riwayat</text><rect x="300" y="126" width="110" height="84" rx="6" style="fill:var(--p);"/><text x="355" y="118" style="font-family:'DM Sans',sans-serif;font-size:14px;fill:var(--text);font-weight:700" text-anchor="middle">2×</text><text x="355" y="230" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">1 ortu DMT2 (bawah)</text><rect x="480" y="42" width="110" height="168" rx="6" style="fill:var(--p);"/><text x="535" y="34" style="font-family:'DM Sans',sans-serif;font-size:14px;fill:var(--text);font-weight:700" text-anchor="middle">4×</text><text x="535" y="230" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">1 ortu DMT2 (atas)</text><line x1="90" y1="210" x2="650" y2="210" style="stroke:var(--border);stroke-width:2;"/><text x="360" y="256" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--rose-deep);font-weight:700" text-anchor="middle">Bila kedua orang tua DMT2, risiko naik lebih tajam</text></svg><figcaption class="fig-cap">Risiko relatif DMT2 pada anak, dibuat untuk guide dari slide 11.</figcaption></figure>
+    <figure class="fig"><svg viewBox="0 0 720 118" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="20" width="160" height="80" rx="10" style="fill:var(--peach-deep);"/><text x="90" y="54" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:#fff;font-weight:700" text-anchor="middle">Paparan</text><text x="90" y="78" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">1000 HPK, rokok</text><line x1="171" y1="60" x2="187" y2="60" style="stroke:var(--muted);stroke-width:2.2"/><polygon points="187,60 178.9,63.9 178.9,56.1" style="fill:var(--muted)"/><rect x="188" y="20" width="160" height="80" rx="10" style="fill:var(--p);"/><text x="268" y="54" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:#fff;font-weight:700" text-anchor="middle">Modifikasi</text><text x="268" y="78" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">metilasi DNA, asetilasi histon</text><line x1="349" y1="60" x2="365" y2="60" style="stroke:var(--muted);stroke-width:2.2"/><polygon points="365,60 356.9,63.9 356.9,56.1" style="fill:var(--muted)"/><rect x="366" y="20" width="160" height="80" rx="10" style="fill:var(--p-deep);"/><text x="446" y="54" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:#fff;font-weight:700" text-anchor="middle">Ekspresi gen berubah</text><text x="446" y="78" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">urutan basa tetap</text><line x1="527" y1="60" x2="543" y2="60" style="stroke:var(--muted);stroke-width:2.2"/><polygon points="543,60 534.9,63.9 534.9,56.1" style="fill:var(--muted)"/><rect x="544" y="20" width="160" height="80" rx="10" style="fill:var(--rose-deep);"/><text x="624" y="54" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:#fff;font-weight:700" text-anchor="middle">Risiko penyakit</text><text x="624" y="78" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">dapat diwariskan</text></svg><figcaption class="fig-cap">Pemrograman epigenetik, dibuat untuk guide dari slide 12.</figcaption></figure>
+    <div class="dr-note">Malnutrisi pada 1000 HPK mengganggu pertumbuhan sel, karena itu ada program pencegahan stunting. Paparan berulang (asap rokok, radikal bebas) juga bisa memicu perubahan, seperti "mutan" di film X-Men.</div>
+    <div class="alert alert-peach"><span class="alert-icon">⚠️</span><div>Analogi X-Men dan contoh tinggi badan Eropa vs Asia karena protein adalah ilustrasi lisan dosen, bukan definisi ilmiah epigenetik. <span class="tg add">Tambahan</span></div></div>
+  </div>
+  <div class="card" id="c-pil-perilaku" data-t="Pilar 2 perilaku bersama">
+    <div class="card-title">🍽️ Pilar 2: Pengelompokan Perilaku Berisiko <span class="tg hy">High yield</span></div>
+    <div class="grid-2">
+      <div class="mini-card"><h4>Pola konsumsi</h4><p>tinggi natrium, gula, lemak jenuh, rendah serat; ditiru dari orang tua</p></div>
+      <div class="mini-card"><h4>Perilaku sedenter</h4><p>obesitas familial; remaja fokus penampilan</p></div>
+      <div class="mini-card"><h4>Perilaku adiktif</h4><p>merokok di rumah, alkohol, judi daring</p></div>
+      <div class="mini-card"><h4>Help-seeking</h4><p>menunda berobat, putus obat saat gejala reda, terapi tak teruji</p></div>
+    </div>
+    <div class="dr-note">Pasien HT dengan kolesterol tetap tinggi: setelah ditelusuri, menu keluarga serba bersantan. Istrinya diajak cek, <b>kolesterolnya juga tinggi</b> walau tanpa keluhan. Menu keluarga = risiko bersama.</div>
+    <div class="cr-box"><div class="cr-label">Appearance over health (Candrasari et al., 2026)</div><p>Remaja obesitas dengan riwayat keluarga DMT2 lebih fokus pada <b>penampilan</b> daripada risiko metabolik. Keterlibatan orang tua dan teman sebaya berpengaruh → intervensi harus melibatkan keluarga, bukan remaja saja.</p></div>
+    <div class="sub">Perokok pasif: secondhand dan thirdhand smoke</div>
+    <div class="flow">
+      <div class="fb"><b>Perokok aktif</b><small>merokok di ruang tamu/teras</small></div><div class="fa">▼</div>
+      <div class="fb"><b>Asap menetap (thirdhand)</b><small>residu di dinding, perabot, pakaian</small></div><div class="fa">▼</div>
+      <div class="fb"><b>Ibu &amp; anak jadi perokok pasif</b><small>walau perokok sudah pergi</small></div><div class="fa">▼</div>
+      <div class="fb ok"><b>Dampak</b><small>disfungsi endotel, risiko kardiovaskular</small></div>
+    </div>
+    <div class="dr-note">Bila pasien belum mau berhenti merokok: sebelum menemui istri dan anak, <b>mandi, ganti baju, taruh baju di luar</b>, cuci tangan-kaki.</div>
+  </div>
+  <div class="card" id="c-pil-literasi" data-t="Pilar 3 literasi dan HBM">
+    <div class="card-title">📚 Pilar 3: Literasi Kesehatan Keluarga <span class="tg hy">High yield</span> <span class="tg fa">Sering keluar</span></div>
+    <div class="flow">
+      <div class="fb"><b>Mengakses</b><small>mencari informasi</small></div><div class="fa">▼</div>
+      <div class="fb"><b>Memahami</b><small>menangkap makna</small></div><div class="fa">▼</div>
+      <div class="fb"><b>Menilai</b><small>memilah benar dan keliru (hoaks)</small></div><div class="fa">▼</div>
+      <div class="fb ok"><b>Menerapkan</b><small>keputusan klinis yang tepat</small></div>
+    </div>
+    <p><b>Literasi bukan sekadar ijazah</b>: ia menjembatani pengetahuan dan tindakan.</p>
+    <div class="compare-wrap">
+      <div class="compare-col left"><h4>Mitos</h4><ul><li>Obat HT/DM tiap hari merusak ginjal</li><li>Tn. B berhenti obat, drop-out 8 bulan</li></ul></div>
+      <div class="compare-col right"><h4>Fakta</h4><ul><li>Hiperglikemia &amp; HT tak terkontrol yang merusak nefron</li><li>Antihipertensi bersifat <b>nefroprotektif</b></li><li>Edukasi menyasar mekanisme penyakit</li></ul></div>
+    </div>
+    <div class="table-wrap"><table>
+      <tr><th>Konstruk HBM</th><th>Distorsi pada literasi rendah</th><th>Contoh</th></tr>
+      <tr><td>Perceived susceptibility</td><td>merasa kebal karena muda/tanpa gejala</td><td>Tn. D 29 th merokok 2 bungkus/hari</td></tr>
+      <tr><td>Perceived severity</td><td>meremehkan stroke &amp; gagal ginjal</td><td>menunda kontrol</td></tr>
+      <tr><td>Perceived barriers</td><td>hambatan terapi dipersepsikan tinggi</td><td>takut obat kimia</td></tr>
+    </table></div>
+    <p><b>Fatalisme pasif</b>: menganggap penyakit kronis takdir mutlak tanpa ikhtiar berobat.</p>
+    <div class="dr-note">Pertanyaan tersering pasien usia 40–50 tahun: "minum obat terus, nanti ginjal saya rusak?" (perceived barriers). Hoaks WA "dari teman profesor" juga harus ikut diluruskan, apalagi bila yang termakan adalah kepala keluarga, misalnya menolak imunisasi.</div>
+  </div>
+  <div class="card" id="c-pil-lingkungan" data-t="Pilar 4 lingkungan dan stres">
+    <div class="card-title">🏚️ Pilar 4: Tiga Dimensi Lingkungan <span class="tg mm">Must memorize</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Dimensi</th><th>Contoh risiko</th></tr>
+      <tr><td>Fisik rumah</td><td>ventilasi <b>&lt;10% luas lantai</b>, cahaya minim, hunian padat, air &amp; sampah buruk</td></tr>
+      <tr><td>Biologis</td><td>keluarga besar/padat mempercepat TB, DBD, skabies, ISPA</td></tr>
+      <tr><td>Psikososial</td><td>konflik, caregiver burden, isolasi sosial, tekanan ekonomi</td></tr>
+    </table></div>
+    <figure class="fig"><svg viewBox="0 0 720 262" xmlns="http://www.w3.org/2000/svg"><rect x="140" y="10" width="440" height="50" rx="10" style="fill:var(--peach-deep);"/><text x="360" y="32" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:#fff;font-weight:700" text-anchor="middle">Stresor kronis</text><text x="360" y="51" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:#fff;font-weight:400" text-anchor="middle">konflik, ekonomi, pengasuhan</text><line x1="360" y1="61" x2="360" y2="71" style="stroke:var(--muted);stroke-width:2.2"/><polygon points="360,71 356.1,62.9 363.9,62.9" style="fill:var(--muted)"/><rect x="140" y="72" width="440" height="50" rx="10" style="fill:var(--p);"/><text x="360" y="94" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:#fff;font-weight:700" text-anchor="middle">Aksis HPA + simpatis</text><text x="360" y="113" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:#fff;font-weight:400" text-anchor="middle">kortisol &amp; katekolamin ↑</text><line x1="360" y1="123" x2="360" y2="133" style="stroke:var(--muted);stroke-width:2.2"/><polygon points="360,133 356.1,124.9 363.9,124.9" style="fill:var(--muted)"/><rect x="140" y="134" width="440" height="50" rx="10" style="fill:var(--p-deep);"/><text x="360" y="156" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:#fff;font-weight:700" text-anchor="middle">Efek fisiologis</text><text x="360" y="175" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:#fff;font-weight:400" text-anchor="middle">resistensi insulin, vasokonstriksi, imun ↓</text><line x1="360" y1="185" x2="360" y2="195" style="stroke:var(--muted);stroke-width:2.2"/><polygon points="360,195 356.1,186.9 363.9,186.9" style="fill:var(--muted)"/><rect x="140" y="196" width="440" height="50" rx="10" style="fill:var(--rose-deep);"/><text x="360" y="218" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:#fff;font-weight:700" text-anchor="middle">Klinis</text><text x="360" y="237" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:#fff;font-weight:400" text-anchor="middle">krisis HT, DMT2, infeksi</text></svg><figcaption class="fig-cap">Jalur psiko-neuro-imuno-endokrin, dibuat untuk guide dari slide 20.</figcaption></figure>
+  </div>
+</div>
+<div id="sec-protektif" class="section">
+  <h2 class="section-heading">⚖️ Faktor Risiko, Faktor Protektif &amp; Peran Keluarga</h2>
+  <p class="section-desc">Slide 21–26: deficit-based vs asset-based, matriks risiko-protektif, neraca, dan tiga peran kunci.</p>
+  <div class="card" id="c-pro-pendekatan" data-t="Deficit-based vs asset-based">
+    <div class="card-title">🔄 Dua Pendekatan Dokter Keluarga <span class="tg ct">Common trap</span></div>
+    <div class="compare-wrap">
+      <div class="compare-col left"><h4>Deficit-based</h4><ul><li>"pemburu masalah"</li><li>hanya memetakan kelemahan</li></ul></div>
+      <div class="compare-col right"><h4>Asset-based (dianjurkan)</h4><ul><li>memetakan kekuatan keluarga</li><li>audit faktor protektif sebelum intervensi</li><li>risiko &amp; protektif dinilai seimbang</li></ul></div>
+    </div>
+    <p><b>Faktor risiko</b> = hal yang memungkinkan penyakit muncul; <b>faktor protektif</b> = hal yang melindungi agar penyakit tidak muncul.</p>
+  </div>
+  <div class="card" id="c-pro-matriks" data-t="Matriks risiko dan protektif">
+    <div class="card-title">🧩 Matriks Risiko dan Protektif <span class="tg mm">Must memorize</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Dimensi</th><th>Faktor risiko</th><th>Faktor protektif</th></tr>
+      <tr><td>Biologis/genetik</td><td>riwayat derajat pertama PTM dini (<b>PJK &lt;55 th pria, &lt;65 th wanita</b>), DMT2, kanker</td><td>profil metabolik terjaga, imunisasi lengkap, gizi optimal sejak 1000 HPK</td></tr>
+      <tr><td>Perilaku</td><td>merokok di rumah, diet tinggi gula-garam-lemak, inaktivitas, drop-out obat</td><td>makan sayur-buah bersama, aktivitas rutin, kontrol PROLANIS, rumah bebas asap</td></tr>
+      <tr><td>Literasi</td><td>percaya hoaks, takut obat kimia, fatalisme pasif</td><td>literasi baik, ikhtiar medis sebagai ibadah, mengenali red flags</td></tr>
+      <tr><td>Lingkungan fisik</td><td>lembap, ventilasi buruk, padat, sanitasi buruk, tanpa pegangan lansia</td><td>rumah sehat, cahaya cukup, air bersih, modifikasi ramah lansia</td></tr>
+      <tr><td>Psikososial &amp; budaya</td><td>disfungsi berat (APGAR 0–3), konflik peran, caregiver burnout, isolasi</td><td>kohesi kuat (APGAR 7–10), dukungan masjid, guyub rukun, tepo seliro, semeleh</td></tr>
+    </table></div>
+    <div class="alert alert-sky"><span class="alert-icon">💡</span><div>Faktor genetik tidak dapat diubah, tetapi <b>ekspresinya dapat diredam</b> oleh faktor protektif perilaku dan lingkungan. Contoh dosen: makan berlemak tapi rajin olahraga → energi terpakai, tidak sampai tersimpan.</div></div>
+    <figure class="fig"><svg viewBox="0 0 720 292" xmlns="http://www.w3.org/2000/svg"><polygon points="360,70 340,250 380,250" style="fill:var(--muted)"/><line x1="140" y1="90" x2="580" y2="60" style="stroke:var(--text);stroke-width:4;"/><rect x="40" y="100" width="220" height="130" rx="10" style="fill:var(--rose-pale);stroke:var(--rose);stroke-width:2"/><text x="150" y="124" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:var(--rose-deep);font-weight:700" text-anchor="middle">Faktor risiko</text><text x="150" y="150" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">merokok di rumah</text><text x="150" y="170" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">mitos obat merusak ginjal</text><text x="150" y="190" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">ventilasi &amp; cahaya buruk</text><text x="150" y="210" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">riwayat stroke, DMT2</text><rect x="460" y="70" width="220" height="130" rx="10" style="fill:var(--mint-pale);stroke:var(--mint);stroke-width:2"/><text x="570" y="94" style="font-family:'DM Sans',sans-serif;font-size:13.5px;fill:var(--mint-deep);font-weight:700" text-anchor="middle">Faktor protektif</text><text x="570" y="120" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">Family APGAR ±8</text><text x="570" y="140" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">JKN-KIS &amp; PROLANIS</text><text x="570" y="160" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">pengajian, guyub rukun</text><text x="570" y="180" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">kohesi suami-istri</text><text x="360" y="280" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--p-deep);font-weight:700" text-anchor="middle">Intervensi: kurangi beban risiko + perkuat aset keluarga</text></svg><figcaption class="fig-cap">Neraca risiko-protektif, dibuat untuk guide dari slide 25.</figcaption></figure>
+  </div>
+  <div class="card" id="c-pro-peran" data-t="Tiga peran kunci keluarga">
+    <div class="card-title">👥 Tiga Peran Kunci <span class="tg hy">High yield</span> <span class="tg dr">Sorotan dosen</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Peran</th><th>Fungsi</th><th>Implikasi bagi dokter</th></tr>
+      <tr><td>Breadwinner</td><td>penentu ekonomi &amp; gizi rumah tangga</td><td>bila sakit, keluarga rentan krisis finansial</td></tr>
+      <tr><td>Caregiver</td><td>penentu kepatuhan obat, diet, deteksi dini</td><td>edukasi harus menyasarnya</td></tr>
+      <tr><td>Decision maker</td><td>pemegang persetujuan tindakan, anggaran, akses layanan</td><td>sering <b>bukan</b> pasien indeks</td></tr>
+    </table></div>
+    <div class="dr-note">Tiap peran punya titik stresnya sendiri. Bayangkan bila ketiga peran ada pada <b>satu orang</b>: stresornya luar biasa.</div>
+  </div>
+</div>
+<div id="sec-instrumen" class="section">
+  <h2 class="section-heading">🧰 Enam Instrumen Identifikasi Risiko</h2>
+  <p class="section-desc">Slide 27–34: genogram, Family APGAR, SCREEM, kuesioner-antropometri, sanitasi rumah, SRQ-20.</p>
+  <div class="card" id="c-ins-daftar" data-t="Daftar 6 instrumen">
+    <div class="card-title">📋 Enam Instrumen <span class="tg mm">Must memorize</span> <span class="tg fa">Sering keluar</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Instrumen</th><th>Menilai</th><th>Angka kunci</th></tr>
+      <tr><td>Genogram</td><td>risiko herediter, relasi emosional, posisi peran</td><td>minimal <b>3 generasi</b></td></tr>
+      <tr><td>Family APGAR</td><td>fungsi keluarga</td><td>5 dimensi, skor 0–10</td></tr>
+      <tr><td>SCREEM</td><td>sumber daya vs patologi</td><td>6 aspek</td></tr>
+      <tr><td>Kuesioner &amp; antropometri</td><td>TD, IMT, rasio pinggang-panggul, merokok, aktivitas, sayur-buah</td><td></td></tr>
+      <tr><td>Higiene &amp; sanitasi rumah</td><td>fisik rumah</td><td><b>9 komponen</b></td></tr>
+      <tr><td>SRQ-20</td><td>skrining mental emosional</td><td>20 butir, <b>≥6 positif</b></td></tr>
+    </table></div>
+  </div>
+  <div class="card" id="c-ins-genogram" data-t="Genogram pada identifikasi risiko">
+    <div class="card-title">🌳 Instrumen 1: Genogram</div>
+    <ul class="styled-list"><li>Minimal 3 generasi; bila pasien anak: pasien, orang tua, kakek-nenek.</li><li>Simbol terisi = ada penyakit (stroke, DMT2, kanker).</li><li>Relasi: erat, konflik, renggang, ketergantungan.</li><li>Posisi peran: breadwinner, caregiver, decision maker.</li></ul>
+    <div class="alert alert-sky"><span class="alert-icon">🔗</span><div>Detail simbol dan latihan membaca ada di guide <b>Genogram (dr. Anika)</b>.</div></div>
+  </div>
+  <div class="card" id="c-ins-apgar" data-t="Family APGAR">
+    <div class="card-title">🅰️ Instrumen 2: Family APGAR <span class="tg mm">Must memorize</span> <span class="tg fa">Sering keluar</span> <span class="tg ct">Common trap</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Dimensi</th><th>Yang dinilai</th><th>Kata kunci di soal</th></tr>
+      <tr><td>A · Adaptation</td><td>kemampuan beradaptasi &amp; memakai sumber daya saat krisis</td><td>"puas dengan bantuan keluarga saat menghadapi masalah/perubahan"</td></tr>
+      <tr><td>P · Partnership</td><td>berbagi keputusan &amp; tanggung jawab</td><td>"cara keluarga berkomunikasi, urun rembuk memecahkan masalah"</td></tr>
+      <tr><td>G · Growth</td><td>dukungan perkembangan &amp; kematangan</td><td>"kebebasan untuk tumbuh", ayah melihat potensi anak</td></tr>
+      <tr><td>A · Affection</td><td>kasih sayang &amp; kepedulian emosional</td><td>"cara keluarga mengekspresikan kasih sayang, merespons emosi"</td></tr>
+      <tr><td>R · Resolve</td><td>komitmen kebersamaan waktu &amp; sumber daya</td><td>"berbagi waktu, ruang, uang bersama"</td></tr>
+    </table></div>
+    <figure class="fig"><svg viewBox="0 0 720 152" xmlns="http://www.w3.org/2000/svg"><text x="360" y="18" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--p-deep);font-weight:700" text-anchor="middle">Family APGAR (0–10) & SRQ-20</text><rect x="60" y="34" width="180" height="40" rx="4" style="fill:var(--rose-deep);"/><text x="150.0" y="59" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">0–3 disfungsi berat</text><rect x="240" y="34" width="180" height="40" rx="4" style="fill:var(--peach-deep);"/><text x="330.0" y="59" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">4–6 disfungsi sedang</text><rect x="420" y="34" width="240" height="40" rx="4" style="fill:var(--mint-deep);"/><text x="540.0" y="59" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">7–10 fungsi baik</text><rect x="60" y="100" width="300" height="40" rx="4" style="fill:var(--mint-deep);"/><text x="210" y="125" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">SRQ-20: 0–5 normal</text><rect x="360" y="100" width="300" height="40" rx="4" style="fill:var(--rose-deep);"/><text x="510" y="125" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">≥6 gangguan mental emosional</text></svg><figcaption class="fig-cap">Interpretasi Family APGAR dan SRQ-20, dibuat untuk guide dari slide 29, 33, 34.</figcaption></figure>
+  </div>
+  <div class="card" id="c-ins-screem" data-t="SCREEM">
+    <div class="card-title">🧭 Instrumen 3: SCREEM <span class="tg mm">Must memorize</span> <span class="tg fa">Sering keluar</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Aspek</th><th>Resources (protektif)</th><th>Pathology (risiko)</th></tr>
+      <tr><td>Social</td><td>dukungan tetangga, pengajian</td><td>isolasi sosial</td></tr>
+      <tr><td>Cultural</td><td>guyub rukun, tepo seliro</td><td>mitos obat kimia</td></tr>
+      <tr><td>Religious</td><td>ikhtiar medis sebagai ibadah</td><td>fatalisme pasif</td></tr>
+      <tr><td>Economic</td><td>JKN-KIS aktif</td><td>belanja rokok menekan gizi</td></tr>
+      <tr><td>Educational</td><td>literasi kesehatan baik</td><td>miskonsepsi penyakit (mis. suami SMP, istri tidak lulus SD)</td></tr>
+      <tr><td>Medical</td><td>akses PROLANIS</td><td>drop-out obat</td></tr>
+    </table></div>
+    <div class="alert alert-rose"><span class="alert-icon">🪤</span><div><b>APGAR vs SCREEM:</b> APGAR menilai <b>fungsi</b> keluarga (kepuasan relasi). SCREEM menilai <b>sumber daya</b> keluarga untuk berpartisipasi dalam layanan/mengatasi krisis (sosial, budaya, agama, ekonomi, pendidikan, medis).</div></div>
+  </div>
+  <div class="card" id="c-ins-lain" data-t="Antropometri, sanitasi, SRQ-20">
+    <div class="card-title">📏 Instrumen 4–6</div>
+    <div class="grid-3">
+      <div class="mini-card"><h4>Kuesioner &amp; antropometri</h4><p>TD, IMT, rasio pinggang-panggul; status merokok, aktivitas fisik, sayur-buah, jam makan</p></div>
+      <div class="mini-card"><h4>Sanitasi rumah (9)</h4><p>ventilasi · pencahayaan · SPAL · lantai · air bersih · sarana cuci tangan · kebersihan lingkungan · sampah · kamar mandi/jamban</p></div>
+      <div class="mini-card"><h4>SRQ-20</h4><p>skor ≥6 = gangguan mental emosional; deteksi depresi &amp; caregiver burnout; dipakai di field lab</p></div>
+    </div>
+    <div class="dr-note">Buat juga <b>denah rumah</b>. Pada lansia pasca-stroke, lihat jarak tempat tidur ke kamar mandi dan rintangannya, lalu diskusikan modifikasinya dengan keluarga.</div>
+  </div>
+</div>
+<div id="sec-kasus" class="section">
+  <h2 class="section-heading">👨‍👩‍👧 Contoh Kasus: Keluarga Tn. W dan Ny. N</h2>
+  <p class="section-desc">Slide 35–43: dari genogram sampai pelaporan level keluarga, individu, dan 5 level pencegahan.</p>
+  <div class="card" id="c-kas-genogram" data-t="Identitas dan genogram kasus">
+    <div class="card-title">🌳 Identitas &amp; Genogram 3 Generasi <span class="tg hy">High yield</span></div>
+    <figure class="fig"><svg viewBox="0 0 720 336" xmlns="http://www.w3.org/2000/svg"><rect x="103.0" y="33.0" width="34" height="34" style="fill:var(--rose);stroke:var(--text);stroke-width:2"/><line x1="103.0" y1="33.0" x2="137.0" y2="67.0" style="stroke:var(--text);stroke-width:2"/><line x1="137.0" y1="33.0" x2="103.0" y2="67.0" style="stroke:var(--text);stroke-width:2"/><circle cx="220" cy="50" r="17" style="fill:var(--peach);stroke:var(--text);stroke-width:2"/><line x1="208" y1="38" x2="232" y2="62" style="stroke:var(--text);stroke-width:2"/><line x1="232" y1="38" x2="208" y2="62" style="stroke:var(--text);stroke-width:2"/><line x1="137" y1="50" x2="203" y2="50" style="stroke:var(--text);stroke-width:2;"/><text x="100" y="90" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400" text-anchor="middle">Ayah W †63 stroke</text><text x="250" y="90" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400" text-anchor="middle">Ibu W †66 Ca kolon</text><rect x="463.0" y="33.0" width="34" height="34" style="fill:var(--card);stroke:var(--text);stroke-width:2"/><circle cx="580" cy="50" r="17" style="fill:var(--sky);stroke:var(--text);stroke-width:2"/><line x1="497" y1="50" x2="563" y2="50" style="stroke:var(--text);stroke-width:2;"/><text x="455" y="90" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400" text-anchor="middle">Ayah N 63 katarak</text><text x="610" y="90" style="font-family:'DM Sans',sans-serif;font-size:11px;fill:var(--muted);font-weight:400" text-anchor="middle">Ibu N 63 DMT2, CHF</text><line x1="170" y1="50" x2="170" y2="120" style="stroke:var(--text);stroke-width:2;"/><line x1="530" y1="50" x2="530" y2="120" style="stroke:var(--text);stroke-width:2;"/><line x1="170" y1="120" x2="300" y2="120" style="stroke:var(--text);stroke-width:2;"/><line x1="300" y1="120" x2="300" y2="150" style="stroke:var(--text);stroke-width:2;"/><line x1="420" y1="120" x2="530" y2="120" style="stroke:var(--text);stroke-width:2;"/><line x1="420" y1="120" x2="420" y2="150" style="stroke:var(--text);stroke-width:2;"/><rect x="283.0" y="151.0" width="34" height="34" style="fill:var(--card);stroke:var(--text);stroke-width:2"/><circle cx="420" cy="168" r="17" style="fill:var(--rose);stroke:var(--text);stroke-width:2"/><line x1="317" y1="168" x2="403" y2="168" style="stroke:var(--text);stroke-width:2;"/><text x="300" y="212" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:700" text-anchor="middle">Tn. W 46 perokok</text><text x="420" y="212" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:700" text-anchor="middle">Ny. N 42 HT</text><polygon points="440,190 452,206 456,190" style="fill:var(--p-deep)"/><line x1="360" y1="168" x2="360" y2="240" style="stroke:var(--text);stroke-width:2;"/><line x1="280" y1="240" x2="440" y2="240" style="stroke:var(--text);stroke-width:2;"/><line x1="280" y1="240" x2="280" y2="262" style="stroke:var(--text);stroke-width:2;"/><line x1="440" y1="240" x2="440" y2="262" style="stroke:var(--text);stroke-width:2;"/><rect x="263.0" y="263.0" width="34" height="34" style="fill:var(--alt);stroke:var(--text);stroke-width:2"/><circle cx="440" cy="280" r="17" style="fill:var(--alt);stroke:var(--text);stroke-width:2"/><text x="280" y="322" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">Sdr. A 23 obesitas</text><text x="440" y="322" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">Sdri. Q 15 obesitas</text><rect x="580" y="150" width="16" height="16" rx="3" style="fill:var(--rose);stroke:var(--text);stroke-width:1"/><text x="604" y="163" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="start">HT / stroke</text><rect x="580" y="176" width="16" height="16" rx="3" style="fill:var(--sky);stroke:var(--text);stroke-width:1"/><text x="604" y="189" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="start">DMT2</text><rect x="580" y="202" width="16" height="16" rx="3" style="fill:var(--peach);stroke:var(--text);stroke-width:1"/><text x="604" y="215" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="start">kanker</text><rect x="580" y="228" width="16" height="16" rx="3" style="fill:var(--alt);stroke:var(--text);stroke-width:1"/><text x="604" y="241" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="start">obesitas</text><text x="580" y="268" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="start">▲ pasien indeks: Ny. N</text></svg><figcaption class="fig-cap">Genogram keluarga Tn. W, dibuat untuk guide dari slide 36 (penempatan warna skematis).</figcaption></figure>
+    <p>Ny. N (42, HT) datang mengambil obat hipertensi yang <b>terputus 2 minggu</b>, diantar Tn. W (46, buruh pabrik). Ada <b>agregasi</b> stroke, DMT2, CHF, hipertensi, dan Ca kolon lintas generasi.</p>
+  </div>
+  <div class="card" id="c-kas-pilar" data-t="Temuan per pilar">
+    <div class="card-title">🧱 Temuan per Pilar</div>
+    <div class="table-wrap"><table>
+      <tr><th>Pilar</th><th>Temuan</th></tr>
+      <tr><td>Genetik (2)</td><td>agregasi kardio-serebro-metabolik; anak berisiko poligenik ganda dari kedua orang tua</td></tr>
+      <tr><td>Perilaku (3)</td><td>Tn. W merokok 1 bungkus/hari di rumah; menu tinggi garam-santan-manis; anak jarang olahraga, minum manis; Sdri. Q pakai teh pelangsing</td></tr>
+      <tr><td>Literasi (2)</td><td>Ny. N berhenti obat saat tidak pusing (mitos ginjal); Tn. W merasa kebal karena kurus</td></tr>
+      <tr><td>Lingkungan (2)</td><td>rumah semi-permanen, ventilasi &amp; cahaya minim, wadah air hujan (sarang Aedes), belanja rokok menekan gizi</td></tr>
+    </table></div>
+    <figure class="fig"><svg viewBox="0 0 720 218" xmlns="http://www.w3.org/2000/svg"><text x="170" y="18" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--p-deep);font-weight:700" text-anchor="middle">Temuan risiko per pilar</text><text x="90" y="53" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:600" text-anchor="end">Genetik</text><rect x="100" y="36" width="120" height="26" rx="5" style="fill:var(--p);"/><text x="228" y="54" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:var(--text);font-weight:700" text-anchor="start">2</text><text x="90" y="91" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:600" text-anchor="end">Perilaku</text><rect x="100" y="74" width="180" height="26" rx="5" style="fill:var(--p);"/><text x="288" y="92" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:var(--text);font-weight:700" text-anchor="start">3</text><text x="90" y="129" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:600" text-anchor="end">Literasi</text><rect x="100" y="112" width="120" height="26" rx="5" style="fill:var(--p);"/><text x="228" y="130" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:var(--text);font-weight:700" text-anchor="start">2</text><text x="90" y="167" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:600" text-anchor="end">Lingkungan</text><rect x="100" y="150" width="120" height="26" rx="5" style="fill:var(--p);"/><text x="228" y="168" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:var(--text);font-weight:700" text-anchor="start">2</text><text x="540" y="18" style="font-family:'DM Sans',sans-serif;font-size:13px;fill:var(--p-deep);font-weight:700" text-anchor="middle">IMT anggota keluarga (kg/m²)</text><rect x="430" y="92.0" width="60" height="98.0" rx="5" style="fill:var(--mint-deep);"/><text x="460" y="86.0" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:700" text-anchor="middle">19,6</text><text x="460" y="208" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">Tn. W</text><rect x="520" y="45.5" width="60" height="144.5" rx="5" style="fill:var(--rose-deep);"/><text x="550" y="39.5" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:700" text-anchor="middle">28,9</text><text x="550" y="208" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">Sdr. A</text><rect x="610" y="50.0" width="60" height="140.0" rx="5" style="fill:var(--rose-deep);"/><text x="640" y="44.0" style="font-family:'DM Sans',sans-serif;font-size:12px;fill:var(--text);font-weight:700" text-anchor="middle">28,0</text><text x="640" y="208" style="font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--text);font-weight:400" text-anchor="middle">Sdri. Q</text><line x1="420" y1="190" x2="700" y2="190" style="stroke:var(--border);stroke-width:2;"/></svg><figcaption class="fig-cap">Jumlah temuan per pilar dan IMT anggota, dibuat untuk guide dari slide 38–39.</figcaption></figure>
+    <div class="alert alert-peach"><span class="alert-icon">⚠️</span><div>Slide 39 memberi lingkungan 2 temuan; di transkrip dosen sempat menyebut 3. IMT Tn. W tertulis 19,6 (slide 36) dan dibulatkan 20 pada grafik slide 38. <span class="tg add">Tambahan</span></div></div>
+  </div>
+  <div class="card" id="c-kas-peran" data-t="Faktor protektif dan peran">
+    <div class="card-title">⚖️ Faktor Protektif &amp; Implikasi Peran</div>
+    <div class="grid-3">
+      <div class="mini-card"><h4>Protektif</h4><p>Family APGAR ±8, JKN-KIS aktif &amp; PROLANIS, pengajian RT</p></div>
+      <div class="mini-card"><h4>Tn. W: breadwinner + decision maker</h4><p>target berhenti merokok, anggaran pangan, izin skrining; konseling tepo seliro</p></div>
+      <div class="mini-card"><h4>Ny. N: caregiver</h4><p>edukasi literasi obat, menu rendah garam-gula</p></div>
+    </div>
+  </div>
+  <div class="card" id="c-kas-lapor" data-t="Pelaporan level keluarga dan individu">
+    <div class="card-title">📝 Pelaporan Level Keluarga &amp; Individu <span class="tg mm">Must memorize</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Komponen keluarga</th><th>Temuan &amp; rencana</th></tr>
+      <tr><td>Risiko genetik bersama</td><td>agregasi stroke, DMT2, HT, CHF, Ca kolon</td></tr>
+      <tr><td>Hubungan emosional</td><td>harmonis (APGAR 8), komunikasi preventif belum terbentuk</td></tr>
+      <tr><td>Masalah peran</td><td>Tn. W merokok di rumah; Ny. N miskonsepsi obat &amp; menu tinggi garam</td></tr>
+      <tr><td>Intervensi keluarga</td><td>konseling rumah bebas asap, edukasi gizi, home visit, PSN 3M Plus</td></tr>
+    </table></div>
+    <div class="table-wrap"><table>
+      <tr><th>Individu</th><th>Risiko utama</th><th>Rencana</th></tr>
+      <tr><td>Tn. W, 46</td><td>perokok aktif, persepsi rendah, riwayat stroke &amp; Ca kolon</td><td>konseling 5A-5R; skrining TD, lipid, GDP, kolorektal</td></tr>
+      <tr><td>Ny. N, 42</td><td>HT, drop-out obat, ibu DMT2 &amp; CHF</td><td>HbA1c, ureum-kreatinin, EKG; reregistrasi PROLANIS; konseling HBM</td></tr>
+      <tr><td>Sdr. A, 23</td><td>obesitas IMT 28,88, minuman manis</td><td>edukasi pola makan, aerobik 150 menit/minggu, skrining</td></tr>
+      <tr><td>Sdri. Q, 15</td><td>obesitas IMT 27,98, pelangsing instan, distres citra tubuh</td><td>konseling gizi remaja, hentikan pelangsing, olahraga bersama</td></tr>
+    </table></div>
+    <figure class="fig"><svg viewBox="0 0 726 122" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="14" width="134" height="96" rx="10" style="fill:var(--mint-deep);"/><text x="75" y="46" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Health</text><text x="75" y="63" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">promotion</text><text x="75" y="85" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">Sdr. A, Sdri. Q:</text><text x="75" y="100" style="font-family:'DM Sans',sans-serif;font-size:10px;fill:#fff;font-weight:400" text-anchor="middle">makan &amp; olahraga</text><rect x="151" y="14" width="134" height="96" rx="10" style="fill:var(--mint);"/><text x="218" y="46" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Specific</text><text x="218" y="63" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">protection</text><text x="218" y="85" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">Tn. W:</text><text x="218" y="100" style="font-family:'DM Sans',sans-serif;font-size:10px;fill:#fff;font-weight:400" text-anchor="middle">berhenti merokok</text><rect x="294" y="14" width="134" height="96" rx="10" style="fill:var(--sky-deep);"/><text x="361" y="46" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Early</text><text x="361" y="63" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">diagnosis</text><text x="361" y="85" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">skrining TD, lipid, GD, EKG</text><rect x="437" y="14" width="134" height="96" rx="10" style="fill:var(--peach-deep);"/><text x="504" y="46" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Disability</text><text x="504" y="63" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">limitation</text><text x="504" y="85" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">Ny. N:</text><text x="504" y="100" style="font-family:'DM Sans',sans-serif;font-size:10px;fill:#fff;font-weight:400" text-anchor="middle">PROLANIS + HBM</text><rect x="580" y="14" width="134" height="96" rx="10" style="fill:var(--muted);"/><text x="647" y="46" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle">Rehabilitation</text><text x="647" y="63" style="font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#fff;font-weight:700" text-anchor="middle"></text><text x="647" y="85" style="font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#fff;font-weight:400" text-anchor="middle">belum perlu</text></svg><figcaption class="fig-cap">Lima level pencegahan pada kasus, dibuat untuk guide dari slide 43.</figcaption></figure>
+  </div>
+</div>
+<div id="sec-bank" class="section">
+  <h2 class="section-heading">📊 Identifikasi &amp; Analisis Soal</h2>
+  <p class="section-desc">Soal bank terkait identifikasi risiko keluarga. Kuliah serupa dulu diampu dr. Anika ("Identifikasi Risiko Dalam Keluarga", kunci bank merujuk slide 41–59).</p>
+  <div class="card" id="c-bank-sumber" data-t="Sumber bank soal yang dipetakan">
+    <div class="card-title">🗂️ Sumber Bank Soal yang Dipetakan</div>
+    <p style="font-size:13px;color:var(--muted)">Semua dari dokumen project <b>QUIZ 2 FM_merged_compressed.pdf</b>. Nomor soal mengikuti nomor di dokumen itu.</p>
+    <div class="table-wrap"><table>
+      <tr><th>Label</th><th>Isi</th><th>Kunci</th></tr>
+      <tr><td><span class='cohort-tag co-q2'>QUIZ 2 FM</span></td><td>101 soal pilihan ganda (watermark @fshl.19), format vignette terbaru</td><td>tidak ada kunci tertulis → kunci di guide adalah analisis ⚠️</td></tr>
+      <tr><td><span class='cohort-tag co-astro'>ASTROCYTE'16</span> <span class='cohort-tag co-avic'>AVICENNA'17</span> <span class='cohort-tag co-arth'>ARTHRON'18</span> <span class='cohort-tag co-aorta'>AORTA'19</span></td><td>Soal UB angkatan 2016–2019 dengan pembahasan &amp; sumber slide</td><td>ada (beberapa saling bertentangan)</td></tr>
+      <tr><td><span class='cohort-tag co-amyg'>UB AMYGDALOY</span></td><td>33 soal UB, sebagian jawaban ditulis</td><td>sebagian</td></tr>
+      <tr><td><span class='cohort-tag co-ubfm'>UB FM</span></td><td>62 soal UB dengan kunci &amp; sumber PPT (angkatan tidak tertulis)</td><td>ada</td></tr>
+      <tr><td><span class='cohort-tag co-list'>DAFTAR UB</span></td><td>Daftar ingatan soal (no. 67–104), banyak tanpa opsi</td><td>sebagian</td></tr>
+    </table></div>
+  </div>
+  <div class="card" id="c-bank-frek" data-t="Frekuensi topik di bank soal">
+    <div class="card-title">🔥 Peta Frekuensi Topik <span class="tg fa">Sering keluar</span></div>
+    <p style="font-size:13px;color:var(--muted)">Pola besar: <b>Family APGAR</b> adalah topik paling sering di seluruh blok (≥8 soal), disusul <b>SCREEM</b> dan <b>bentuk keluarga</b>. Empat pilar, epigenetik, HBM, dan SRQ-20 dari slide 2026 belum pernah keluar, sementara Quiz 2 FM mulai memakai vignette kunjungan rumah dan caregiver.</p>
+    <div class="table-wrap"><table>
+      <tr><th>Topik</th><th>Frek.</th><th>Sumber</th><th>Kunci / pola jawaban</th></tr>
+      <tr><td>Family APGAR: dimensi</td><td>⭐⭐⭐</td><td><span class='cohort-tag co-astro'>ASTROCYTE'16</span> #3, #10 · <span class='cohort-tag co-avic'>AVICENNA'17</span> #3, #9 · <span class='cohort-tag co-arth'>ARTHRON'18</span> #7, #17 · <span class='cohort-tag co-aorta'>AORTA'19</span> #50 · <span class='cohort-tag co-amyg'>UB AMYGDALOY</span> #4, #24 · <span class='cohort-tag co-list'>DAFTAR UB</span> #83</td><td>bantuan saat krisis = <b>adaptation</b>; komunikasi memecahkan masalah = <b>partnership</b>; kebebasan tumbuh = <b>growth</b>; kebersamaan = <b>resolve</b></td></tr>
+      <tr><td>Family APGAR: skor &amp; fungsi</td><td>⭐⭐</td><td><span class='cohort-tag co-q2'>QUIZ 2 FM</span> #70, #82</td><td>menilai fungsi keluarga; skor 4 = disfungsi sedang</td></tr>
+      <tr><td>SCREEM</td><td>⭐⭐⭐</td><td><span class='cohort-tag co-astro'>ASTROCYTE'16</span> #6 · <span class='cohort-tag co-arth'>ARTHRON'18</span> #11 · <span class='cohort-tag co-ubfm'>UB FM</span> #56 · <span class='cohort-tag co-aorta'>AORTA'19</span> #13, #14 · <span class='cohort-tag co-list'>DAFTAR UB</span> #80/#104</td><td>kapasitas keluarga/krisis, pendapatan-sosial-budaya-pendidikan → SCREEM; suami SMP-istri tidak lulus SD → <b>educational</b></td></tr>
+      <tr><td>Bentuk keluarga</td><td>⭐⭐⭐</td><td><span class='cohort-tag co-avic'>AVICENNA'17</span> #7 · <span class='cohort-tag co-arth'>ARTHRON'18</span> #3 · <span class='cohort-tag co-aorta'>AORTA'19</span> #5, #32 · <span class='cohort-tag co-astro'>ASTROCYTE'16</span> #12 · <span class='cohort-tag co-amyg'>UB AMYGDALOY</span> #11</td><td>menikah lagi + anak bawaan → <b>reconstituted</b>; serumah tanpa nikah → cohabiting ⚠️</td></tr>
+      <tr><td>Siklus hidup keluarga (Duvall)</td><td>⭐⭐</td><td><span class='cohort-tag co-list'>DAFTAR UB</span> #69, #79</td><td>anak 8 &amp; 9 th → <b>tahap 4</b></td></tr>
+      <tr><td>Keluarga sebagai faktor risiko</td><td>⭐⭐⭐</td><td><span class='cohort-tag co-ubfm'>UB FM</span> #29 · <span class='cohort-tag co-q2'>QUIZ 2 FM</span> #11, #22, #93</td><td>kontak erat, ping-pong, keturunan, kebiasaan sama; pola perilaku &amp; gaya hidup keluarga</td></tr>
+      <tr><td>Lingkungan rumah</td><td>⭐</td><td><span class='cohort-tag co-q2'>QUIZ 2 FM</span> #88</td><td>ayah merokok + ventilasi buruk + kayu bakar → <b>lingkungan rumah</b></td></tr>
+      <tr><td>Caregiver</td><td>⭐⭐⭐</td><td><span class='cohort-tag co-q2'>QUIZ 2 FM</span> #5, #41, #42</td><td>berdayakan caregiver aktual; caregiver burden</td></tr>
+      <tr><td>Pertanyaan psikososial</td><td>⭐</td><td><span class='cohort-tag co-q2'>QUIZ 2 FM</span> #83</td><td>"Bagaimana hubungan dan komunikasi antaranggota keluarga?"</td></tr>
+    </table></div>
+  </div>
+  <div class="card" id="c-bank-lama" data-t="Materi versi lama yang masih keluar">
+    <div class="card-title">🕰️ Materi Versi Lama yang Masih Ditanyakan <span class="tg add">Tambahan</span> <span class="tg hy">High yield</span></div>
+    <p>Tidak ada di PDF 2026, tetapi berulang di bank soal (sumber kunci: PPT dr. Anika "Identifikasi Risiko Dalam Keluarga" slide 41–47).</p>
+    <div class="table-wrap"><table>
+      <tr><th>Bentuk keluarga</th><th>Ciri</th></tr>
+      <tr><td>Nuclear</td><td>ayah, ibu, anak</td></tr>
+      <tr><td>Extended</td><td>+ kerabat lain (kakek-nenek, mertua, saudara)</td></tr>
+      <tr><td>Reconstituted (blended)</td><td>pernikahan ulang dengan anak bawaan</td></tr>
+      <tr><td>Dyadic</td><td>pasangan suami-istri tanpa anak</td></tr>
+      <tr><td>Single parent</td><td>satu orang tua dengan anak</td></tr>
+      <tr><td>Cohabiting couple</td><td>tinggal bersama tanpa pernikahan sah</td></tr>
+      <tr><td>Commune</td><td>beberapa keluarga/pasangan berbagi rumah &amp; sumber daya</td></tr>
+      <tr><td>Institutional</td><td>anak/orang dalam institusi (panti)</td></tr>
+    </table></div>
+    <div class="table-wrap"><table>
+      <tr><th>Duvall</th><th>Tahap</th></tr>
+      <tr><td>1</td><td>pasangan baru menikah</td></tr><tr><td>2</td><td>kelahiran anak pertama (anak tertua &lt;30 bulan)</td></tr>
+      <tr><td>3</td><td>anak prasekolah (2,5–6 th)</td></tr><tr><td>4</td><td><b>anak usia sekolah (6–13 th)</b></td></tr>
+      <tr><td>5</td><td>anak remaja (13–20 th)</td></tr><tr><td>6</td><td>melepas anak dewasa</td></tr>
+      <tr><td>7</td><td>orang tua usia pertengahan</td></tr><tr><td>8</td><td>keluarga lansia</td></tr>
+    </table></div>
+    <div class="alert alert-peach"><span class="alert-icon">⚠️</span><div>Definisi bentuk keluarga dan tahap Duvall ditulis dari rujukan umum karena slide aslinya tidak ada di project. Cocokkan dengan PPT dr. Anika bila didapat.</div></div>
+  </div>
+  <div class="card" id="c-bank-daftar" data-t="Daftar soal asli dan kunci">
+    <div class="card-title">📝 Soal Asli Terpilih &amp; Kuncinya</div>
+    <button class="collapse-btn" onclick="toggle(this)"><span>Buka 12 soal (klik)</span><span class="chev">▼</span></button>
+    <div class="collapse-body"><div class="table-wrap"><table>
+      <tr><th>Sumber</th><th>Inti soal</th><th>Kunci</th></tr>
+      <tr><td><span class='cohort-tag co-astro'>ASTROCYTE'16</span> #10 / <span class='cohort-tag co-arth'>ARTHRON'18</span> #17</td><td>Kepuasan menerima bantuan dari anggota lain</td><td>Adaptation</td></tr>
+      <tr><td><span class='cohort-tag co-avic'>AVICENNA'17</span> #9</td><td>Tidak puas cara keluarga berkomunikasi memecahkan masalah</td><td>Partnership</td></tr>
+      <tr><td><span class='cohort-tag co-astro'>ASTROCYTE'16</span> #3 / <span class='cohort-tag co-arth'>ARTHRON'18</span> #7</td><td>Ayah kencan mingguan, melihat potensi anak</td><td>Growth (Astrocyte) · Partnership (Arthron) ⚠️</td></tr>
+      <tr><td><span class='cohort-tag co-aorta'>AORTA'19</span> #50</td><td>Kebebasan untuk tumbuh</td><td>Growth</td></tr>
+      <tr><td><span class='cohort-tag co-list'>DAFTAR UB</span> #83</td><td>Kepuasan kebersamaan</td><td>Resolve</td></tr>
+      <tr><td><span class='cohort-tag co-q2'>QUIZ 2 FM</span> #82</td><td>APGAR skor 4</td><td>⚠️ dinalar: fungsi kurang sehat (sedang)</td></tr>
+      <tr><td><span class='cohort-tag co-arth'>ARTHRON'18</span> #11</td><td>Alat menilai kapasitas keluarga berpartisipasi/mengatasi krisis</td><td>SCREEM</td></tr>
+      <tr><td><span class='cohort-tag co-aorta'>AORTA'19</span> #14</td><td>Suami SMP, istri tidak lulus SD</td><td>Edukasi</td></tr>
+      <tr><td><span class='cohort-tag co-avic'>AVICENNA'17</span> #7</td><td>Duda menikah dengan janda, sama-sama bawa anak</td><td>Reconstituted</td></tr>
+      <tr><td><span class='cohort-tag co-astro'>ASTROCYTE'16</span> #12</td><td>Pasangan serumah punya anak tanpa menikah sah</td><td>tertulis D (commune) ⚠️; secara definisi = cohabiting couple</td></tr>
+      <tr><td><span class='cohort-tag co-list'>DAFTAR UB</span> #79</td><td>Anak 8 &amp; 9 tahun, tahap Duvall?</td><td>Tahap 4</td></tr>
+      <tr><td><span class='cohort-tag co-q2'>QUIZ 2 FM</span> #88</td><td>Asma anak: ayah perokok, ventilasi buruk, kayu bakar</td><td>⚠️ dinalar: faktor lingkungan rumah</td></tr>
+    </table></div></div>
+  </div>
+  <div class="card" id="c-bank-trap" data-t="Jebakan dan kunci diragukan">
+    <div class="card-title">⚠️ Jebakan &amp; Kunci yang Diragukan <span class="tg ct">Common trap</span></div>
+    <ul class="styled-list">
+      <li><b>APGAR adaptation vs partnership:</b> "menerima bantuan saat krisis" = adaptation; "berkomunikasi/urun rembuk memecahkan masalah" = partnership. Kasus "ayah kencan dengan anak" diberi kunci berbeda oleh dua angkatan.</li>
+      <li><b>APGAR vs SCREEM:</b> soal "kapasitas/kemampuan keluarga… mengatasi krisis" jawabannya SCREEM, bukan APGAR.</li>
+      <li><b>Kunci Astrocyte'16 #12</b> (commune) tidak sesuai definisi; pilih cohabiting couple bila opsinya ada.</li>
+      <li><b>Daftar UB #74 "APGAR garis putus-putus"</b> tidak jelas maksudnya (kemungkinan tertukar dengan simbol genogram).</li>
+      <li>Quiz 2 FM tanpa kunci; jawaban di guide hasil analisis.</li>
+    </ul>
+  </div>
+  <div class="card" id="c-bank-prediksi" data-t="Prediksi soal baru">
+    <div class="card-title">🔮 Prediksi Soal Baru dari Slide 2026 <span class="tg add">Prediksi</span></div>
+    <div class="table-wrap"><table>
+      <tr><th>Area</th><th>Kemungkinan bentuk soal</th></tr>
+      <tr><td>Empat pilar</td><td>vignette → tentukan pilar (perilaku vs literasi vs lingkungan)</td></tr>
+      <tr><td>Spektrum genetik</td><td>FH = monogenik; epigenetik = DNA tetap</td></tr>
+      <tr><td>HBM</td><td>takut obat = barriers; merasa kebal = susceptibility</td></tr>
+      <tr><td>Thirdhand smoke</td><td>residu asap pada perabot/pakaian</td></tr>
+      <tr><td>SRQ-20</td><td>cut-off ≥6; caregiver burnout</td></tr>
+      <tr><td>Asset-based</td><td>audit faktor protektif dulu</td></tr>
+      <tr><td>Tiga peran</td><td>sasaran edukasi kepatuhan = caregiver; izin tindakan = decision maker</td></tr>
+      <tr><td>Kasus Tn. W</td><td>level pencegahan per anggota</td></tr>
+    </table></div>
+  </div>
+</div>
+<div id="sec-glosarium" class="section">
+  <h2 class="section-heading">📖 Glosarium Identifikasi Risiko Keluarga</h2>
+  <p class="section-desc">Istilah dari kuliah ini. Ketik untuk menyaring.</p>
+  <div class="card" id="c-gloss" data-t="Glosarium istilah">
+    <input class="gl-filter" id="glFilter" placeholder="🔎 Saring istilah… (mis. SCREEM, epigenetik)" oninput="filterGl()">
+    <div id="glList"></div>
+  </div>
+</div>
+<div id="sec-ringkas" class="section">
+  <h2 class="section-heading">⚡ Ringkasan &amp; Quick Review</h2>
+  <p class="section-desc">Baca ini 10 menit sebelum ujian.</p>
+  <div class="card" id="c-ringkas1" data-t="Ringkasan satu halaman">
+    <div class="card-title">📌 Satu Halaman</div>
+    <ul class="styled-list">
+      <li>Pasien indeks = <b>puncak gunung es</b>; analisis seluruh anggota keluarga.</li>
+      <li><b>4 pilar</b>: genetik-epigenetik · perilaku bersama · literasi · lingkungan (fisik, biologis, psikososial).</li>
+      <li>Genetik: <b>monogenik</b> (thalassemia, hemofilia, FH) · <b>poligenik</b> (HT, DMT2, PJK) · <b>epigenetik</b> (DNA tetap, ekspresi berubah).</li>
+      <li>Literasi: akses → paham → nilai → terapkan; HBM: susceptibility, severity, barriers; fatalisme pasif.</li>
+      <li><b>Asset-based</b>: audit faktor protektif sebelum intervensi.</li>
+      <li>Peran: breadwinner · caregiver · decision maker (sering bukan pasien).</li>
+      <li>Instrumen: genogram (≥3 gen) · APGAR (5 dimensi) · SCREEM (6 aspek) · antropometri · sanitasi (9) · SRQ-20 (≥6).</li>
+    </ul>
+  </div>
+  <div class="card" id="c-rumus" data-t="Angka wajib hafal">
+    <div class="card-title">🔢 Angka <span class="tg mm">Must memorize</span></div>
+    <div class="table-wrap"><table><tr><th>Item</th><th>Nilai</th></tr>
+      <tr><td>Risiko DMT2 anak dengan 1 ortu DMT2</td><td>±2–4×</td></tr>
+      <tr><td>PTM dini derajat pertama</td><td>PJK &lt;55 th pria, &lt;65 th wanita</td></tr>
+      <tr><td>Ventilasi buruk</td><td>&lt;10% luas lantai</td></tr>
+      <tr><td>Family APGAR</td><td>0–3 berat · 4–6 sedang · 7–10 baik</td></tr>
+      <tr><td>SRQ-20</td><td>0–5 normal · ≥6 GME positif</td></tr>
+      <tr><td>Sanitasi rumah</td><td>9 komponen</td></tr>
+      <tr><td>Aktivitas aerobik</td><td>150 menit/minggu</td></tr>
+    </table></div>
+  </div>
+  <div class="card" id="c-sumber" data-t="Sumber dan catatan kejujuran">
+    <div class="card-title">📚 Sumber &amp; Catatan Kejujuran</div>
+    <ul class="styled-list">
+      <li>PDF "Identifikasi Risiko Penyakit dari Keluarga" (46 slide), dr. Agil Priambodo, M.Biomed, Sp.KKLP.</li>
+      <li>Transkrip kuliah (speech-to-text, beberapa bagian terpotong) dan rekaman: <a href="https://youtu.be/1q-2YyBFPhY?si=ZkxSLn96WiG_viwT" target="_blank" rel="noopener">YouTube</a>.</li>
+      <li>Bank soal: dokumen project QUIZ 2 FM (Astrocyte'16–Aorta'19, UB Amygdaloy, UB FM, Quiz 2 FM). Kuliah serupa dulu diampu dr. Anika ("Identifikasi Risiko Dalam Keluarga"); soal quiz ditulis ulang dengan label sumber.</li>
+      <li>Ditandai ⚠️/<span class="tg add">Tambahan</span>: analogi lisan dosen, jumlah temuan lingkungan, kunci bank tanpa kunci tertulis.</li>
+      <li>Ilustrasi: 11 diagram SVG dibuat untuk guide dari isi slide (slide asli berupa teks/grafik sederhana).</li>
+    </ul>
+  </div>
+</div>
+<!-- ======================= QUIZ (jumlah soal diisi otomatis dari QUIZ.length) ======================= -->
+<div id="sec-quiz" class="section">
+  <h2 class="section-heading">🧠 Quiz — Vignette Klinis (C2–C4)</h2>
+  <p class="section-desc"><span class="qn"></span> soal. Urutan pilihan diacak setiap kali dimuat. Setelah menjawab, kamu mendapat pembahasan <b>tiap pilihan</b> beserta konsep intinya.</p>
+  <div class="quiz-legend"><span class="q-src rep">📌 Pernah keluar</span><span class="q-src sim">🔁 Konsep mirip soal lama</span><span class="q-src new">🆕 Soal baru / prediksi</span></div>
+  <div class="quiz-progress" id="quizProg"></div>
+  <div id="quizBox"></div>
+  <div class="score-card" id="scoreCard">
+    <div style="font-size:40px;margin-bottom:8px">🩺</div>
+    <div class="score-big" id="scoreNum">0</div>
+    <div style="font-size:18px;opacity:.8">/ <span class="qn"></span></div>
+    <p id="scoreMsg" style="margin-top:8px;opacity:.9"></p>
+    <button class="btn btn-restart" onclick="resetQuiz()">🔁 Ulangi &amp; Acak Ulang</button>
+  </div>
+</div>
+
+<!-- ======================= FLASHCARD ======================= -->
+<div id="sec-flash" class="section">
+  <h2 class="section-heading">🃏 Flashcard — Active Recall</h2>
+  <p class="section-desc">Klik kartu untuk membalik. Tandai "Hafal" atau "Ulang" supaya kartu yang sulit muncul lagi.</p>
+  <div class="fc-wrap">
+    <div class="fc-meta"><span id="fcPos">1 / 1</span><span id="fcStat">Hafal: 0</span></div>
+    <div class="fc-scene"><div class="fc" id="fc" onclick="flipCard()">
+      <div class="fc-face fc-front"><div id="fcQ"></div><div class="fc-hint">klik untuk melihat jawaban</div></div>
+      <div class="fc-face fc-back"><div id="fcA"></div></div>
+    </div></div>
+    <div class="fc-actions">
+      <button class="btn ghost" onclick="fcMove(-1)">◀ Sebelumnya</button>
+      <button class="btn rose" onclick="fcMark(false)">↻ Ulang lagi</button>
+      <button class="btn" onclick="fcMark(true)">✓ Hafal</button>
+      <button class="btn ghost" onclick="fcMove(1)">Berikutnya ▶</button>
+    </div>
+    <div class="fc-actions" style="margin-top:10px">
+      <button class="btn ghost" onclick="fcShuffle()">🔀 Acak</button>
+      <button class="btn ghost" id="fcOnly" onclick="fcToggleOnly()">Tampilkan hanya yang belum hafal: OFF</button>
+      <button class="btn ghost" onclick="fcReset()">♻ Reset</button>
+    </div>
+  </div>
+</div>
+
+</div><!-- /container -->
+<div class="search-overlay" id="searchOv" onclick="if(event.target===this)closeSearch()">
+  <div class="search-box">
+    <input id="searchIn" placeholder="🔍 Cari di seluruh materi… (mis. SCREEM, epigenetik)" oninput="doSearch()">
+    <div class="search-res" id="searchRes"><div class="sr-empty">Ketik minimal 2 huruf.</div></div>
+  </div>
+</div>
+<div class="jump-panel" id="jumpPanel"></div>
+<div class="fab-stack">
+  <button class="fab jump" onclick="toggleJump()">⚡ Quick Jump</button>
+  <button class="fab dr" onclick="openModal()"><span class="pulse"></span>🎤 Sorotan dr. Agil</button>
+</div>
+<div class="modal-overlay" id="drModal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-title">🎤 Sorotan dr. Agil</div>
+    <div class="modal-sub">Hal-hal yang ditekankan dosen secara lisan (dari transkrip). Kaitan ke bank soal ada di tab Analisis Soal.</div>
+    <div class="modal-item"><span class="modal-item-num">01</span><div class="modal-item-q">Pria 35 th DM, pola hidup baik</div><div class="modal-item-a">Cek riwayat ayah & ibu; sarankan <b>saudara skrining GDP</b>.</div></div>
+<div class="modal-item"><span class="modal-item-num">02</span><div class="modal-item-q">SKI: DM & HT melonjak</div><div class="modal-item-a">Karena makin banyak yang terdeteksi → program <b>Cek Kesehatan Gratis</b>.</div></div>
+<div class="modal-item"><span class="modal-item-num">03</span><div class="modal-item-q">Gembok dan kunci</div><div class="modal-item-a">Gen = gembok, pemicu = kunci (poligenik).</div></div>
+<div class="modal-item"><span class="modal-item-num">04</span><div class="modal-item-q">1000 HPK & stunting</div><div class="modal-item-a">Malnutrisi mengubah pertumbuhan sel; contoh epigenetik.</div></div>
+<div class="modal-item"><span class="modal-item-num">05</span><div class="modal-item-q">Kolesterol suami-istri</div><div class="modal-item-a">Menu bersantan keluarga → istri tanpa keluhan ikut tinggi.</div></div>
+<div class="modal-item"><span class="modal-item-num">06</span><div class="modal-item-q">Thirdhand smoke</div><div class="modal-item-a">Residu asap menempel; mandi & ganti baju sebelum menemui anak.</div></div>
+<div class="modal-item"><span class="modal-item-num">07</span><div class="modal-item-q">Hoaks dari 'profesor'</div><div class="modal-item-a">Dokter ikut meluruskan; bahaya bila kepala keluarga termakan (menolak imunisasi).</div></div>
+<div class="modal-item"><span class="modal-item-num">08</span><div class="modal-item-q">Takut ginjal rusak</div><div class="modal-item-a">Perceived barriers tersering pada usia 40–50 th.</div></div>
+<div class="modal-item"><span class="modal-item-num">09</span><div class="modal-item-q">Rumah padat</div><div class="modal-item-a">Keluarga besar di rumah sempit mempercepat penularan.</div></div>
+<div class="modal-item"><span class="modal-item-num">10</span><div class="modal-item-q">Tiga peran pada satu orang</div><div class="modal-item-a">Stresornya luar biasa.</div></div>
+<div class="modal-item"><span class="modal-item-num">11</span><div class="modal-item-q">Denah rumah</div><div class="modal-item-a">Lansia stroke: jarak tempat tidur–kamar mandi didiskusikan dengan keluarga.</div></div>
+<div class="modal-item"><span class="modal-item-num">12</span><div class="modal-item-q">Pasien adalah guru</div><div class="modal-item-a">Tetap hormati pasien sebagai manusia walau sedang belajar.</div></div>
+    <button class="btn" style="width:100%;margin-top:6px" onclick="closeModal();show('quiz')">🧠 Langsung ke Quiz →</button>
+  </div>
+</div>
+<div class="lb-overlay" id="lbOv" onclick="closeLb()"><div class="lb-box" id="lbBox"></div><div class="lb-cap" id="lbCap"></div></div>
+<script>
+const QUIZ=[
+{lvl:"C2",topic:"KONSEP",st:"new",src:"🆕 Soal baru · prediksi",v:"Pria 35 tahun dengan DMT2. Pola makan dan olahraganya baik. Ayah dan kakek dari pihak ibu menderita DM. Ia punya empat saudara kandung yang belum pernah diperiksa.",q:"Langkah dokter keluarga yang paling tepat terhadap saudara-saudaranya adalah…",
+ o:[["Menyarankan skrining gula darah puasa",true,"Benar. Prediabetes sering tanpa gejala dan masih bisa dicegah (pesan dosen)."],["Mencatat risiko saudara di rekam medis saja",false,"Dosen menekankan tidak berhenti di pencatatan."],["Memberi metformin profilaksis",false,"Belum ada diagnosis."],["Menunggu saudara datang bergejala",false,"Terlambat untuk pencegahan."],["Merujuk ke konseling genetik",false,"DMT2 poligenik; skrining di layanan primer cukup."]],k:"Lensa keluarga: risiko pasien = risiko anggota lain → skrining."},
+{lvl:"C2",topic:"GENETIK",st:"new",src:"🆕 Soal baru · prediksi",v:"Tutorial membahas penyakit dengan satu gen berpenetrasi tinggi, sehingga bila gen ada penyakit hampir pasti muncul.",q:"Contoh yang tepat adalah…",
+ o:[["Familial hypercholesterolemia",true,"Benar. Termasuk monogenik bersama thalassemia dan hemofilia."],["Penyakit jantung koroner",false,"PJK poligenik/multifaktorial."],["Hipertensi esensial",false,"Poligenik."],["Asma",false,"Poligenik."],["DMT2",false,"Poligenik."]],k:"Monogenik: thalassemia, hemofilia, FH."},
+{lvl:"C3",topic:"GENETIK",st:"new",src:"🆕 Soal baru · prediksi",v:"Dosen menganalogikan gen keturunan DM sebagai gembok dan pola makan tinggi gula sebagai kuncinya; tanpa kunci, gembok tidak terbuka.",q:"Analogi ini menggambarkan spektrum risiko…",
+ o:[["Poligenik/multifaktorial",true,"Benar. Kerentanan genetik perlu pemicu lingkungan."],["Monogenik",false,"Monogenik muncul tanpa perlu pemicu."],["Epigenetik",false,"Epigenetik mengubah ekspresi gen oleh paparan."],["Mutasi somatik acak",false,"Bukan pembahasan kuliah."],["Mitokondrial",false,"Tidak dibahas."]],k:"Poligenik = gen (gembok) + pemicu (kunci)."},
+{lvl:"C2",topic:"EPIGENETIK",st:"new",src:"🆕 Soal baru · prediksi",v:"Anak yang mengalami malnutrisi pada 1000 HPK berisiko penyakit metabolik saat dewasa melalui metilasi DNA.",q:"Pernyataan yang benar tentang mekanisme ini adalah…",
+ o:[["Ekspresi gen berubah, urutan basa DNA tetap",true,"Benar. Inti epigenetik."],["Urutan basa DNA berubah permanen",false,"Itu mutasi."],["Hanya terjadi pada penyakit monogenik",false,"Tidak benar."],["Tidak dapat diwariskan",false,"Slide: kerentanan dapat diwariskan."],["Hanya dipicu infeksi",false,"Pemicunya gizi, rokok, lingkungan intrauterin."]],k:"Epigenetik: metilasi DNA, asetilasi histon."},
+{lvl:"C3",topic:"PERILAKU",st:"new",src:"🆕 Soal baru · prediksi",v:"Bapak 52 tahun HT dengan kolesterol tetap tinggi meski minum obat. Menu keluarga serba bersantan. Istrinya tanpa keluhan, tetapi setelah diperiksa kolesterolnya juga tinggi.",q:"Pilar risiko yang paling menonjol adalah…",
+ o:[["Perilaku bersama: pola konsumsi keluarga",true,"Benar. Menu keluarga membentuk risiko bersama (kasus dosen)."],["Genetik monogenik",false,"Istri bukan kerabat darah."],["Literasi: hoaks",false,"Tidak ada data hoaks."],["Lingkungan biologis",false,"Bukan penularan."],["Epigenetik intrauterin",false,"Tidak relevan."]],k:"Meja makan keluarga = faktor risiko bersama."},
+{lvl:"C3",topic:"PERILAKU",st:"new",src:"🆕 Soal baru · prediksi",v:"Seorang ayah selalu merokok di teras saat anak-anaknya sekolah. Anaknya tetap sering batuk dan asma kambuh.",q:"Konsep yang menjelaskan paparan pada anak adalah…",
+ o:[["Thirdhand smoke",true,"Benar. Residu asap menempel di dinding, perabot, pakaian."],["Firsthand smoke",false,"Itu perokok aktif."],["Fatalisme pasif",false,"Itu distorsi literasi."],["Perceived barriers",false,"Konstruk HBM."],["Paparan intrauterin",false,"Anak sudah lahir."]],k:"Secondhand = menghirup asap; thirdhand = residu."},
+{lvl:"C3",topic:"LITERASI",st:"new",src:"🆕 Soal baru · prediksi",v:"Perempuan 45 tahun HT berhenti minum obat karena takut ginjal rusak bila minum obat setiap hari.",q:"Konstruk Health Belief Model yang terganggu adalah…",
+ o:[["Perceived barriers",true,"Benar. Hambatan terapi dipersepsikan tinggi (takut obat kimia)."],["Perceived susceptibility",false,"Itu merasa kebal/tidak rentan."],["Perceived severity",false,"Itu meremehkan keparahan."],["Cues to action",false,"Bukan konstruk yang dibahas di slide."],["Self-efficacy",false,"Tidak dibahas di slide."]],k:"Takut obat = barriers; merasa kebal = susceptibility."},
+{lvl:"C3",topic:"LITERASI",st:"new",src:"🆕 Soal baru · prediksi",v:"Laki-laki 29 tahun merokok 2 bungkus/hari merasa tidak mungkin kena stroke karena masih muda dan tidak ada keluhan.",q:"Distorsi HBM yang dialami adalah…",
+ o:[["Perceived susceptibility rendah",true,"Benar. Merasa kebal karena muda/tanpa gejala (contoh Tn. D)."],["Perceived barriers tinggi",false,"Ia tidak membahas hambatan terapi."],["Perceived severity rendah",false,"Ia tidak meremehkan keparahan stroke, tapi merasa tidak rentan."],["Fatalisme pasif",false,"Fatalisme = takdir tanpa ikhtiar."],["Literasi akses",false,"Bukan konstruk HBM."]],k:"Susceptibility = merasa rentan atau tidak."},
+{lvl:"C2",topic:"LINGKUNGAN",st:"new",src:"🆕 Soal baru · prediksi",v:"Rumah keluarga dengan TB memiliki jendela yang luasnya kurang dari sepersepuluh luas lantai dan dihuni 7 orang.",q:"Dimensi lingkungan yang dinilai pada temuan ini adalah…",
+ o:[["Fisik rumah",true,"Benar. Ventilasi <10% luas lantai, hunian padat."],["Psikososial",false,"Tidak ada konflik/stres."],["Biologis saja",false,"Fokus pada kondisi fisik rumah."],["Literasi",false,"Bukan pilar lingkungan."],["Genetik",false,"Bukan lingkungan."]],k:"Lingkungan: fisik, biologis, psikososial."},
+{lvl:"C3",topic:"STRES",st:"new",src:"🆕 Soal baru · prediksi",v:"Ibu 50 tahun merawat suami pasca-stroke sambil menghadapi tekanan ekonomi. Gula darahnya memburuk dan tekanan darah melonjak.",q:"Mekanisme yang menghubungkan stres dengan kondisinya adalah…",
+ o:[["Aktivasi aksis HPA, kortisol dan katekolamin meningkat",true,"Benar. Jalur psiko-neuro-imuno-endokrin."],["Defisiensi insulin absolut",false,"Bukan mekanisme stres."],["Infeksi akut",false,"Tidak ada data infeksi."],["Mutasi genetik baru",false,"Stres tidak memutasi gen."],["Penurunan kortisol",false,"Kortisol justru meningkat."]],k:"Stres kronis → HPA → resistensi insulin, vasokonstriksi."},
+{lvl:"C3",topic:"PENDEKATAN",st:"new",src:"🆕 Soal baru · prediksi",v:"Sebelum menyusun intervensi, dokter mencatat keluarga rutin ikut pengajian, punya JKN-KIS, dan hubungan suami-istri harmonis.",q:"Pendekatan yang sedang dilakukan adalah…",
+ o:[["Asset-based",true,"Benar. Audit faktor protektif sebelum intervensi."],["Deficit-based",false,"Deficit-based hanya mencari kelemahan."],["Individual-centered",false,"Ini fokus keluarga."],["Paternalistik",false,"Tidak terkait."],["Disease-oriented",false,"Tidak berfokus penyakit."]],k:"Asset-based: risiko dan protektif dinilai seimbang."},
+{lvl:"C2",topic:"FAKTOR RISIKO",st:"new",src:"🆕 Soal baru · prediksi",v:"Laki-laki 40 tahun; ayahnya mengalami PJK di usia 50 tahun.",q:"Mengapa riwayat ini termasuk faktor risiko genetik bermakna?",
+ o:[["PJK dini: pria <55 tahun pada kerabat derajat pertama",true,"Benar. Batas PTM dini di slide: pria <55, wanita <65."],["Semua PJK pada ayah bermakna",false,"Yang ditekankan adalah onset dini."],["Karena ayah laki-laki",false,"Bukan alasannya."],["Batas dini pria <65 tahun",false,"<65 untuk wanita."],["PJK termasuk monogenik",false,"PJK poligenik."]],k:"PTM dini derajat pertama: PJK <55 pria, <65 wanita."},
+{lvl:"C3",topic:"PERAN",st:"new",src:"🆕 Soal baru · prediksi",v:"Ny. N rajin mengantar obat dan memasak di rumah. Tn. W bekerja sebagai buruh pabrik dan memutuskan biaya serta izin anggota keluarga diperiksa.",q:"Sasaran edukasi agar kepatuhan obat dan diet keluarga membaik adalah…",
+ o:[["Caregiver, yaitu Ny. N",true,"Benar. Caregiver penentu kepatuhan obat, diet, deteksi dini."],["Breadwinner saja",false,"Breadwinner menentukan ekonomi."],["Decision maker saja",false,"Ia memegang izin, bukan pelaksana harian."],["Anak bungsu",false,"Bukan pemegang peran."],["Kader posyandu",false,"Bukan anggota keluarga."]],k:"Breadwinner · caregiver · decision maker."},
+{lvl:"C2",topic:"INSTRUMEN",st:"new",src:"🆕 Soal baru · prediksi",v:"Seorang pengasuh pasien bedridden mengisi kuesioner 20 butir dan mendapat skor 7.",q:"Interpretasinya adalah…",
+ o:[["Gangguan mental emosional positif",true,"Benar. SRQ-20 ≥6 positif."],["Normal",false,"Normal bila 0–5."],["Disfungsi keluarga berat",false,"Itu Family APGAR 0–3."],["Sumber daya keluarga kurang",false,"Itu SCREEM."],["Risiko genetik tinggi",false,"Bukan fungsi SRQ-20."]],k:"SRQ-20: 0–5 normal, ≥6 GME."},
+{lvl:"C3",topic:"PENCEGAHAN",st:"new",src:"🆕 Soal baru · prediksi",v:"Pada keluarga Tn. W, Ny. N yang sudah hipertensi didaftarkan ulang ke PROLANIS dan diberi konseling HBM agar tidak putus obat.",q:"Tindakan ini termasuk level pencegahan…",
+ o:[["Disability limitation",true,"Benar. Sesuai slide 43."],["Health promotion",false,"Untuk anak-anak (pola makan, olahraga)."],["Specific protection",false,"Untuk Tn. W berhenti merokok."],["Early diagnosis",false,"Skrining TD, lipid, GD, EKG."],["Rehabilitation",false,"Belum diperlukan."]],k:"5 level pencegahan pada kasus slide 43."},
+{lvl:"C2",topic:"APGAR",st:"rep",src:"📌 Pernah keluar: ASTROCYTE'16 #10 · ARTHRON'18 #17 · AVICENNA'17 #3",v:"Anggota keluarga menyatakan puas dengan bantuan yang ia terima dari keluarga saat menghadapi masalah dan perubahan situasi.",q:"Aspek Family APGAR yang dinilai adalah…",
+ o:[["Adaptation",true,"Benar. Kepuasan menerima bantuan/beradaptasi saat krisis."],["Partnership",false,"Partnership = berbagi keputusan, komunikasi memecahkan masalah."],["Growth",false,"Growth = kebebasan tumbuh."],["Affection",false,"Affection = ekspresi kasih sayang."],["Resolve",false,"Resolve = kebersamaan waktu dan sumber daya."]],k:"A-P-G-A-R; adaptation = bantuan saat krisis."},
+{lvl:"C3",topic:"APGAR",st:"rep",src:"📌 Pernah keluar: AVICENNA'17 #9 · UB AMYGDALOY #4",v:"Pria 18 tahun pusing, berdebar, keringat dingin. Ia tidak puas dengan cara keluarganya berkomunikasi untuk memecahkan masalah bersama selama 6 bulan terakhir.",q:"Fungsi keluarga yang bermasalah adalah…",
+ o:[["Partnership",true,"Benar. Komunikasi dan urun rembuk memecahkan masalah (kunci Avicenna'17: B)."],["Growth",false,"Growth tentang kebebasan berkembang."],["Affection",false,"Affection tentang kasih sayang."],["Adaptation",false,"Adaptation tentang bantuan saat krisis."],["Resolve",false,"Resolve tentang berbagi waktu."]],k:"Partnership = komunikasi & keputusan bersama."},
+{lvl:"C4",topic:"APGAR",st:"rep",src:"📌 Pernah keluar 2×: ASTROCYTE'16 #3 (kunci Growth) · ARTHRON'18 #7 (kunci Partnership) ⚠️",v:"Ayah mengajak anak remajanya kencan mingguan, banyak mendengar, melihat potensi dan sisi baik anak agar anak bisa menyelesaikan masalahnya sendiri tanpa digurui.",q:"Fungsi APGAR yang paling tepat adalah…",
+ o:[["Growth",true,"Benar ⚠️. Fokusnya mendukung kematangan dan kemandirian anak; Arthron'18 memberi kunci Partnership."],["Partnership",false,"Mungkin, tetapi soal menekankan potensi dan kedewasaan anak, bukan keputusan bersama."],["Affection",false,"Bukan ekspresi kasih sayang."],["Adaptation",false,"Bukan bantuan saat krisis."],["Resolve",false,"Bukan pembagian sumber daya."]],k:"Kata 'potensi, mandiri, dewasa' → growth."},
+{lvl:"C2",topic:"APGAR",st:"rep",src:"📌 Pernah keluar: AORTA'19 #50 · DAFTAR UB #83 (resolve)",v:"Pernyataan kuesioner: 'Saya puas karena keluarga memberi kebebasan saya untuk tumbuh dan mencoba hal baru.'",q:"Dimensi APGAR pernyataan ini adalah…",
+ o:[["Growth",true,"Benar. Kunci Aorta'19: C (growth)."],["Resolve",false,"Resolve = kebersamaan waktu/ruang/uang (Daftar UB #83)."],["Adaptation",false,"Bukan bantuan saat krisis."],["Partnership",false,"Bukan berbagi keputusan."],["Affection",false,"Bukan ekspresi emosi."]],k:"Growth = kebebasan tumbuh."},
+{lvl:"C2",topic:"APGAR",st:"rep",src:"📌 Pernah keluar: QUIZ 2 FM #82 · QUIZ 2 FM #70",v:"Pasien DMT2 tidak terkontrol. Penilaian fungsi keluarga dengan Family APGAR menghasilkan skor 4.",q:"Interpretasinya adalah…",
+ o:[["Disfungsi keluarga sedang",true,"Benar ⚠️. Skor 4–6 = disfungsi sedang (opsi bank: 'fungsi kurang sehat')."],["Keluarga sehat dan suportif",false,"Itu 7–10."],["Disfungsi berat",false,"Itu 0–3."],["Keluarga tidak berperan",false,"Bukan interpretasi skor."],["Risiko genetik tinggi",false,"APGAR tidak menilai genetik."]],k:"APGAR 0–3 berat · 4–6 sedang · 7–10 baik."},
+{lvl:"C2",topic:"SCREEM",st:"rep",src:"📌 Pernah keluar 3×: ASTROCYTE'16 #6 · ARTHRON'18 #11 · UB FM #56",v:"Dokter ingin menilai kemampuan keluarga berpartisipasi dalam layanan kesehatan dan mengatasi krisis, mencakup aspek sosial, budaya, agama, ekonomi, pendidikan, dan medis.",q:"Alat yang tepat adalah…",
+ o:[["SCREEM",true,"Benar. Resources vs pathology pada 6 aspek."],["Family APGAR",false,"APGAR menilai fungsi/kepuasan relasi."],["Genogram",false,"Genogram memetakan risiko herediter & relasi."],["SRQ-20",false,"Skrining mental emosional."],["ICPC",false,"Sistem klasifikasi masalah layanan primer."]],k:"APGAR = fungsi; SCREEM = sumber daya."},
+{lvl:"C3",topic:"SCREEM",st:"rep",src:"📌 Pernah keluar 3×: AORTA'19 #13, #14 · DAFTAR UB #80/#104",v:"Tn. P 34 tahun, pendidikan terakhir SMP; istrinya Ny. Y 37 tahun tidak lulus SD. Keduanya kesulitan memahami cara minum obat anaknya.",q:"Aspek SCREEM yang bermasalah adalah…",
+ o:[["Educational",true,"Benar. Kunci Aorta'19: education/edukasi."],["Religious",false,"Tidak ada data agama."],["Cultural",false,"Tidak ada data budaya."],["Economic",false,"Tidak ada data ekonomi."],["Social",false,"Tidak ada data isolasi sosial."]],k:"Pendidikan rendah → SCREEM educational (pathology)."},
+{lvl:"C2",topic:"BENTUK KELUARGA",st:"rep",src:"📌 Pernah keluar 4×: AVICENNA'17 #7 · ARTHRON'18 #3 · AORTA'19 #5, #32",v:"Duda 37 tahun dengan tiga anak menikah lagi dengan janda 32 tahun yang membawa dua anak. Mereka tinggal bersama.",q:"Bentuk keluarga ini adalah…",
+ o:[["Reconstituted family",true,"Benar. Keluarga bentukan ulang dengan anak bawaan."],["Nuclear family",false,"Nuklear = ayah, ibu, anak kandung."],["Extended family",false,"Extended = ada kerabat lain."],["Dyadic family",false,"Dyadic = pasangan tanpa anak."],["Institutional family",false,"Anak di panti/institusi."]],k:"Menikah lagi membawa anak = reconstituted."},
+{lvl:"C3",topic:"KELUARGA",st:"rep",src:"📌 Pernah keluar: QUIZ 2 FM #88 · QUIZ 2 FM #11",v:"Anak 8 tahun asma kambuhan. Kunjungan rumah: ayah perokok aktif, ventilasi buruk, dapur memakai kayu bakar.",q:"Faktor risiko paling dominan dalam konteks keluarga adalah…",
+ o:[["Faktor lingkungan rumah",true,"Benar ⚠️. Asap rokok, ventilasi, kayu bakar = lingkungan fisik."],["Riwayat genetik asma",false,"Tidak ada data riwayat keluarga."],["Faktor psikososial anak",false,"Tidak ada data psikososial."],["Kurang kepatuhan obat",false,"Tidak disebutkan."],["Alergen makanan",false,"Tidak disebutkan."]],k:"Kenali pilar dari data: rumah & asap = lingkungan."},
+{lvl:"C3",topic:"PSIKOSOSIAL",st:"rep",src:"📌 Pernah keluar: QUIZ 2 FM #42 · QUIZ 2 FM #83",v:"Perempuan 60 tahun merawat suami pasca-stroke selama 2 tahun, mengeluh mudah lelah, sulit tidur, sering sedih.",q:"Identifikasi risiko kesehatan keluarga yang tepat adalah…",
+ o:[["Caregiver burden",true,"Benar ⚠️. Beban pengasuh; skrining dengan SRQ-20."],["Gangguan neurologis primer",false,"Tidak ada defisit neurologis."],["Penurunan fungsi kognitif",false,"Tidak ada data kognitif."],["Gangguan cemas umum",false,"Gejala mengarah ke beban pengasuhan."],["Depresi mayor pasti",false,"Belum bisa disimpulkan tanpa penilaian."]],k:"Psikososial: caregiver burden, konflik, isolasi, ekonomi."},
+{lvl:"C1",topic:"SIKLUS KELUARGA",st:"rep",src:"📌 Pernah keluar 2×: DAFTAR UB #69 & #79",v:"Keluarga Tn. Y dan Ny. T memiliki dua anak berusia 8 dan 9 tahun.",q:"Menurut siklus hidup keluarga Duvall, keluarga ini berada pada tahap…",
+ o:[["Tahap 4, keluarga dengan anak usia sekolah",true,"Benar. Kunci bank: stadium 4."],["Tahap 2, keluarga dengan bayi",false,"Bayi/anak <30 bulan."],["Tahap 3, anak prasekolah",false,"Usia 2,5–6 tahun."],["Tahap 5, anak remaja",false,"Usia 13–20 tahun."],["Tahap 6, melepas anak",false,"Anak meninggalkan rumah."]],k:"Duvall: 1 pasangan baru · 2 bayi · 3 prasekolah · 4 sekolah · 5 remaja · 6 melepas · 7 usia pertengahan · 8 lansia."}
+];
+const FLASH=[
+["Pasien indeks diibaratkan?","Puncak gunung es: risiko tersembunyi ada pada seluruh anggota"],
+["4 pilar risiko keluarga?","Genetik-epigenetik · perilaku bersama · literasi kesehatan · lingkungan"],
+["3 spektrum genetik?","Monogenik · poligenik/multifaktorial · epigenetik & shared biology"],
+["Contoh monogenik di slide?","Thalassemia, hemofilia, familial hypercholesterolemia"],
+["Analogi poligenik dosen?","Gembok (gen) dan kunci (pemicu)"],
+["Inti epigenetik?","Ekspresi gen berubah (metilasi DNA, asetilasi histon), urutan basa tetap; bisa diwariskan"],
+["Risiko DMT2 anak bila 1 ortu DMT2?","±2–4×, lebih tinggi bila kedua ortu"],
+["4 perilaku berisiko keluarga?","Pola konsumsi · sedenter · adiktif · help-seeking buruk"],
+["Appearance over health?","Remaja obesitas dengan riwayat DMT2 keluarga lebih fokus penampilan (Candrasari 2026)"],
+["Thirdhand smoke?","Residu asap di dinding, perabot, pakaian yang tetap terhirup"],
+["4 langkah literasi?","Mengakses · memahami · menilai · menerapkan"],
+["Fakta obat HT dan ginjal?","Antihipertensi nefroprotektif; HT tak terkontrol yang merusak nefron"],
+["3 konstruk HBM di slide?","Perceived susceptibility · severity · barriers"],
+["Fatalisme pasif?","Menganggap penyakit kronis takdir mutlak tanpa ikhtiar berobat"],
+["3 dimensi lingkungan?","Fisik rumah · biologis · psikososial"],
+["Batas ventilasi buruk?","<10% luas lantai"],
+["Jalur stres kronis?","Stresor → aksis HPA & simpatis → kortisol/katekolamin ↑ → resistensi insulin, vasokonstriksi, imun ↓"],
+["Deficit vs asset-based?","Deficit: pemburu masalah; asset: audit faktor protektif sebelum intervensi"],
+["PTM dini derajat pertama?","PJK <55 th pria, <65 th wanita"],
+["3 peran kunci keluarga?","Breadwinner · caregiver · decision maker"],
+["6 instrumen identifikasi risiko?","Genogram · Family APGAR · SCREEM · kuesioner-antropometri · sanitasi rumah · SRQ-20"],
+["Family APGAR?","Adaptation · Partnership · Growth · Affection · Resolve"],
+["Interpretasi APGAR?","0–3 berat · 4–6 sedang · 7–10 baik"],
+["SCREEM?","Social · Cultural · Religious · Economic · Educational · Medical (resources vs pathology)"],
+["9 komponen sanitasi rumah?","Ventilasi, pencahayaan, SPAL, lantai, air bersih, cuci tangan, kebersihan lingkungan, sampah, kamar mandi/jamban"],
+["SRQ-20 positif?","Skor ≥6"],
+["Antropometri yang dinilai?","TD, IMT, rasio pinggang-panggul"],
+["Kasus Tn. W: peran Tn. W & Ny. N?","Tn. W breadwinner + decision maker; Ny. N caregiver"],
+["Temuan per pilar kasus Tn. W?","Genetik 2 · perilaku 3 · literasi 2 · lingkungan 2"],
+["5 level pencegahan kasus?","HP anak-anak · SP Tn. W berhenti rokok · ED skrining · DL Ny. N PROLANIS · rehab belum perlu"],
+["APGAR vs SCREEM?","APGAR = fungsi/kepuasan relasi; SCREEM = sumber daya keluarga"],
+["Partnership vs Adaptation?","Partnership: komunikasi & keputusan bersama; Adaptation: bantuan saat krisis"],
+["Reconstituted family?","Menikah lagi dan membawa anak dari pernikahan sebelumnya"],
+["Duvall tahap 4?","Keluarga dengan anak usia sekolah (6–13 th)"]
+];
+const GLOSS=[
+["Pasien indeks","Anggota keluarga yang datang berobat; puncak gunung es risiko keluarga."],
+["Monogenik","Penyakit satu gen berpenetrasi tinggi, mis. thalassemia, hemofilia, FH."],
+["Poligenik","Kerentanan dari banyak varian gen (SNP) yang butuh pemicu lingkungan."],
+["Epigenetik","Perubahan ekspresi gen tanpa mengubah urutan DNA (metilasi, asetilasi histon)."],
+["1000 HPK","Seribu hari pertama kehidupan, periode kritis pemrograman kesehatan."],
+["Shared biology","Kesamaan biologis antaranggota, mis. mikrobioma dapur yang sama."],
+["Sedenter","Perilaku kurang gerak."],
+["Secondhand smoke","Asap rokok yang dihirup orang di sekitar perokok."],
+["Thirdhand smoke","Residu asap rokok yang menempel di benda dan tetap terhirup."],
+["Literasi kesehatan","Kemampuan mengakses, memahami, menilai, menerapkan informasi kesehatan."],
+["Health Belief Model","Model perilaku: kerentanan, keparahan, hambatan, manfaat yang dipersepsikan."],
+["Fatalisme pasif","Menganggap penyakit takdir mutlak tanpa ikhtiar berobat."],
+["Nefroprotektif","Melindungi ginjal; sifat obat antihipertensi."],
+["Aksis HPA","Hipotalamus-pituitari-adrenal; jalur respons stres."],
+["Caregiver burden","Beban fisik-emosional pengasuh pasien kronis."],
+["Deficit-based","Pendekatan yang hanya mencari kelemahan."],
+["Asset-based","Pendekatan yang memetakan kekuatan/faktor protektif keluarga."],
+["Faktor protektif","Faktor yang melindungi agar penyakit tidak muncul."],
+["Breadwinner","Pencari nafkah, penentu ekonomi dan gizi keluarga."],
+["Caregiver","Perawat harian, penentu kepatuhan obat dan diet."],
+["Decision maker","Pemegang keputusan tindakan, anggaran, akses layanan."],
+["Family APGAR","Instrumen fungsi keluarga: Adaptation, Partnership, Growth, Affection, Resolve."],
+["SCREEM","Instrumen sumber daya keluarga: Social, Cultural, Religious, Economic, Educational, Medical."],
+["SRQ-20","Self-Reporting Questionnaire 20 butir untuk skrining mental emosional."],
+["Rasio pinggang-panggul","Indikator risiko kardiometabolik."],
+["PROLANIS","Program Pengelolaan Penyakit Kronis BPJS."],
+["PSN 3M Plus","Pemberantasan sarang nyamuk: menguras, menutup, mendaur ulang, plus."],
+["5A-5R","Kerangka konseling berhenti merokok."],
+["Tepo seliro","Nilai Jawa tenggang rasa, faktor protektif budaya."],
+["Reconstituted family","Keluarga hasil pernikahan ulang dengan anak bawaan."],
+["Siklus hidup keluarga (Duvall)","Delapan tahap perkembangan keluarga dari pasangan baru sampai lansia."]
+];
+/* ============ UTIL ============ */
+function $(id){return document.getElementById(id);}
+function secName(id){const b=document.querySelector('.nav-btn[data-sec="'+id+'"]');return b?b.textContent.trim():id;}
+function show(id,keep){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.sec===id));
+  $('sec-'+id).classList.add('active');
+  const act=document.querySelector('.nav-btn.active'); if(act) act.scrollIntoView({inline:'center',block:'nearest'});
+  if(!keep) window.scrollTo({top:0,behavior:'smooth'});
+  $('jumpPanel').classList.remove('open'); buildJump();
+}
+function toggle(btn){btn.classList.toggle('open');btn.nextElementSibling.classList.toggle('open');}
+function go(sec,el){show(sec,true);const t=$(el);if(t){setTimeout(()=>t.scrollIntoView({behavior:'smooth',block:'start'}),60);t.style.outline='3px solid var(--p-light)';setTimeout(()=>t.style.outline='',1800);}}
+function curSec(){const a=document.querySelector('.section.active');return a?a.id.replace('sec-',''):'';}
+
+/* theme */
+function toggleTheme(){
+  const d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+  document.documentElement.setAttribute('data-theme',d);
+  $('themeBtn').innerHTML=d==='dark'?'☀️ <span>Terang</span>':'🌙 <span>Gelap</span>';
+  try{localStorage.setItem('fmrisiko-theme',d);}catch(e){}
+}
+(function(){try{const t=localStorage.getItem('fmrisiko-theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');$('themeBtn').innerHTML='☀️ <span>Terang</span>';}}catch(e){}})();
+
+/* chips (quick jump per section) */
+function buildChips(){
+  document.querySelectorAll('.section').forEach(sec=>{
+    const cards=[...sec.querySelectorAll('.card[id]')]; if(cards.length<2) return;
+    const d=document.createElement('div');d.className='chips';
+    d.innerHTML='<span class="chips-label">⚡ Lompat ke</span>';
+    cards.forEach(c=>{const a=document.createElement('a');a.textContent=c.dataset.t||c.id;a.onclick=()=>go(sec.id.replace('sec-',''),c.id);d.appendChild(a);});
+    const desc=sec.querySelector('.section-desc'); desc.insertAdjacentElement('afterend',d);
+  });
+}
+/* jump panel */
+function buildJump(){
+  const p=$('jumpPanel');p.innerHTML='';const cur=curSec();
+  document.querySelectorAll('.nav-btn').forEach(b=>{const x=document.createElement('button');x.textContent=b.textContent.trim();if(b.dataset.sec===cur)x.className='cur';x.onclick=()=>show(b.dataset.sec);p.appendChild(x);});
+}
+function toggleJump(){buildJump();$('jumpPanel').classList.toggle('open');}
+
+/* modal */
+function openModal(){const m=$('drModal');if(!m)return;m.classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(){const m=$('drModal');if(m)m.classList.remove('open');document.body.style.overflow='';}
+
+/* glossary */
+function renderGl(list){if(!$('glList'))return;$('glList').innerHTML=list.map(g=>'<div class="gl" data-s="1"><b>'+g[0]+'</b><br><span>'+g[1]+'</span></div>').join('')||'<p style="color:var(--muted)">Tidak ada istilah cocok.</p>';}
+function filterGl(){const q=$('glFilter').value.toLowerCase();renderGl(GLOSS.filter(g=>(g[0]+' '+g[1]).toLowerCase().includes(q)));}
+
+/* search */
+function openSearch(){$('searchOv').classList.add('open');$('searchIn').value='';$('searchRes').innerHTML='<div class="sr-empty">Ketik minimal 2 huruf.</div>';setTimeout(()=>$('searchIn').focus(),50);}
+function closeSearch(){$('searchOv').classList.remove('open');}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function doSearch(){
+  const q=$('searchIn').value.trim().toLowerCase();const box=$('searchRes');
+  if(q.length<2){box.innerHTML='<div class="sr-empty">Ketik minimal 2 huruf.</div>';return;}
+  const out=[];
+  document.querySelectorAll('.card').forEach(c=>{
+    const txt=c.textContent.replace(/\s+/g,' ');const i=txt.toLowerCase().indexOf(q);if(i<0)return;
+    const sec=c.closest('.section').id.replace('sec-','');
+    const t=c.dataset.t||(c.querySelector('.card-title')?c.querySelector('.card-title').textContent:'')||'Kartu';
+    const s=Math.max(0,i-50),e=Math.min(txt.length,i+q.length+90);
+    const sn=esc(txt.slice(s,i))+'<mark>'+esc(txt.slice(i,i+q.length))+'</mark>'+esc(txt.slice(i+q.length,e));
+    out.push({sec,id:c.id,t,sn:(s>0?'…':'')+sn+(e<txt.length?'…':'')});
+  });
+  document.querySelectorAll('.gl').forEach(g=>{const txt=g.textContent;if(txt.toLowerCase().includes(q)){out.push({sec:'glosarium',id:'c-gloss',t:g.querySelector('b').textContent,sn:esc(txt.slice(0,140))});}});
+  box.innerHTML=out.length?'':'<div class="sr-empty">Tidak ditemukan.</div>';
+  out.slice(0,25).forEach(r=>{const d=document.createElement('div');d.className='sr';d.innerHTML='<div class="sr-s">'+secName(r.sec)+'</div><div class="sr-t">'+esc(r.t.replace(/\s+/g,' ').slice(0,80))+'</div><div class="sr-x">'+r.sn+'</div>';d.onclick=()=>{closeSearch();go(r.sec,r.id);};box.appendChild(d);});
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSearch();closeModal();const jp=$('jumpPanel');if(jp)jp.classList.remove('open');}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch();}});
+
+/* ============ QUIZ ============ */
+let answered={},score=0;
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function renderQuiz(){
+  document.querySelectorAll('.qn').forEach(x=>x.textContent=QUIZ.length);
+  answered={};score=0;$('scoreCard').classList.remove('show');
+  $('quizProg').innerHTML=QUIZ.map((_,i)=>'<div class="pdot" id="dot'+i+'"></div>').join('');
+  const L='ABCDE';
+  $('quizBox').innerHTML=QUIZ.map((q,qi)=>{
+    const opts=shuffle(q.o.map((o,i)=>({o,i})));
+    return '<div class="quiz-q" id="q'+qi+'"><div class="q-num">SOAL '+String(qi+1).padStart(2,'0')+' / '+q.topic+'</div><div class="q-lvl">'+q.lvl+'</div><div class="q-src '+(q.st||'new')+'">'+(q.src||'🆕 Soal baru')+'</div>'
+     +'<div class="q-vignette">'+q.v+'</div><p class="q-question">'+q.q+'</p><div class="q-opts">'
+     +opts.map((x,k)=>'<button class="q-opt" data-ok="'+(x.o[1]?1:0)+'" onclick="ans('+qi+',this)"><span class="ol">'+L[k]+'</span><span>'+x.o[0]+'</span></button>').join('')
+     +'</div><div class="q-exp" id="exp'+qi+'">'
+     +opts.map((x,k)=>'<div class="rz '+(x.o[1]?'ok':'no')+'"><b>'+(x.o[1]?'✅ ':'✖ ')+L[k]+(x.o[1]?' — Jawaban benar':' — Kurang tepat')+'</b>'+x.o[2]+'</div>').join('')
+     +'<div class="rz-concept">🧠 <b>Konsep inti:</b> '+q.k+'</div></div></div>';
+  }).join('');
+}
+function ans(qi,btn){
+  if(answered[qi])return;answered[qi]=true;
+  const card=$('q'+qi);const ok=btn.dataset.ok==='1';
+  card.querySelectorAll('.q-opt').forEach(b=>{b.disabled=true;if(b.dataset.ok==='1')b.classList.add('correct');});
+  if(ok){score++;$('dot'+qi).classList.add('ok');}else{btn.classList.add('wrong');$('dot'+qi).classList.add('no');}
+  $('exp'+qi).classList.add('show');
+  if(Object.keys(answered).length===QUIZ.length)setTimeout(showScore,700);
+}
+function showScore(){
+  const sc=$('scoreCard');sc.classList.add('show');$('scoreNum').textContent=score;
+  const m=['Yuk baca ulang tab materinya, kamu pasti bisa! 💪','Lumayan, fokus lagi ke pembahasan tiap pilihan. 📖','Bagus! Tinggal rapikan bagian yang masih salah. 🌟','Hampir sempurna! 🔥','PERFECT! 🩺✨'];
+  const r=score/QUIZ.length;$('scoreMsg').textContent=m[r<=.3?0:r<=.5?1:r<=.75?2:r<1?3:4];
+  sc.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function resetQuiz(){renderQuiz();window.scrollTo({top:0,behavior:'smooth'});}
+
+/* ============ FLASHCARD ============ */
+let fcOrder=[],fcI=0,fcKnown=new Set(),fcOnlyUnknown=false;
+function fcBuild(){fcOrder=FLASH.map((_,i)=>i);if(fcOnlyUnknown)fcOrder=fcOrder.filter(i=>!fcKnown.has(i));fcI=Math.min(fcI,Math.max(0,fcOrder.length-1));}
+function fcRender(){
+  $('fc').classList.remove('flip');
+  if(!fcOrder.length){$('fcQ').innerHTML='🎉 Semua kartu sudah hafal!';$('fcA').innerHTML='';$('fcPos').textContent='0 / 0';}
+  else{const c=FLASH[fcOrder[fcI]];$('fcQ').innerHTML=c[0];$('fcA').innerHTML=c[1];$('fcPos').textContent=(fcI+1)+' / '+fcOrder.length;}
+  $('fcStat').textContent='Hafal: '+fcKnown.size+' / '+FLASH.length;
+}
+function flipCard(){if(fcOrder.length)$('fc').classList.toggle('flip');}
+function fcMove(d){if(!fcOrder.length)return;fcI=(fcI+d+fcOrder.length)%fcOrder.length;fcRender();}
+function fcMark(k){if(!fcOrder.length)return;const id=fcOrder[fcI];if(k)fcKnown.add(id);else fcKnown.delete(id);if(fcOnlyUnknown&&k){fcBuild();fcRender();}else fcMove(1);}
+function fcShuffle(){shuffle(fcOrder);fcI=0;fcRender();}
+function fcToggleOnly(){fcOnlyUnknown=!fcOnlyUnknown;$('fcOnly').textContent='Tampilkan hanya yang belum hafal: '+(fcOnlyUnknown?'ON':'OFF');fcI=0;fcBuild();fcRender();}
+function fcReset(){fcKnown.clear();fcOnlyUnknown=false;$('fcOnly').textContent='Tampilkan hanya yang belum hafal: OFF';fcI=0;fcBuild();fcRender();}
+
+/* ============ INIT ============ */
+if($('glList'))renderGl(GLOSS);
+if($('quizBox'))renderQuiz();
+if($('fc')){fcBuild();fcRender();}
+buildChips();buildJump();
+
+/* ===== lightbox ===== */
+function openLb(el){const b=$('lbBox');b.innerHTML='';b.appendChild(el.cloneNode(true));const c=el.closest('.fig')?.querySelector('.fig-cap');$('lbCap').innerHTML=c?c.innerHTML:'';$('lbOv').classList.add('open');}
+function closeLb(){$('lbOv').classList.remove('open');}
+document.addEventListener('click',e=>{const t=e.target.closest('.fig svg,.fig img');if(t&&!t.closest('#lbOv')&&!t.closest('.pd'))openLb(t);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
+</script>
+</body>
+</html>
